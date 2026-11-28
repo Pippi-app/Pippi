@@ -372,7 +372,7 @@ function render(){
  $('#who').innerHTML=ms.map(([u,m])=>`<span class="av" style="background:${esc(m.color||'#ccc')}" title="${esc(nameOf(u))}">${esc((nameOf(u)||'?').slice(0,1).toUpperCase())}</span>`).join('');
  let pre='';
  if(S.demo)pre+='<div class="banner">Modalità prova con esempi: manca la configurazione di Supabase in config.js, quindi qui niente viene salvato.</div>';
- else if(S.err)pre+=`<div class="banner">${S.err==='setup'?'Non trovo le tabelle di Pippi nel database: hai eseguito lo script SQL su Supabase?':'Non riesco a leggere i dati in questo momento. Riprova tra poco.'}</div>`;
+ else if(S.err)pre+=`<div class="banner">${S.err==='setup'?'Non trovo le tabelle di Pippi nel database: hai eseguito lo script SQL su Supabase?':S.err==='denied'?'Il database rifiuta l’accesso: per ora le modifiche non vengono salvate online.':'Non riesco a leggere i dati in questo momento. Riprova tra poco.'}</div>`;
  else if(S.net&&!S.net.online)pre+=`<div class="banner">Sei offline: vedi l’ultima copia salvata sul telefono.${S.net.pending?' '+S.net.pending+(S.net.pending===1?' modifica parte':' modifiche partono')+' appena torna la rete.':''}</div>`;
  else if(S.slow)pre+='<div class="banner">I dati non arrivano ancora: quello che vedi potrebbe non essere aggiornato.</div>';
  if(S.ro&&!S.demo)pre+='<div class="banner">Puoi guardare ma non modificare: questa email non è tra quelle ammesse.</div>';
@@ -1070,12 +1070,16 @@ async function start(ses){
  S.db.onStatus(st=>{const was=S.net&&S.net.online;S.net=st;if(was!==st.online)schedule()});
  subscribeAll(S.db);render();
  try{await S.db.start()}
- catch(e){const m=String(e&&e.message||e).toLowerCase();if(m.includes('relation')||m.includes('does not exist')||m.includes('schema cache'))S.err='setup';schedule()}
+ catch(e){S.err=dbErr(e);schedule()}
  if(ses.offline)return;
  try{const{data,error}=await S.sb.from('persone').select('email,nome');if(error)throw error;S.persone=data||[];
   if(!S.persone.some(p=>String(p.email).toLowerCase()===S.email.toLowerCase())){S.notAllowed=true;render();return}
-  onboard()}catch(e){const m=String(e&&e.message||e).toLowerCase();if(m.includes('relation')||m.includes('does not exist')||m.includes('schema cache')){S.err='setup';schedule()}}
+  onboard()}catch(e){const k=dbErr(e);if(k){S.err=k;schedule()}}
 }
+function dbErr(e){const m=String(e&&e.message||e).toLowerCase(),c=String(e&&e.code||'');
+ if(m.includes('relation')||m.includes('does not exist')||m.includes('schema cache'))return 'setup';
+ if(c==='42501'||m.includes('permission denied')||m.includes('row-level security'))return 'denied';
+ return S.err||null}
 function myNome(){const p=(S.persone||[]).find(x=>String(x.email).toLowerCase()===String(S.email||'').toLowerCase());return p?String(p.nome||'').trim():''}
 let joining=false;
 async function onboard(){
