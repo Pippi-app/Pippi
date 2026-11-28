@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1d3527">
+<meta name="description" content="Pippi: casa, spesa, viaggi, sogni e bigliettini, per noi due.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>Pippi</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+/* VOICE quotidiano e adulto, calmo come una mattina in campagna
+   IDEA una domus de janas nella macchia: tavolette di pietra chiara posate sul verde scuro dei lecci
+   PICTURE la pianta della casa disegnata come un rilievo archeologico: camere scavate in un masso tratteggiato
+   COLOUR fondo verde leccio scuro, schede di granito chiaro, bruno delle aperture, quarzo rosa e cielo come accenti
+   TYPE Nunito morbido per titoli e testo, Instrument Serif corsivo per i bigliettini
+   LAYOUT nicchie di navigazione in alto; una colonna su telefono, due colonne da 860px */
+:root{color-scheme:light dark;
+--bg:light-dark(#1d3527,#0c1510);--onbg:light-dark(#eef0e4,#e4e7da);--bgline:light-dark(#ffffff2e,#ffffff1c);--quartz:#f2b8c6;--field:light-dark(#fbf9f4,#101812);
+--ink:light-dark(#221e18,#ece7dc);--soft:light-dark(#5b5549,#aaa494);
+--card:light-dark(#f3f0e8,#17201a);--line:light-dark(#d3ccbd,#2e392f);
+--niche:light-dark(#2a251e,#050604);--onniche:light-dark(#efe9dc,#ece7dc);
+--leccio:light-dark(#3d5a29,#94b56f);--onleccio:light-dark(#f4f1ea,#12150f);
+--sky:light-dark(#2a64c4,#7ea9ef);--terra:light-dark(#8a5733,#cf946a);--ocra:light-dark(#9c7524,#d8b264);--lichen:light-dark(#c9cc95,#4f5330);
+--paper:light-dark(#fbf8f1,#1f2a21);--rock:light-dark(#cbc4b4,#2a3228);--cave:light-dark(#efebe2,#131b15);
+--skyl:light-dark(#a9c9ec,#1a2536);--leaf:light-dark(#3f5c2b,#2f4520);--leaf2:light-dark(#6b8a43,#4a6630);--earth:light-dark(#b39575,#3a3124);
+--coral:var(--terra);--sun:var(--ocra);--mint:var(--leccio);--lilac:var(--sky);--rose:var(--terra);
+--fd:Nunito,"Segoe UI",system-ui,sans-serif;--fs:"Instrument Serif",Georgia,serif}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--onbg);font:16px/1.55 var(--fd);overflow-x:clip;min-height:100vh}
+h1,h2,h3{font-family:var(--fd);font-weight:800;line-height:1.1;letter-spacing:-.01em;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,4.6vw,44px)}
+h2{font-size:23px}
+h3{font-size:18px}
+p{margin:0}
+button,input,select,textarea{font:inherit;color:inherit}
+img{max-width:100%;display:block}
+img.broken{visibility:hidden}
+.top{display:flex;align-items:center;gap:12px;padding:16px max(16px,4vw) 6px;max-width:1180px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:10px;font:800 28px var(--fd);letter-spacing:-.02em;margin-right:auto}
+.logo svg{width:46px;height:46px;flex:none}
+.who{display:flex;gap:6px;align-items:center}
+.av{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:700 14px var(--fd);color:#fff;border:2px solid var(--bg)}
+.ib{width:44px;height:44px;border-radius:10px;border:0;background:var(--card);color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.ib svg{width:22px;height:22px}
+.tabs{position:sticky;top:0;z-index:5;display:flex;gap:2px;overflow-x:auto;padding:8px max(16px,4vw) 8px;max-width:1180px;margin:0 auto;scrollbar-width:none;background:var(--bg)}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;position:relative;border:0;border-radius:14px 14px 6px 6px;padding:10px 15px;background:transparent;color:var(--onbg);font:700 15px var(--fd);cursor:pointer;min-height:44px}
+.tab:hover{background:#ffffff14}
+.tab[aria-current=page]{background:var(--card);color:var(--ink)}
+.tab .dot{position:absolute;top:8px;right:6px;width:8px;height:8px;border-radius:50%;background:var(--quartz)}
+.tabline{height:1px;background:var(--bgline);max-width:1180px;margin:0 auto}
+main{max-width:1180px;margin:0 auto;padding:22px max(16px,4vw) 80px}
+.head{display:flex;flex-wrap:wrap;align-items:end;gap:10px 16px;margin-bottom:18px}
+.head h1{margin-right:auto}
+.head .lead{flex:0 0 100%;color:color-mix(in srgb,currentColor 76%,transparent)}
+#room-name{color:var(--onbg)}
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;align-items:start}
+@media(min-width:860px){.cols{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.cols.even{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.stack{display:grid;gap:16px}
+.card,.tcard,.block,.banner,.chip,.pill,.btn.ghost,.hero .cap span,.paper{color:var(--ink)}
+.card{background:var(--card);border:0;border-radius:12px;padding:16px}
+.card h3{margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.card h3 .n{margin-left:auto;font:600 14px var(--fd);color:var(--soft)}
+.muted{color:color-mix(in srgb,currentColor 72%,transparent)}
+.small{font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 16px;border-radius:10px;border:1.5px solid currentColor;background:transparent;font-weight:600;cursor:pointer;white-space:nowrap;text-decoration:none}
+.btn:hover{background:color-mix(in srgb,currentColor 8%,transparent)}
+.btn.pri{background:var(--niche);color:var(--onniche);border-color:var(--niche)}
+.btn.sun{background:var(--leccio);color:var(--onleccio);border-color:var(--leccio)}
+.btn.ghost{border-color:var(--line);background:var(--card)}
+.btn.quartz{background:var(--quartz);color:#2b1a20;border-color:var(--quartz)}
+.btn.danger{border-color:var(--terra);color:var(--terra)}
+.btn:disabled{opacity:.5;cursor:default}
+.btn:focus-visible,.ib:focus-visible,.tab:focus-visible,.ck:focus-visible,.rt:focus-visible,.chip:focus-visible,g.room:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.row2{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input,select,textarea{min-height:44px;border:1.5px solid var(--line);border-radius:10px;background:var(--field);color:var(--ink);padding:8px 12px;font-size:16px;width:100%}
+textarea{min-height:90px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--sky)}
+input[type=checkbox]{width:22px;height:22px;min-height:0;accent-color:var(--leccio)}
+.add{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.add input,.add select{flex:1 1 160px}
+.add .btn{flex:none}
+.fl{display:grid;gap:4px;font-size:14px;font-weight:600;color:var(--soft)}
+.fl>span{padding-left:2px}
+.fl input,.fl select,.fl textarea{color:var(--ink);font-weight:400}
+.ckl{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:600;min-height:44px}
+.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+ul.list{list-style:none;margin:0;padding:0;display:grid}
+.row{display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line);min-height:52px}
+.row:last-child{border-bottom:0}
+.ck{flex:none;width:26px;height:26px;border-radius:7px;border:2px solid var(--ink);background:var(--card);cursor:pointer;display:grid;place-items:center;padding:0}
+.ck.on{background:var(--leccio);border-color:var(--leccio)}
+.ck.on::after{content:"";width:11px;height:6px;border:2.5px solid var(--onleccio);border-top:0;border-right:0;transform:translateY(-2px) rotate(-45deg)}
+.rt{flex:1;text-align:left;background:none;border:0;padding:10px 0;cursor:pointer;display:grid;gap:1px;min-height:44px}
+.rt .t{font-weight:600}
+.rt .s{font-size:14px;color:var(--soft)}
+.row.done .t{text-decoration:line-through;color:var(--soft)}
+.cc{flex:none;font-size:13px;font-weight:700;border:1px solid var(--line);border-radius:8px;padding:1px 8px;color:var(--soft)}
+.pill{flex:none;border:1.5px solid var(--ink);border-radius:999px;padding:4px 12px;font-weight:600;font-size:14px;cursor:pointer;background:var(--card);min-height:36px;white-space:nowrap}
+.pill.ok{background:color-mix(in srgb,var(--leccio) 18%,var(--card))}
+.pill.poco{background:color-mix(in srgb,var(--ocra) 30%,var(--card))}
+.pill.finito{background:color-mix(in srgb,var(--terra) 30%,var(--card))}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:6px 14px;font-weight:600;cursor:pointer;min-height:40px;display:inline-flex;gap:8px;align-items:center}
+.chip b{font-size:13px;background:var(--terra);color:var(--card);border-radius:8px;padding:0 7px}
+.chip b.t{background:var(--sky)}
+.empty{color:color-mix(in srgb,currentColor 72%,transparent);padding:14px 2px}
+.banner{border:0;border-left:4px solid var(--ocra);border-radius:8px;padding:10px 14px;margin-bottom:16px;background:var(--card);font-weight:600}
+.plan{width:100%;height:auto;display:block}
+.plan .rf{stroke:var(--ink);stroke-width:2.5;fill:var(--cave)}
+.plan g.room{cursor:pointer}
+.plan g.room:hover .rf,.plan g.room:focus .rf{stroke:var(--sky);stroke-width:4}
+.plan .rl{font:800 26px var(--fd);fill:var(--ink);paint-order:stroke;stroke:var(--cave);stroke-width:6px;stroke-linejoin:round}
+.plan .bt{font:800 17px var(--fd);fill:var(--card);text-anchor:middle}
+.plan .fu{stroke:var(--ink);stroke-width:2;stroke-linejoin:round;fill:var(--card)}
+.plan .fl0{fill:none}
+.hero{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:16/9;max-height:380px;width:100%;background:var(--skyl)}
+.hero img,.hero svg{width:100%;height:100%;object-fit:cover}
+.hero .cap{position:absolute;left:12px;bottom:12px;right:12px;display:flex;gap:8px;align-items:end;justify-content:space-between}
+.hero .cap span{background:var(--card);border-radius:8px;padding:4px 12px;font:italic 400 21px var(--fs)}
+.big{font:800 clamp(28px,5vw,40px)/1 var(--fd);letter-spacing:-.02em}
+.miss{display:flex;flex-wrap:wrap;gap:8px}
+.miss .btn svg{width:18px;height:18px;fill:none;stroke:var(--terra);stroke-width:2.6}
+.nov li{padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.nov .nv{background:none;border:0;padding:0;margin:0;text-align:left;width:100%;cursor:pointer;color:inherit;font:inherit;min-height:36px}
+.nov .nv:hover{text-decoration:underline}
+.cma{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:2px;margin-top:2px}
+.made{display:inline-flex;flex-wrap:wrap;gap:2px;margin-right:auto}
+.xb.tag{color:var(--leccio);font-size:13px;min-height:30px;padding:0 4px;text-align:left}
+.flash{outline:3px solid var(--quartz);outline-offset:3px;transition:outline-color 1.6s}
+.nov li:last-child{border:0}
+.nov time{display:block;font-size:13px;color:var(--soft)}
+.paper{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:4px;padding:22px 22px 24px;font:italic 400 28px/1.25 var(--fs);box-shadow:0 2px 0 var(--line);position:relative;white-space:pre-wrap;overflow-wrap:anywhere}
+.paper small{display:block;font:500 14px var(--fd);font-style:normal;color:var(--soft);margin-top:14px}
+.notes{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.notes .paper{font-size:23px;padding:16px 16px 18px}
+.notes .paper:nth-child(3n+2){background:color-mix(in srgb,var(--lichen) 35%,var(--paper))}
+.notes .paper:nth-child(3n){background:color-mix(in srgb,var(--rock) 40%,var(--paper))}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.tcard{background:var(--card);border:2px solid transparent;border-radius:12px;overflow:hidden;cursor:pointer;text-align:left;padding:0;display:grid}
+.tcard:hover{border-color:var(--quartz)}
+.tcard .cv{aspect-ratio:16/8;background:var(--skyl);overflow:hidden}
+.tcard .cv img,.tcard .cv svg{width:100%;height:100%;object-fit:cover}
+.sech{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:6px 0 12px}
+.sech h2{margin:0}
+.eshelf{display:grid;grid-template-columns:minmax(0,200px) minmax(0,1fr);gap:20px;align-items:center}
+.shelf{width:100%;height:auto;max-height:150px}
+@media(max-width:600px){.eshelf{grid-template-columns:minmax(0,1fr)}.shelf{max-width:200px}}
+.icard{grid-template-columns:72px minmax(0,1fr);align-items:center}
+.icard .iic,.icard .iph{width:52px;height:52px;margin:14px 0 14px 16px;border-radius:12px;object-fit:cover}
+.iic.big,.iph.big{width:84px;height:84px;border-radius:16px;object-fit:cover}
+.idone{opacity:.72}
+.eidea{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center}
+.wcard{grid-template-columns:76px minmax(0,1fr);align-items:center}
+.wcard .btl,.wcard .wph{width:56px;height:150px;margin:12px 0 12px 16px;object-fit:cover;border-radius:6px}
+.btl.big,.wph.big{width:84px;height:220px;object-fit:cover;border-radius:8px}
+.tcard .bd{padding:12px 14px 14px;display:grid;gap:4px}
+.st{display:inline-block;font-size:13px;font-weight:700;border-radius:6px;padding:1px 8px;background:color-mix(in srgb,var(--c,var(--rock)) 24%,var(--card));border:1px solid color-mix(in srgb,var(--c,var(--rock)) 50%,var(--card))}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.cal .dh{text-align:center;font-size:13px;font-weight:700;color:var(--soft);padding:4px 0}
+.cal button{aspect-ratio:1;min-height:40px;border:1px solid var(--line);border-radius:8px;background:var(--card);cursor:pointer;display:grid;align-content:space-between;justify-items:center;padding:4px 2px;font-weight:600;font-size:15px}
+.cal button.tod{border-color:var(--ink);border-width:2px}
+.cal button.sel{background:color-mix(in srgb,var(--sky) 22%,var(--card))}
+.cal button.trip{background:color-mix(in srgb,var(--leccio) 16%,var(--card))}
+.cal .ds{display:flex;gap:2px}
+.cal .ds i{width:6px;height:6px;border-radius:50%;background:var(--terra)}
+.cal .ds i.t{background:var(--sky)}
+.cal .blank{visibility:hidden}
+.day{font:800 17px var(--fd);margin:14px 0 4px}
+.jar{width:100%;height:auto;max-height:260px}
+.block{border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:8px;background:var(--card)}
+.block .bh{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;color:var(--soft)}
+.block .bh .x{margin-left:auto}
+.xb{border:0;background:none;cursor:pointer;color:var(--soft);font-size:15px;font-weight:600;min-height:36px;padding:0 8px}
+.cmts{display:grid;gap:8px;margin-top:6px}
+.cm{background:color-mix(in srgb,var(--c) 10%,var(--card));border:1px solid color-mix(in srgb,var(--c) 35%,var(--line));border-radius:12px 12px 12px 3px;padding:8px 12px}
+.cm.me{border-radius:12px 12px 3px 12px;justify-self:end}
+.cm b{font-size:13px}
+.cm p{overflow-wrap:anywhere;white-space:pre-wrap}
+.cm time{font-size:12px;color:var(--soft);margin-left:6px}
+.prog{height:12px;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden;background:var(--card)}
+.prog i{display:block;height:100%;background:var(--leccio)}
+.tl{border-left:2px solid currentColor;margin-left:8px;padding-left:18px;display:grid;gap:14px}
+.tl .ev{position:relative;cursor:pointer;text-align:left;width:100%}
+.tl .ev::before{content:"";position:absolute;left:-28px;top:20px;width:14px;height:14px;border-radius:50%;background:var(--c,var(--leccio));border:2px solid var(--onbg)}
+.tl .yr{font:800 24px var(--fd);margin:8px 0 -4px -8px}
+.thumb{width:100%;max-height:220px;object-fit:cover;border-radius:10px;margin-top:8px}
+.stat{display:flex;gap:20px;flex-wrap:wrap}
+.stat div{display:grid}
+.stat b{font:800 32px/1 var(--fd)}
+.stat span{font-size:14px;color:var(--soft)}
+#sheetwrap{position:fixed;inset:0;z-index:20;display:none;background:color-mix(in srgb,#0b0d08 50%,transparent);align-items:end;justify-content:center}
+#sheetwrap.on{display:flex}
+#sheet{background:var(--card);color:var(--ink);width:100%;max-width:620px;max-height:92vh;overflow:auto;border-radius:16px 16px 0 0;border:0;padding:18px max(16px,3vw) 28px;display:grid;gap:14px}
+@media(min-width:700px){#sheetwrap{align-items:center}#sheet{border-radius:16px}}
+.sh{display:flex;align-items:center;gap:10px}
+.sh h2{margin-right:auto}
+#toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:30;background:var(--niche);color:var(--onniche);border-radius:10px;padding:10px 12px 10px 16px;display:none;align-items:center;gap:12px;font-weight:600;max-width:calc(100% - 32px)}
+#toast.on{display:flex}
+body.login .ib,body.login .who{display:none}
+.login-card{max-width:440px;margin:6vh auto 0;display:grid;gap:14px;justify-items:start}
+.login-card .lg{width:84px;height:84px}
+.login-card form{display:grid;gap:10px;width:100%}
+.code{font:800 28px var(--fd);letter-spacing:.3em;text-align:center}
+#saveind{position:fixed;right:16px;bottom:76px;z-index:31;background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font-weight:700;font-size:14px;display:none;box-shadow:0 2px 0 var(--line)}
+#saveind.on{display:block}
+#saveind.ok{color:var(--leccio)}
+#saveind.err{color:var(--terra)}
+.fatto{margin-top:4px}
+#toast button{flex:none;background:var(--onniche);color:var(--niche);border:0;border-radius:8px;padding:8px 12px;font-weight:700;cursor:pointer;min-height:40px}
+.sw{display:flex;gap:10px;flex-wrap:wrap}
+.sw button{width:40px;height:40px;border-radius:50%;border:3px solid var(--card);cursor:pointer;box-shadow:0 0 0 1.5px var(--line)}
+.sw button[aria-pressed=true]{box-shadow:0 0 0 3px var(--ink)}
+.found{animation:rise .5s ease-out}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.found{animation:none}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media(max-width:600px){h2{font-size:21px}.card{padding:14px}.paper{font-size:25px}.tab{padding:9px 12px;font-size:15px}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="logo"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><clipPath id="lh"><path d="M22 43C10 35 4 28 4 20.5 4 14.5 8.5 10.5 13.5 10.5 17 10.5 20 12.5 22 15.5 24 12.5 27 10.5 30.5 10.5 35.5 10.5 40 14.5 40 20.5 40 28 34 35 22 43Z"/></clipPath></defs><g clip-path="url(#lh)"><path d="M0 8H14L18 24 0 22Z" fill="#fce3e9"/><path d="M30 8H44V22L26 24Z" fill="#f4bfcc"/><path d="M14 8 22 15.5 30 8 26 24H18Z" fill="#fff4f6"/><path d="M0 22 18 24 22 46Z" fill="#e79bae"/><path d="M44 22 26 24 22 46Z" fill="#efafbf"/><path d="M18 24H26L22 46Z" fill="#f9d6de"/></g><path d="M22 43C10 35 4 28 4 20.5 4 14.5 8.5 10.5 13.5 10.5 17 10.5 20 12.5 22 15.5 24 12.5 27 10.5 30.5 10.5 35.5 10.5 40 14.5 40 20.5 40 28 34 35 22 43Z" fill="none" stroke="#b9637c" stroke-width="1.3"/><path d="M10 15.5l1 2.2 2.2 1-2.2 1-1 2.2-1-2.2-2.2-1 2.2-1z" fill="#fff"/><g transform="translate(32 12) rotate(-15) scale(.8)"><circle cx="-17" cy="8" r="1.1" fill="#d6e8fb"/><circle cx="-20" cy="5.5" r=".8" fill="#d6e8fb"/><path d="M-3 1.6C-6 5-9.5 6.2-12.5 6.2-9.5 4.2-7 2.4-6 1.2Z" fill="#cfe3f7" stroke="#2f5d8c" stroke-width=".8" stroke-linejoin="round"/><path d="M-9 0L-14 -4.5-12.4 .2-15.5 5.5Z" fill="#3f6f9e" stroke="#2f5d8c" stroke-width=".8" stroke-linejoin="round"/><path d="M-10 0C-6 -3.4 4 -3.6 10 0 4 3-6 3-10 0Z" fill="#a9c9ea" stroke="#2f5d8c" stroke-width=".9"/><path d="M-8.5 -1C-3 -3 3.5 -3 9 -.6" fill="none" stroke="#3f6f9e" stroke-width="1.3" stroke-linecap="round"/><path d="M3 -1.4C0 -8-6 -11.5-12.5 -11.5-7.5 -8.2-3.6 -4.2-2.4 -1Z" fill="#e3effc" stroke="#2f5d8c" stroke-width=".8" stroke-linejoin="round"/><path d="M0 -2.2-8 -9M-2 -1.8-10 -7.4" stroke="#7aa3cc" stroke-width=".5"/><circle cx="7" cy="-.5" r=".95" fill="#1d2f42"/></g></svg>Pippi</div>
+  <div class="who" id="who"></div>
+  <button class="ib" data-act="search" aria-label="Cerca in Pippi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg></button>
+  <button class="ib" data-act="settings" aria-label="Impostazioni e condivisione"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+</header>
+<nav class="tabs" id="tabs" aria-label="Sezioni"></nav>
+<div class="tabline"></div>
+<main id="view"><p class="empty">Sto aprendo il quaderno…</p></main>
+<div id="sheetwrap"><div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title"></div></div>
+<div id="saveind" role="status" aria-live="polite"></div>
+<div id="toast" role="status"><span id="toast-t"></span><button id="toast-b" hidden></button></div>
+<input type="file" id="file" accept="image/*" class="sr" tabindex="-1" aria-hidden="true">
+<script src="vendor/supabase.js"></script>
+<script src="config.js"></script>
+<script src="db.js"></script>
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const rid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const now=()=>Date.now();
+const z=n=>String(n).padStart(2,'0');
+const iso=d=>d.getFullYear()+'-'+z(d.getMonth()+1)+'-'+z(d.getDate());
+const today=()=>iso(new Date());
+const MESI=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
+const fmtD=s=>{if(!s)return '';const p=String(s).split('-').map(Number);if(!p[1])return '';return p[2]+' '+MESI[p[1]-1]+(p[0]!==new Date().getFullYear()?' '+p[0]:'')};
+const fmtT=ts=>{const d=new Date(ts);return fmtD(iso(d))+', '+z(d.getHours())+':'+z(d.getMinutes())};
+const daysTo=s=>Math.round((new Date(s+'T12:00')-new Date(today()+'T12:00'))/864e5);
+const rel=n=>n===0?'oggi':n===1?'domani':n===-1?'ieri':n>0?'tra '+n+' giorni':(-n)+' giorni fa';
+const eur=v=>(Number(v)||0).toLocaleString('it-IT',{style:'currency',currency:'EUR',maximumFractionDigits:0});
+
+const SECS=[['home','Home','--sun'],['casa','Casa','--coral'],['spesa','Spesa','--mint'],['agenda','Agenda','--sky'],['viaggi','Viaggi','--lilac'],['sogni','Sogni','--rose'],['cantina','Cantina','--terra'],['idee','Idee','--ocra'],['barattolo','Barattolo','--sun'],['diario','Diario','--mint']];
+const REP=[['frutta','Frutta e verdura'],['frigo','Frigo e freschi'],['dispensa','Dispensa'],['surgelati','Surgelati'],['casa','Casa e pulizia'],['persona','Cura persona'],['farmacia','Farmacia'],['altro','Altro']];
+const ROOMS=[
+ {id:'cucina',name:'Cucina',x:20,y:20,w:240,h:180},
+ {id:'bagno',name:'Bagno',x:20,y:200,w:240,h:140},
+ {id:'studio',name:'Studio',x:20,y:340,w:240,h:160},
+ {id:'soggiorno',name:'Soggiorno',x:260,y:20,w:380,h:250},
+ {id:'camera',name:'Camera',x:260,y:270,w:380,h:230},
+ {id:'giro',name:'In giro',x:686,y:200,w:106,h:240}];
+const GREET=['Ciao Pippi, ti amo','Ciao amore','Ti amo Pippi','Ciao Pippi, sei il mio amore','Ti amo tanto'];
+const MISS=['Mi manchi','Ho bisogno di un abbraccio','Penso a te','Ne parliamo dopo. Ti amo'];
+const COLS=['#8a5733','#2a64c4','#3d5a29','#9c7524','#6a4c78','#3f7a80'];
+const KN={shop:'Da comprare',todo:'Da fare',where:'Dove sta',pantry:'Dispensa',bag:'Da portare',rem:'Promemoria',mem:'Ricordo',trip:'Viaggio',dream:'Sogno',note:'Bigliettino',wine:'Vino',idea:'Idea'};
+const NOVW={shop:'alla spesa',todo:'alle cose da fare',where:'a «dove sta»',pantry:'alla dispensa',bag:'alla borsa',rem:'all’agenda',trip:'ai viaggi',dream:'ai sogni',mem:'al diario',wine:'alla cantina',idea:'alle idee'};
+const KSEC={shop:'spesa',todo:'casa',where:'casa',pantry:'casa',bag:'casa',rem:'agenda',trip:'viaggi',dream:'sogni',mem:'diario',wine:'cantina',idea:'idee'};
+const STATI=[['idea','Idea'],['prog','In programma'],['fatto','Fatto']];
+const PANTRY=[['ok','C’è'],['poco','Sta finendo'],['finito','Finito']];
+const PSPOT=[['frigo','Frigo'],['freezer','Freezer'],['dispensa','Dispensa']];
+const HEART='<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28C6 21 3 15 3 10.5 3 6.5 6 4 9.5 4c2.6 0 4.6 1.5 6.5 4 1.9-2.5 3.9-4 6.5-4C26 4 29 6.5 29 10.5 29 15 26 21 16 28z"/></svg>';
+
+const S={db:null,assets:null,dl:null,me:null,demo:false,ro:false,err:null,slow:false,loaded:false,membersLoaded:false,
+ items:new Map(),pending:new Set(),comments:[],members:{},meta:{},priv:{},route:'home',room:null,roomTab:null,trip:null,dream:null,
+ greet:GREET[Math.floor(Math.random()*GREET.length)],calSel:null,cal:today().slice(0,7),find:'',sheets:[],noteSeen:new Set(),onboarded:false,pnames:{},user:null,page:null,wine:null,wfilt:'',idea:null,localImgs:{},photoTo:null,pick:null};
+
+/* ---------- lettura ---------- */
+const all=k=>[...S.items.values()].filter(i=>i.kind===k);
+const nameOf=u=>(S.members[u]&&S.members[u].name)||S.pnames[u]||(u===S.me?'Tu':'Qualcuno');
+const titleOf=it=>it.title||(it.kind==='mem'?'Pagina senza titolo':'Senza titolo');
+const colorOf=u=>(S.members[u]&&S.members[u].color)||'#c9cede';
+const other=()=>Object.keys(S.members).find(u=>u!==S.me);
+const roomName=id=>(S.meta.rooms&&S.meta.rooms[id])||(ROOMS.find(r=>r.id===id)||{}).name||id;
+const cCount=id=>S.comments.filter(c=>c.on===id).length;
+const turn=()=>S.meta.turn&&S.members[S.meta.turn]?S.meta.turn:S.me;
+const BLANK='data:image/gif;base64,R0lGODlhAQABAAAAACw=';
+const photoUrl=id=>{if(!id)return '';const s=String(id);if(s.startsWith('local:'))return S.localImgs[s]||BLANK;if(s.startsWith('sb:'))return (S.assets&&S.assets.url(s))||BLANK;return BLANK};
+const shopIn=r=>all('shop').filter(i=>i.on&&!i.done&&i.room===r);
+const todoIn=r=>all('todo').filter(i=>!i.done&&i.room===r);
+const byAt=(a,b)=>(b.at||0)-(a.at||0);
+function hideKey(n){const h=n.hide||'now';if(h.startsWith('item:')&&!S.items.has(h.slice(5)))return 'sec:home';if(h.startsWith('room:')&&!ROOMS.some(r=>'room:'+r.id===h))return 'sec:home';return h}
+function notesWaiting(){const t=today();return all('note').filter(n=>!n.found&&n.by!==S.me&&(!n.openAt||n.openAt<=t))}
+function placeLabel(k){if(!k||k==='now')return 'appena aperta l’app';const i=k.indexOf(':'),t=k.slice(0,i),v=k.slice(i+1);
+ if(t==='sec')return 'nella pagina '+((SECS.find(s=>s[0]===v)||[])[1]||v);if(t==='room')return 'in '+roomName(v);
+ const it=S.items.get(v);return it?'dentro «'+it.title+'»':'da qualche parte'}
+function novita(){
+ const seen=S.priv.seen||0,out=[];
+ for(const it of S.items.values()){
+  if(it.kind==='note'){if(it.by===S.me&&it.found&&it.found>seen&&it.foundBy&&it.foundBy!==S.me)out.push({at:it.found,sec:'barattolo',ref:'sec:barattolo',t:nameOf(it.foundBy)+' ha trovato il tuo bigliettino '+(it.foundIn||'')});continue}
+  if(it.by&&it.by!==S.me&&(it.at||0)>seen)out.push({at:it.at,sec:KSEC[it.kind]||'home',ref:it.id,t:nameOf(it.by)+' ha aggiunto «'+titleOf(it)+'» '+(NOVW[it.kind]||'')});
+ }
+ for(const c of S.comments){if(c.by!==S.me&&c.at>seen){const it=S.items.get(c.on);out.push({at:c.at,sec:it?KSEC[it.kind]:c.on.startsWith('room:')?'casa':c.on.startsWith('sec:')?c.on.slice(4):'home',ref:c.on,fl:'cmr-'+c.id,t:nameOf(c.by)+' ha commentato '+refLabel(c.on)+': '+c.text})}}
+ return out.sort((a,b)=>b.at-a.at);
+}
+
+/* ---------- scrittura ---------- */
+const chains={};
+let pend=0,indT=0;
+function ind(st){const el=$('#saveind');if(!el)return;clearTimeout(indT);el.className='on '+st;el.textContent=st==='busy'?'Salvo…':st==='ok'?(S.net&&!S.net.online?'✓ Salvato sul telefono':'✓ Salvato'):'Non salvato';if(st!=='busy')indT=setTimeout(()=>el.className='',st==='ok'?1600:4000)}
+function q(path,fn){pend++;ind('busy');const p=(chains[path]||Promise.resolve()).then(fn).then(()=>{pend--;if(!pend)ind('ok');return true},e=>{pend--;ind('err');fail(e);return false});chains[path]=p;return p}
+function fail(e){console.warn(e);const c=e&&e.code;
+ if(c==='invalid_argument'&&!S.ro){S.ro=true;render();toast('Non hai il permesso di modificare: questa email non è tra quelle ammesse.');return}
+ toast(c==='quota_exceeded'?'Lo spazio dell’app è pieno: eliminate qualcosa di vecchio.':c==='revoked'?'L’accesso a Pippi non è più disponibile.':'Non sono riuscito a salvare. Riprova tra poco.')}
+function guard(){if(S.ro){toast('Qui puoi solo guardare.');return true}return false}
+function add(kind,data,msg){if(guard())return null;const id=rid(),t=now();const body=Object.assign({kind},data,{by:S.me,at:t,upd:t});
+ S.pending.add(id);setTimeout(()=>S.pending.delete(id),9000);q('items/'+id,()=>S.db.doc('items/'+id).set(body)).then(ok=>{if(!ok)return;S.flash='r-'+id;setTimeout(flashNow,180);if(msg!==false)toast(msg||('✓ «'+titleOf(body)+'» aggiunto '+(NOVW[kind]||'')).trim())});return id}
+function upd(id,patch){if(guard())return;if(!S.items.has(id))return;q('items/'+id,()=>S.db.doc('items/'+id).update(Object.assign({},patch,{upd:now()})))}
+function del(id,label){const it=S.items.get(id);if(!it||guard())return;const body=JSON.parse(JSON.stringify(it));delete body.id;
+ q('items/'+id,()=>S.db.doc('items/'+id).delete());
+ toast((label||'Eliminato')+'.','Annulla',()=>q('items/'+id,()=>S.db.doc('items/'+id).set(body)))}
+function setMeta(patch){if(guard())return;S.meta=Object.assign({},S.meta,patch);const b=JSON.parse(JSON.stringify(S.meta));q('meta/home',()=>S.db.doc('meta/home').set(b));render()}
+function addComment(on,text){if(guard())return;const id=rid();q('comments/'+id,()=>S.db.doc('comments/'+id).set({on,text,by:S.me,at:now()})).then(ok=>{if(ok){S.flash='cmr-'+id;setTimeout(flashNow,180)}})}
+function delComment(id){const c=S.comments.find(x=>x.id===id);if(!c||guard())return;const body=Object.assign({},c);delete body.id;q('comments/'+id,()=>S.db.doc('comments/'+id).delete());toast('Commento eliminato.','Annulla',()=>q('comments/'+id,()=>S.db.doc('comments/'+id).set(body)))}
+function setSeen(){const t=now();S.priv=Object.assign({},S.priv,{seen:t});q('priv',()=>S.db.doc('data/users/'+S.me+'/state').set({seen:t}).catch(()=>{}));render()}
+function toggle(id){const it=S.items.get(id);if(!it)return;const d=!it.done;upd(id,{done:d,doneAt:d?now():0})}
+function clone(x){return JSON.parse(JSON.stringify(x||null))}
+
+/* ---------- foto ---------- */
+async function shrink(file){try{const b=await createImageBitmap(file);const k=Math.min(1,1600/Math.max(b.width,b.height));const c=document.createElement('canvas');c.width=Math.round(b.width*k);c.height=Math.round(b.height*k);c.getContext('2d').drawImage(b,0,0,c.width,c.height);const out=await new Promise(r=>c.toBlob(r,'image/jpeg',.85));return out||file}catch(e){return file}}
+async function uploadPhoto(file){
+ if(S.demo){const id='local:'+rid();S.localImgs[id]=URL.createObjectURL(file);return id}
+ if(!S.assets){toast('Le foto si caricano solo dopo l’accesso.');return null}
+ toast('Carico la foto…');
+ try{const blob=await shrink(file);if(S.net&&!S.net.online){toast('Sei offline: la foto si può caricare quando torna la rete.');return null}const r=await S.assets.upload(blob);toast('✓ Foto caricata.');return r.id}
+ catch(e){toast(e&&e.code==='too_large'?'La foto è troppo grande.':e&&e.code==='unsupported_type'?'Questo formato di foto non è supportato.':'Non sono riuscito a caricare la foto.');return null}}
+function pickPhoto(target){if(guard())return;S.photoTo=target;const f=$('#file');f.value='';f.click()}
+$('#file').addEventListener('change',async e=>{const file=e.target.files&&e.target.files[0];const t=S.photoTo;if(!file||!t)return;const id=await uploadPhoto(file);if(!id)return;
+ if(t.kind==='draft'){if(S.wdraft){S.wdraft.photo=id;render()}}
+ else if(t.kind==='meta')setMeta({photo:id});
+ else if(t.kind==='item')upd(t.id,{[t.f]:id});
+ else if(t.kind==='block'){const it=S.items.get(t.id);if(!it)return;const bl=getBlocks(it);const b=bl.find(x=>x.id===t.b);if(b){b.photo=id;upd(t.id,{blocks:bl})}}});
+
+/* ---------- interfaccia di base ---------- */
+let toastTimer;
+function toast(t,btn,fn){const el=$('#toast'),b=$('#toast-b');$('#toast-t').textContent=t;b.hidden=!btn;b.textContent=btn||'';b.onclick=fn?()=>{fn();el.classList.remove('on')}:null;el.classList.add('on');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('on'),btn?6500:3200)}
+function confetti(){}
+const DL={save:async({filename,data})=>{const type=filename.endsWith('.json')?'application/json':filename.endsWith('.html')?'text/html':'text/plain';const blob=data instanceof Blob?data:new Blob([data],{type});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=filename;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1500);return{status:'saved'}}};
+function paint(el,html){const keep={};el.querySelectorAll('input[id],textarea[id],select[id]').forEach(i=>{if(i.dataset.dirty)keep[i.id]=i.type==='checkbox'?i.checked:i.value});
+ const a=document.activeElement;let fid=null,s1=null,s2=null;if(a&&el.contains(a)&&a.id){fid=a.id;try{s1=a.selectionStart;s2=a.selectionEnd}catch(e){}}
+ const st=el.scrollTop;el.innerHTML=html;
+ for(const k in keep){const i=document.getElementById(k);if(i&&el.contains(i)){if(i.type==='checkbox')i.checked=keep[k];else i.value=keep[k];i.dataset.dirty='1'}}
+ if(fid){const i=document.getElementById(fid);if(i&&el.contains(i)){i.focus({preventScroll:true});try{if(s1!=null)i.setSelectionRange(s1,s2)}catch(e){}}}
+ el.scrollTop=st}
+let raf=0;function schedule(){if(!raf)raf=requestAnimationFrame(()=>{raf=0;render()})}
+function go(r){S.route=r;S.room=null;S.trip=null;S.dream=null;S.page=null;S.wine=null;S.idea=null;S.calSel=null;if(location.hash!=='#'+r)history.replaceState(null,'','#'+r);render();window.scrollTo(0,0);const t=$('.tab[aria-current]');if(t)t.scrollIntoView({inline:'nearest',block:'nearest'})}
+
+function render(){
+ if(S.needLogin||S.notAllowed){document.body.classList.add('login');$('#tabs').innerHTML='';$('#who').innerHTML='';paint($('#view'),loginHTML());renderSheet();return}
+ document.body.classList.remove('login');
+ const nov=novita(),secs=new Set(nov.map(n=>n.sec));
+ $('#tabs').innerHTML=SECS.map(([id,n,c])=>`<button class="tab" style="--c:var(${c})" data-act="go" data-r="${id}" ${S.route===id?'aria-current="page"':''}>${n}${secs.has(id)&&S.route!==id?'<span class="dot" aria-label="novità"></span>':''}</button>`).join('');
+ const ms=Object.entries(S.members);
+ $('#who').innerHTML=ms.map(([u,m])=>`<span class="av" style="background:${esc(m.color||'#ccc')}" title="${esc(nameOf(u))}">${esc((nameOf(u)||'?').slice(0,1).toUpperCase())}</span>`).join('');
+ let pre='';
+ if(S.demo)pre+='<div class="banner">Modalità prova con esempi: manca la configurazione di Supabase in config.js, quindi qui niente viene salvato.</div>';
+ else if(S.err)pre+=`<div class="banner">${S.err==='setup'?'Non trovo le tabelle di Pippi nel database: hai eseguito lo script SQL su Supabase?':'Non riesco a leggere i dati in questo momento. Riprova tra poco.'}</div>`;
+ else if(S.net&&!S.net.online)pre+=`<div class="banner">Sei offline: vedi l’ultima copia salvata sul telefono.${S.net.pending?' '+S.net.pending+(S.net.pending===1?' modifica parte':' modifiche partono')+' appena torna la rete.':''}</div>`;
+ else if(S.slow)pre+='<div class="banner">I dati non arrivano ancora: quello che vedi potrebbe non essere aggiornato.</div>';
+ if(S.ro&&!S.demo)pre+='<div class="banner">Puoi guardare ma non modificare: questa email non è tra quelle ammesse.</div>';
+ const v=VIEWS[S.route]||VIEWS.home;
+ paint($('#view'),pre+(S.loaded?v():'<p class="empty">Sto aprendo il quaderno…</p>'));
+ renderSheet();
+ if(S.loaded)checkNotes();
+ flashNow();
+}
+
+/* ---------- bigliettini nascosti ---------- */
+function curKeys(){const k=['now','sec:'+S.route];if(S.route==='casa'&&S.room)k.push('room:'+S.room);if(S.trip)k.push('item:'+S.trip);if(S.dream)k.push('item:'+S.dream);if(S.page)k.push('item:'+S.page);if(S.wine)k.push('item:'+S.wine);if(S.idea&&S.idea!=='new')k.push('item:'+S.idea);
+ const top=S.sheets[S.sheets.length-1];if(top&&top.type==='item')k.push('item:'+top.id);return k}
+function checkNotes(){const keys=curKeys();const found=notesWaiting().filter(n=>keys.includes(hideKey(n))&&!S.noteSeen.has(n.id));
+ if(!found.length)return;found.forEach(n=>{S.noteSeen.add(n.id);S.sheets.push({type:'found',id:n.id})});renderSheet()}
+
+/* ---------- disegni ---------- */
+const SEEDR=s=>()=>(s=s*16807%2147483647)/2147483647;
+function smooth(P){const n=P.length,f=v=>v.toFixed(1);let d='M'+f(P[0][0])+' '+f(P[0][1]);
+ for(let i=0;i<n;i++){const a=P[(i-1+n)%n],b=P[i],c=P[(i+1)%n],e=P[(i+2)%n];
+  d+='C'+f(b[0]+(c[0]-a[0])/6)+' '+f(b[1]+(c[1]-a[1])/6)+' '+f(c[0]-(e[0]-b[0])/6)+' '+f(c[1]-(e[1]-b[1])/6)+' '+f(c[0])+' '+f(c[1])}
+ return d+'Z'}
+function blob(x0,y0,x1,y1,n,j,seed){const r=SEEDR(seed),P=[];
+ for(let i=0;i<n;i++)P.push([x0+(x1-x0)*i/n,y0+(r()-.5)*j]);
+ for(let i=0;i<n;i++)P.push([x1+(r()-.5)*j,y0+(y1-y0)*i/n]);
+ for(let i=n;i>0;i--)P.push([x0+(x1-x0)*i/n,y1+(r()-.5)*j]);
+ for(let i=n;i>0;i--)P.push([x0+(r()-.5)*j,y0+(y1-y0)*i/n]);
+ return smooth(P)}
+const CHAMB=r=>({x:r.x+7,y:r.y+7,w:r.w-14,h:r.h-14});
+const GAPS=[[253,92,14,40,1],[110,193,40,14,0],[110,333,40,14,0],[440,263,40,14,0],[253,412,14,40,1],[633,150,40,40,1]];
+const GRAIN=id=>`<pattern id="${id}" width="23" height="19" patternUnits="userSpaceOnUse"><circle cx="3" cy="4" r="1.4" fill="var(--ink)" opacity=".28"/><circle cx="14" cy="11" r="1" fill="var(--ink)" opacity=".22"/><circle cx="19" cy="3" r="1.7" fill="var(--card)" opacity=".75"/><circle cx="8" cy="15" r="1.2" fill="var(--card)" opacity=".6"/><circle cx="17" cy="16" r=".9" fill="var(--ink)" opacity=".3"/></pattern>`;
+function furn(r,c){const{x:X,y:Y,w:W,h:H}=c,f='class="fu"';switch(r.id){
+ case 'cucina':return `<rect ${f} x="${X+10}" y="${Y+H-40}" width="${W-20}" height="30" rx="3"/><rect ${f} x="${X+22}" y="${Y+H-35}" width="38" height="20" rx="6"/>${[0,1].map(i=>[0,1].map(j=>`<circle ${f} cx="${X+W-74+i*20}" cy="${Y+H-31+j*12}" r="4.5"/>`).join('')).join('')}<circle ${f} cx="${X+82}" cy="${Y+92}" r="20"/><circle ${f} cx="${X+52}" cy="${Y+92}" r="7"/><circle ${f} cx="${X+112}" cy="${Y+92}" r="7"/><rect ${f} x="${X+W-48}" y="${Y+46}" width="36" height="54" rx="3"/><line ${f} x1="${X+W-48}" y1="${Y+66}" x2="${X+W-12}" y2="${Y+66}"/>`;
+ case 'bagno':return `<rect ${f} x="${X+W-100}" y="${Y+H-54}" width="88" height="42" rx="16"/><rect class="fu fl0" x="${X+W-92}" y="${Y+H-46}" width="72" height="26" rx="11"/><ellipse ${f} cx="${X+40}" cy="${Y+H-26}" rx="17" ry="12"/><ellipse ${f} cx="${X+89}" cy="${Y+H-36}" rx="11" ry="12"/><rect ${f} x="${X+76}" y="${Y+H-22}" width="26" height="10" rx="2"/>`;
+ case 'studio':return `<rect ${f} x="${X+10}" y="${Y+H-46}" width="124" height="34" rx="3"/><rect ${f} x="${X+48}" y="${Y+H-41}" width="34" height="24" rx="2"/><circle ${f} cx="${X+26}" cy="${Y+H-29}" r="8" style="fill:var(--lichen)"/><circle ${f} cx="${X+65}" cy="${Y+H-62}" r="11"/><rect ${f} x="${X+W-26}" y="${Y+38}" width="16" height="92" rx="2"/>${[0,1,2].map(i=>`<line ${f} x1="${X+W-26}" y1="${Y+61+i*23}" x2="${X+W-10}" y2="${Y+61+i*23}"/>`).join('')}`;
+ case 'soggiorno':return `<rect class="fu fl0" x="${X+80}" y="${Y+62}" width="200" height="106" rx="40" stroke-dasharray="5 6"/><rect ${f} x="${X+145}" y="${Y+95}" width="70" height="40" rx="4"/><rect ${f} x="${X+70}" y="${Y+H-56}" width="220" height="44" rx="10"/>${[0,1,2].map(i=>`<rect ${f} x="${X+80+i*70}" y="${Y+H-50}" width="60" height="22" rx="6"/>`).join('')}<rect ${f} x="${X+W-86}" y="${Y+86}" width="44" height="44" rx="12"/><circle ${f} cx="${X+30}" cy="${Y+H-30}" r="14" style="fill:var(--leaf2)"/><circle ${f} cx="${X+46}" cy="${Y+H-46}" r="9" style="fill:var(--leaf2)"/>`;
+ case 'camera':return `<rect ${f} x="${X+110}" y="${Y+44}" width="160" height="144" rx="8"/><rect ${f} x="${X+110}" y="${Y+100}" width="160" height="88" rx="8" style="fill:color-mix(in srgb,var(--lichen) 55%,var(--card))"/><rect ${f} x="${X+120}" y="${Y+54}" width="66" height="26" rx="7"/><rect ${f} x="${X+194}" y="${Y+54}" width="66" height="26" rx="7"/><rect ${f} x="${X+78}" y="${Y+46}" width="24" height="24" rx="3"/><rect ${f} x="${X+278}" y="${Y+46}" width="24" height="24" rx="3"/><rect ${f} x="${X+W-78}" y="${Y+H-76}" width="64" height="64" rx="3"/><line ${f} x1="${X+W-46}" y1="${Y+H-76}" x2="${X+W-46}" y2="${Y+H-12}"/>`;
+ case 'giro':{const x=r.x,y=r.y;return `<path class="fu fl0" d="M${x+35} ${y+82}c0-20 36-20 36 0" stroke-width="4"/><rect ${f} x="${x+13}" y="${y+78}" width="80" height="104" rx="24"/><path ${f} d="M${x+13} ${y+114}c0-28 80-28 80 0v8H${x+13}z" style="fill:var(--rock)"/><rect ${f} x="${x+29}" y="${y+140}" width="48" height="30" rx="8"/><circle ${f} cx="${x+53}" cy="${y+122}" r="4"/>`}}return ''}
+function planSVG(){
+ const rock=blob(6,6,654,514,9,10,5);
+ let s=`<svg class="plan" viewBox="-8 -8 816 536" role="group" aria-label="Pianta della casa: tocca una stanza"><defs><pattern id="ph" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="9" stroke="var(--ink)" stroke-width="1.1" opacity=".22"/></pattern>${GRAIN('pg')}</defs>`;
+ s+=`<path d="${rock}" fill="var(--rock)"/><path d="${rock}" fill="url(#ph)"/><path d="${rock}" fill="url(#pg)"/><path d="${rock}" fill="none" stroke="var(--ink)" stroke-width="2.5"/>`;
+ s+='<path d="M673 170C690 170 698 186 704 210" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-dasharray="1 8" stroke-linecap="round"/>';
+ for(const r of ROOMS){const g=r.id==='giro';const b=g?all('bag').filter(i=>!i.done).length:shopIn(r.id).length,t=todoIn(r.id).length,nm=roomName(r.id);
+  const c=g?r:CHAMB(r);const fs=nm.length>10?21:26;
+  const lab=g?`<text class="rl" x="${r.x+r.w/2}" y="${r.y+r.h-16}" text-anchor="middle" style="font-size:${fs}px;stroke:var(--card)">${esc(nm)}</text>`:`<text class="rl" x="${c.x+14}" y="${c.y+32}" style="font-size:${fs}px">${esc(nm)}</text>`;
+  const bx=c.x+c.w-20,by=c.y+22;
+  const badge=(n,cx,col)=>n?`<circle cx="${cx}" cy="${by}" r="15" fill="var(${col})" stroke="var(--card)" stroke-width="2"/><text class="bt" x="${cx}" y="${by+6}">${n>99?'99':n}</text>`:'';
+  s+=`<g class="room" data-act="room" data-id="${r.id}" tabindex="0" role="button" aria-label="${esc(nm)}: ${b} ${g?'da portare':'da comprare'}, ${t} da fare">`
+   +(g?`<rect class="rf" x="${r.x}" y="${r.y}" width="${r.w}" height="${r.h}" rx="18" style="fill:color-mix(in srgb,var(--card) 55%,transparent);stroke-dasharray:6 7"/>`:`<rect class="rf" x="${c.x}" y="${c.y}" width="${c.w}" height="${c.h}" rx="20"/>`)
+   +furn(r,c)+lab+badge(b,bx,g?'--ocra':'--terra')+badge(t,bx-36,'--sky')+'</g>'}
+ for(const[x,y,w,h,hz]of GAPS){s+=hz?`<rect x="${x-2}" y="${y+1.5}" width="${w+4}" height="${h-3}" fill="var(--cave)"/><path d="M${x} ${y}H${x+w}M${x} ${y+h}H${x+w}" stroke="var(--ink)" stroke-width="2.5"/>`:`<rect x="${x+1.5}" y="${y-2}" width="${w-3}" height="${h+4}" fill="var(--cave)"/><path d="M${x} ${y}V${y+h}M${x+w} ${y}V${y+h}" stroke="var(--ink)" stroke-width="2.5"/>`}
+ return s+'</svg>'}
+function heroArt(){const r=SEEDR(9);let trees='',trunks='',light='';
+ for(let i=0;i<6;i++){const x=30+i*118+r()*40;trunks+=`<path d="M${x.toFixed(0)} 296L${(x+6).toFixed(0)} 170" stroke="var(--niche)" stroke-width="6" stroke-linecap="round"/>`}
+ for(let i=0;i<30;i++){const x=r()*700-30,y=60+r()*140,rr=24+r()*36;trees+=`<circle cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" r="${rr.toFixed(0)}" fill="var(${i%3?'--leaf':'--leaf2'})"/>`}
+ for(let i=0;i<9;i++)light+=`<ellipse cx="${(r()*640).toFixed(0)}" cy="${(306+r()*46).toFixed(0)}" rx="${(14+r()*26).toFixed(0)}" ry="5" fill="var(--card)" opacity=".28"/>`;
+ const bo='M140 304C138 226 206 170 318 166C436 162 524 214 546 304Z';
+ return `<svg viewBox="0 0 640 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs>${GRAIN('hg')}</defs><rect width="640" height="360" fill="var(--skyl)"/>${trunks}${trees}<path d="M0 292C160 276 480 280 640 292V360H0Z" fill="var(--earth)"/>${light}
+ <path d="${bo}" fill="var(--rock)"/><path d="${bo}" fill="url(#hg)"/><path d="M196 214C240 182 330 172 410 186C360 192 270 198 196 214Z" fill="var(--lichen)" opacity=".8"/><path d="${bo}" fill="none" stroke="var(--ink)" stroke-width="3"/>
+ <rect x="222" y="238" width="56" height="44" rx="20" fill="var(--niche)"/><rect x="300" y="244" width="42" height="36" rx="13" fill="var(--niche)"/><rect x="364" y="248" width="36" height="32" rx="12" fill="var(--niche)"/>
+ <ellipse cx="96" cy="320" rx="34" ry="14" fill="var(--rock)" stroke="var(--ink)" stroke-width="2.5"/><ellipse cx="586" cy="326" rx="26" ry="11" fill="var(--rock)" stroke="var(--ink)" stroke-width="2.5"/></svg>`}
+function tripArt(seed){const r=SEEDR(seed||1);const a=40+r()*80,b=150+r()*100,c=56+r()*30;
+ return `<svg viewBox="0 0 320 160" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="320" height="160" fill="var(--skyl)"/><path d="M-10 160V${(c+30).toFixed(0)}C${a.toFixed(0)} ${(c-12).toFixed(0)} ${(a+60).toFixed(0)} ${(c+18).toFixed(0)} ${b.toFixed(0)} ${c.toFixed(0)}S300 ${(c+10).toFixed(0)} 330 ${(c+26).toFixed(0)}V160Z" fill="var(--leaf2)"/><path d="M-10 160V122C80 104 170 130 330 112V160Z" fill="var(--leaf)"/><path d="M${(b-52).toFixed(0)} 160C${(b-48).toFixed(0)} 128 ${(b-12).toFixed(0)} 116 ${(b+14).toFixed(0)} 118C${(b+42).toFixed(0)} 120 ${(b+54).toFixed(0)} 140 ${(b+56).toFixed(0)} 160Z" fill="var(--rock)" stroke="var(--ink)" stroke-width="2"/><rect x="${(b-4).toFixed(0)}" y="134" width="16" height="17" rx="6" fill="var(--niche)"/></svg>`}
+function hash(s){let h=7;for(const c of String(s))h=(h*31+c.charCodeAt(0))%2147483647;return h||1}
+const JAR='M30 46h100c10 0 16 8 16 18v116c0 12-8 18-18 18H32c-10 0-18-6-18-18V64c0-10 6-18 16-18z';
+function jarSVG(pct,id,label){const p=Math.max(0,Math.min(1,pct||0)),top=46,bot=196,fy=bot-(bot-top)*p;
+ return `<svg class="jar" viewBox="0 0 160 210" role="img" aria-label="${esc(label)}"><defs><clipPath id="jc-${id}"><path d="${JAR}"/></clipPath></defs><path d="${JAR}" fill="var(--card)"/><rect x="0" y="${fy}" width="160" height="${bot-fy+10}" fill="var(--leccio)" clip-path="url(#jc-${id})"/><path d="${JAR}" fill="none" stroke="var(--ink)" stroke-width="3"/><rect x="34" y="22" width="92" height="24" rx="5" fill="var(--terra)" stroke="var(--ink)" stroke-width="3"/></svg>`}
+function bigJar(n){const r=SEEDR(11);const cols=['var(--paper)','var(--lichen)','var(--rock)','var(--skyl)','var(--card)'];let notes='';
+ const k=Math.min(n,48);const ord=[2,3,1,4,0,5];for(let i=0;i<k;i++){const row=Math.floor(i/6),col=ord[i%6];const x=60+col*36+(row%2?12:-6)+(r()-.5)*8,y=338-row*30+(r()-.5)*8;
+  notes+=`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${((r()-.5)*50).toFixed(0)})"><rect x="-17" y="-11" width="34" height="22" rx="2" fill="${cols[i%5]}" stroke="var(--ink)" stroke-width="1.8"/><path d="M-11 -2h22M-11 4h14" stroke="var(--ink)" stroke-width="1.2" opacity=".45"/></g>`}
+ const J='M60 70h180c16 0 26 12 26 28v236c0 18-12 28-28 28H62c-16 0-28-10-28-28V98c0-16 10-28 26-28z';
+ return `<svg viewBox="0 0 300 380" class="jar" style="max-height:330px" role="img" aria-label="Barattolo con ${n} bigliettini"><defs><clipPath id="bjc"><path d="${J}"/></clipPath></defs><path d="${J}" fill="var(--card)"/><g clip-path="url(#bjc)">${notes}</g><path d="${J}" fill="none" stroke="var(--ink)" stroke-width="3.5"/><rect x="62" y="32" width="176" height="38" rx="8" fill="var(--terra)" stroke="var(--ink)" stroke-width="3.5"/><path d="M58 112c0-14 6-22 16-22" stroke="var(--card)" stroke-width="6" stroke-linecap="round" fill="none" opacity=".8"/></svg>`}
+
+/* ---------- pezzi riutilizzabili ---------- */
+const ck=it=>`<button class="ck ${it.done?'on':''}" data-act="toggle" data-id="${it.id}" aria-pressed="${!!it.done}" aria-label="Segna «${esc(it.title)}» come fatto"></button>`;
+function row(it,sub,left,right){const n=cCount(it.id);return `<li class="row ${it.done?'done':''}" id="r-${it.id}">${left||''}<button class="rt" data-act="open" data-id="${it.id}"><span class="t">${esc(it.title)}</span>${sub?`<span class="s">${sub}</span>`:''}</button>${n?`<span class="cc" aria-label="${n} commenti">${n}</span>`:''}${right||''}</li>`}
+const ul=(rows,empty)=>rows.length?`<ul class="list">${rows.join('')}</ul>`:`<p class="empty">${empty}</p>`;
+function comments(on){const cs=S.comments.filter(c=>c.on===on).sort((a,b)=>a.at-b.at);
+ return `<div class="cmts">${cs.map(c=>`<div class="cm ${c.by===S.me?'me':''}" id="cmr-${c.id}" style="--c:${esc(colorOf(c.by))}"><b>${esc(nameOf(c.by))}</b><time>${fmtT(c.at)}</time><p>${esc(c.text)}</p><div class="cma">${madeTags(c.made)}<button class="xb" data-act="tr-c" data-id="${c.id}">trasforma</button><button class="xb" data-act="delc" data-id="${c.id}">elimina</button></div></div>`).join('')||'<p class="empty small">Nessun commento. Scrivete qui quello che riguarda questa cosa.</p>'}</div>
+ <form class="add" data-form="comment" data-on="${on}" style="margin:10px 0 0"><input id="cm-${on}" placeholder="Scrivi un commento…" autocomplete="off" aria-label="Commento"><button class="btn">Invia</button></form>`}
+const opts=(list,v)=>list.map(([k,t])=>`<option value="${esc(k)}" ${String(v??'')===String(k)?'selected':''}>${esc(t)}</option>`).join('');
+const roomOpts=()=>[['','Nessuna stanza'],...ROOMS.map(r=>[r.id,roomName(r.id)])];
+const hideOpts=()=>[['now','Appena apre l’app'],...SECS.map(s=>['sec:'+s[0],'Pagina '+s[1]]),...ROOMS.map(r=>['room:'+r.id,'Stanza: '+roomName(r.id)]),...all('trip').map(t=>['item:'+t.id,'Viaggio: '+t.title]),...all('dream').map(t=>['item:'+t.id,'Sogno: '+t.title]),...all('mem').map(t=>['item:'+t.id,'Diario: '+titleOf(t)]),...all('wine').map(t=>['item:'+t.id,'Vino: '+t.title]),...all('idea').map(t=>['item:'+t.id,'Idea: '+t.title])];
+function evOn(d){const ev=[];for(const it of S.items.values()){
+ if((it.kind==='rem'||it.kind==='todo')&&it.due===d)ev.push(it);
+ else if(it.kind==='trip'&&it.from&&it.from<=d&&(it.to||it.from)>=d)ev.push(it);}return ev}
+function evRow(it){if(it.kind==='trip')return `<li class="row"><span class="st" style="--c:var(--lilac)">Viaggio</span><button class="rt" data-act="trip" data-id="${it.id}"><span class="t">${esc(it.title)}</span><span class="s">${esc(it.place||'')}</span></button></li>`;
+ const sub=[it.time,it.room?roomName(it.room):'',it.kind==='todo'?'da fare':''].filter(Boolean).join(' · ');return row(it,esc(sub),ck(it))}
+
+/* ---------- pagine ---------- */
+const VIEWS={};
+VIEWS.home=()=>{
+ const sal=S.greet;
+ const t=today();const due=[...all('rem'),...all('todo')].filter(i=>!i.done&&i.due&&i.due<=t).sort((a,b)=>a.due<b.due?-1:1);
+ const shop=all('shop').filter(i=>i.on&&!i.done);const tu=turn();
+ const trips=all('trip').filter(x=>x.from&&x.from>=t&&x.status!=='fatto').sort((a,b)=>a.from<b.from?-1:1);const nx=trips[0];
+ const wait=all('note').filter(n=>!n.found&&n.by!==S.me);const avail=wait.filter(n=>!n.openAt||n.openAt<=t).length;const caps=wait.filter(n=>n.openAt&&n.openAt>t).sort((a,b)=>a.openAt<b.openAt?-1:1);
+ const md=t.slice(5);const ago=[...all('mem').filter(m=>m.date&&m.date.slice(5)===md&&m.date<t),...all('trip').filter(x=>x.status==='fatto'&&x.from&&x.from.slice(5)===md&&x.from<t)];
+ const nov=novita();
+ return `<div class="head"><h1>${esc(sal)}</h1><p class="lead">${new Date().toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'})}</p></div>
+ <div class="cols"><div class="stack">
+  <div class="hero">${S.meta.photo?`<img src="${photoUrl(S.meta.photo)}" alt="La vostra foto">`:heroArt()}<div class="cap">${(S.meta.caption||!S.meta.photo)?`<span>${esc(S.meta.caption||'Scegliete una vostra foto')}</span>`:'<i></i>'}<button class="btn ghost" data-act="photo-home" style="background:var(--card)">${S.meta.photo?'Cambia foto':'Aggiungi foto'}</button></div></div>
+  <div class="card"><h3>Oggi <span class="n">${due.length?due.length+' da fare':''}</span></h3>${ul(due.map(i=>row(i,esc([i.due<t?'era per '+fmtD(i.due):'oggi',i.time,i.room?roomName(i.room):''].filter(Boolean).join(' · ')),ck(i))),'Niente in scadenza oggi.')}<div class="row2" style="margin-top:8px"><button class="btn ghost" data-act="go" data-r="agenda">Apri l’agenda</button></div></div>
+  <div class="card"><h3>Novità <span class="n">${nov.length||''}</span></h3>${nov.length?`<ul class="list nov">${nov.slice(0,8).map(n=>`<li><button class="nv" data-act="goto" data-ref="${esc(n.ref)}" data-fl="${esc(n.fl||'')}">${esc(n.t)}<time>${fmtT(n.at)}</time></button></li>`).join('')}</ul>${nov.length>8?`<p class="muted small">e altre ${nov.length-8}</p>`:''}<div class="row2" style="margin-top:10px"><button class="btn ghost" data-act="seen">Ho visto tutto</button></div>`:'<p class="muted">Nessuna novità da quando sei passata o passato di qui.</p>'}</div>
+  ${ago.length?`<div class="card"><h3>Un anno fa oggi</h3>${ago.map(m=>{const ph=m.kind==='mem'?memPreview(m).ph:m.cover;return `<p><button class="xb" style="padding:0;color:inherit;font-weight:800" data-act="${m.kind==='mem'?'mem':'trip'}" data-id="${m.id}">${esc(titleOf(m))}</button> <span class="muted">${esc(fmtD(m.date||m.from))}</span></p>${ph?`<img class="thumb" src="${photoUrl(ph)}" alt="">`:''}`}).join('')}</div>`:''}
+ </div><div class="stack">
+  ${S.installEvt?`<div class="card" style="display:grid;gap:8px"><h3>Pippi sul telefono</h3><p class="muted small">Installala: icona sulla schermata Home, a tutto schermo, funziona anche senza rete.</p><div class="row2"><button class="btn quartz" data-act="install">Installa Pippi</button></div></div>`:''}
+  <div class="card"><h3>Mi manchi</h3><p class="muted small" style="margin-bottom:10px">Un tocco e ${esc(other()?nameOf(other()):'l’altra persona')} lo trova appena apre Pippi.</p><div class="miss">${MISS.map((m,i)=>`<button class="btn" data-act="miss" data-i="${i}">${HEART}${esc(m)}</button>`).join('')}</div></div>
+  <div class="card"><h3>Bigliettini</h3>${avail?`<p class="big">${avail}</p><p>${avail===1?'bigliettino nascosto per te. Cercalo in giro per l’app.':'bigliettini nascosti per te. Cercali in giro per l’app.'}</p>`:'<p class="muted">Per ora nessun bigliettino nascosto per te.</p>'}${caps.length?`<p class="small" style="margin-top:6px">Una capsula del tempo si apre il ${esc(fmtD(caps[0].openAt))}.</p>`:''}<div class="row2" style="margin-top:10px"><button class="btn sun" data-act="write-note">Nascondi un bigliettino</button></div></div>
+  <div class="card"><h3>Spesa</h3><p>Tocca a <b>${tu===S.me?'te':esc(nameOf(tu))}</b> · ${shop.length} ${shop.length===1?'cosa':'cose'} in lista</p><div class="row2" style="margin-top:10px"><button class="btn ghost" data-act="go" data-r="spesa">Apri la lista</button></div></div>
+  ${nx?`<div class="card"><h3>Prossimo viaggio</h3><p class="big">${daysTo(nx.from)===0?'Si parte!':esc(rel(daysTo(nx.from)))}</p><p><b>${esc(nx.title)}</b>${nx.place?' · '+esc(nx.place):''}</p><div class="row2" style="margin-top:10px"><button class="btn ghost" data-act="trip" data-id="${nx.id}">Apri il viaggio</button></div></div>`:''}
+ </div></div>`};
+
+VIEWS.casa=()=>{
+ if(S.room)return roomView();
+ const fq=S.find.trim().toLowerCase();const hits=fq?[...all('where'),...all('pantry'),...all('bag')].filter(i=>(i.title+' '+(i.spot||'')).toLowerCase().includes(fq)):[];
+ return `<div class="head"><h1>La casa</h1><p class="lead">Tocca una stanza: dentro ci sono le cose da comprare, quelle da fare e dove stanno le cose. I numeri marroni sono le cose da comprare, quelli blu le cose da fare.</p></div>
+ <div class="cols"><div class="card" style="padding:10px">${planSVG()}</div><div class="stack">
+  <div class="card"><h3>Dov’è…?</h3><input id="find" data-ch="find" placeholder="es. trapano, caricabatterie, passaporti" value="${esc(S.find)}" aria-label="Cerca dove sta una cosa" autocomplete="off">
+  ${fq?ul(hits.map(i=>row(i,esc([i.kind==='pantry'?(PSPOT.find(p=>p[0]===i.spot)||['',''])[1]:i.spot,roomName(i.room||(i.kind==='bag'?'giro':i.kind==='pantry'?'cucina':''))].filter(Boolean).join(' · ')))),'Non trovo niente con questo nome. Aggiungilo in «Dove sta» nella sua stanza.'):''}</div>
+  <div class="card"><h3>Stanze</h3><div class="chips">${ROOMS.map(r=>{const b=r.id==='giro'?all('bag').filter(i=>!i.done).length:shopIn(r.id).length,t=todoIn(r.id).length;return `<button class="chip" data-act="room" data-id="${r.id}">${esc(roomName(r.id))}${b?`<b>${b}</b>`:''}${t?`<b class="t">${t}</b>`:''}</button>`}).join('')}</div><p class="muted small" style="margin-top:10px">La piantina è di esempio: potete rinominare ogni stanza aprendola.</p></div>
+ </div></div>`};
+function roomTabs(id){if(id==='giro')return [['bag','Da portare'],['where','Dove sta'],['todo','Da fare']];const t=[['shop','Da comprare'],['todo','Da fare'],['where','Dove sta']];if(id==='cucina')t.unshift(['pantry','Dispensa']);return t}
+function roomView(){const r=ROOMS.find(x=>x.id===S.room);if(!r){S.room=null;return VIEWS.casa()}
+ const tabs=roomTabs(r.id);const tab=tabs.some(t=>t[0]===S.roomTab)?S.roomTab:tabs[0][0];const id=r.id;let list='',form='';
+ if(tab==='shop'){const its=all('shop').filter(i=>i.on&&i.room===id).sort((a,b)=>(a.done-b.done)||byAt(a,b));
+  form=`<form class="add" data-form="room-add" data-k="shop"><input id="ra-shop" placeholder="Cosa serve in ${esc(roomName(id).toLowerCase())}?" autocomplete="off" aria-label="Cosa comprare"><button class="btn pri">Aggiungi</button></form>`;
+  list=ul(its.map(i=>row(i,esc([i.qty,(REP.find(p=>p[0]===i.rep)||['',''])[1]].filter(Boolean).join(' · ')),ck(i))),'Niente da comprare per questa stanza. Finisce anche nella lista della spesa.')}
+ else if(tab==='todo'){const its=all('todo').filter(i=>i.room===id).sort((a,b)=>(a.done-b.done)||byAt(a,b));
+  form=`<form class="add" data-form="room-add" data-k="todo"><input id="ra-todo" placeholder="es. cambiare la lampadina" autocomplete="off" aria-label="Cosa fare"><input id="ra-due" type="date" aria-label="Entro quando" style="flex:0 1 170px"><button class="btn pri">Aggiungi</button></form>`;
+  list=ul(its.map(i=>row(i,i.due?esc((i.done?'':'entro ')+fmtD(i.due)):'',ck(i))),'Niente da fare qui.')}
+ else if(tab==='where'){const its=all('where').filter(i=>i.room===id).sort((a,b)=>a.title.localeCompare(b.title,'it'));
+  form=`<form class="add" data-form="room-add" data-k="where"><input id="ra-where" placeholder="Cosa (es. trapano)" autocomplete="off" aria-label="Cosa"><input id="ra-spot" placeholder="Dove (es. secondo cassetto)" autocomplete="off" aria-label="Dove sta"><button class="btn pri">Aggiungi</button></form>`;
+  list=ul(its.map(i=>row(i,esc(i.spot||''))),'Segnate qui dove mettete le cose, così non si cercano più.')}
+ else if(tab==='pantry'){const its=all('pantry').sort((a,b)=>a.title.localeCompare(b.title,'it'));
+  form=`<form class="add" data-form="room-add" data-k="pantry"><input id="ra-pantry" placeholder="es. pasta, uova, latte" autocomplete="off" aria-label="Cosa c’è in casa"><select id="ra-pspot" aria-label="Dove" style="flex:0 1 150px">${opts(PSPOT,'dispensa')}</select><button class="btn pri">Aggiungi</button></form>`;
+  list=PSPOT.map(([k,n])=>{const g=its.filter(i=>(i.spot||'dispensa')===k);return g.length?`<p class="day">${n}</p>`+ul(g.map(i=>row(i,'',null,`<button class="pill ${i.state||'ok'}" data-act="pstate" data-id="${i.id}">${(PANTRY.find(p=>p[0]===(i.state||'ok'))||PANTRY[0])[1]}</button>`)),''):''}).join('')||'<p class="empty">Segnate cosa c’è in casa. Quando qualcosa sta finendo, tocca l’etichetta: finisce da solo nella spesa.</p>'}
+ else if(tab==='bag'){const its=all('bag').sort((a,b)=>(a.done-b.done)||a.title.localeCompare(b.title,'it'));const n=its.filter(i=>i.done).length;
+  form=`<form class="add" data-form="room-add" data-k="bag"><input id="ra-bag" placeholder="es. caricabatterie, quaderno, badge" autocomplete="off" aria-label="Cosa portare"><button class="btn pri">Aggiungi</button></form>`;
+  list=(its.length?`<p class="muted small">Prima di uscire, spunta quello che hai preso: ${n} di ${its.length}.</p>`:'')+ul(its.map(i=>row(i,'',ck(i))),'La lista di quello che serve quando si studia o si lavora fuori casa.')+(n?`<div class="row2" style="margin-top:10px"><button class="btn ghost" data-act="bag-reset">Ricomincia la lista</button></div>`:'')}
+ return `<div class="head"><button class="btn ghost" data-act="room-back">← Tutta la casa</button></div>
+ <div class="head"><label class="sr" for="room-name">Nome della stanza</label><input id="room-name" data-ch="rename" data-id="${id}" value="${esc(roomName(id))}" style="font:600 clamp(28px,5vw,40px) var(--fd);border-color:transparent;background:transparent;padding:0 4px;max-width:520px"><button class="btn ghost" data-act="write-note" data-k="room:${id}">Nascondi qui un bigliettino</button></div>
+ <div class="row2" role="tablist" style="margin-bottom:14px">${tabs.map(([k,n])=>`<button class="pill" role="tab" aria-selected="${k===tab}" data-act="rtab" data-k="${k}" style="${k===tab?'background:var(--ink);color:var(--bg)':''}">${n}</button>`).join('')}</div>
+ <div class="cols even"><div class="card">${form}${list}</div><div class="card"><h3>Note sulla stanza</h3>${comments('room:'+id)}</div></div>`}
+
+VIEWS.spesa=()=>{
+ const on=all('shop').filter(i=>i.on);const done=on.filter(i=>i.done);const tu=turn(),ot=other();
+ const recs=all('shop').filter(i=>i.rec&&!i.on).sort((a,b)=>a.title.localeCompare(b.title,'it'));
+ const groups=REP.map(([k,n])=>{const g=on.filter(i=>(i.rep||'altro')===k).sort((a,b)=>(a.done-b.done)||a.title.localeCompare(b.title,'it'));return g.length?`<p class="day">${n}</p>`+ul(g.map(i=>row(i,esc([i.qty,i.room?roomName(i.room):'',i.rec?'ricorrente':''].filter(Boolean).join(' · ')),ck(i))),''):''}).join('');
+ return `<div class="head"><h1>Spesa</h1><p class="lead">Tocca a <b>${tu===S.me?'te':esc(nameOf(tu))}</b>${ot?` · <button class="xb" data-act="turn" style="padding:0;text-decoration:underline">${tu===S.me?'passa a '+esc(nameOf(ot)):'vado io'}</button>`:''}</p></div>
+ <div class="cols"><div class="card">
+  <form class="add" data-form="shop"><input id="add-shop" placeholder="Cosa serve? (es. latte)" autocomplete="off" aria-label="Cosa comprare"><input id="add-qty" placeholder="Quanto" autocomplete="off" aria-label="Quantità" style="flex:0 1 110px"><select id="add-rep" aria-label="Reparto" style="flex:0 1 190px">${opts(REP,S.lastRep||'frutta')}</select><label class="ckl" style="flex:none"><input type="checkbox" id="add-rec"> ricorrente</label><button class="btn pri">Aggiungi</button></form>
+  ${groups||'<p class="empty">La lista è vuota. Aggiungete qualcosa, o toccate un prodotto ricorrente qui accanto.</p>'}
+  ${done.length?`<div class="row2" style="margin-top:14px"><button class="btn sun" data-act="shop-done">Spesa fatta: ${done.length} ${done.length===1?'cosa presa':'cose prese'}</button></div>`:''}
+ </div><div class="stack">
+  <div class="card"><h3>Ricorrenti</h3>${recs.length?`<div class="chips">${recs.map(i=>`<button class="chip" data-act="rec-on" data-id="${i.id}">+ ${esc(i.title)}</button>`).join('')}</div><p class="muted small" style="margin-top:10px">Un tocco e tornano in lista.</p>`:'<p class="muted">I prodotti segnati come ricorrenti, una volta comprati, aspettano qui.</p>'}</div>
+  <div class="card"><h3>Note sulla spesa</h3>${comments('sec:spesa')}</div>
+ </div></div>`};
+
+VIEWS.agenda=()=>{
+ const t=today();const [Y,M]=S.cal.split('-').map(Number);const first=new Date(Y,M-1,1);const lead=(first.getDay()+6)%7;const nd=new Date(Y,M,0).getDate();
+ let cells=['lun','mar','mer','gio','ven','sab','dom'].map(d=>`<div class="dh">${d}</div>`).join('')+Array.from({length:lead},()=>'<button class="blank" tabindex="-1" aria-hidden="true"></button>').join('');
+ for(let d=1;d<=nd;d++){const ds=Y+'-'+z(M)+'-'+z(d);const ev=evOn(ds);const tr=ev.some(e=>e.kind==='trip');
+  const dots=ev.filter(e=>e.kind!=='trip').slice(0,3).map(e=>`<i class="${e.kind==='todo'?'t':''}"></i>`).join('');
+  cells+=`<button data-act="day" data-d="${ds}" class="${ds===t?'tod':''} ${ds===S.calSel?'sel':''} ${tr?'trip':''}" aria-label="${d} ${MESI[M-1]}: ${ev.length} impegni">${d}<span class="ds">${dots}</span></button>`}
+ let list;
+ if(S.calSel){list=`<p class="day">${esc(fmtD(S.calSel))} <button class="xb" data-act="day" data-d="">mostra tutto</button></p>`+ul(evOn(S.calSel).map(evRow),'Niente in questo giorno.')}
+ else{const open=[...all('rem'),...all('todo')].filter(i=>!i.done&&i.due);const late=open.filter(i=>i.due<t).sort((a,b)=>a.due<b.due?-1:1);
+  const lim=iso(new Date(Date.now()+45*864e5));const days=[...new Set([...open.filter(i=>i.due>=t&&i.due<=lim).map(i=>i.due),...all('trip').filter(x=>x.from&&x.from>=t&&x.from<=lim).map(x=>x.from)])].sort();
+  list=(late.length?'<p class="day">In ritardo</p>'+ul(late.map(evRow),''):'')+(days.length?days.map(d=>`<p class="day">${d===t?'Oggi':esc(fmtD(d))+' <span class="muted small">'+esc(rel(daysTo(d)))+'</span>'}</p>`+ul(evOn(d).filter(e=>e.kind==='trip'?e.from===d:!e.done).map(evRow),'')).join(''):'<p class="empty">Niente nei prossimi 45 giorni.</p>')}
+ return `<div class="head"><h1>Agenda</h1><p class="lead">Promemoria con scadenza, cose da fare in casa e viaggi, tutto nello stesso calendario.</p></div>
+ <div class="cols"><div class="stack"><div class="card">
+  <form class="add" data-form="rem"><input id="add-rem" placeholder="es. pagare la bolletta della luce" autocomplete="off" aria-label="Promemoria"><input id="add-due" type="date" value="${S.calSel||t}" aria-label="Data" style="flex:0 1 170px"><input id="add-time" type="time" aria-label="Ora (facoltativa)" style="flex:0 1 120px"><button class="btn pri">Aggiungi</button></form>
+  ${list}</div></div>
+  <div class="card"><div class="row2" style="justify-content:space-between;margin-bottom:10px"><button class="btn ghost" data-act="cal" data-m="-1" aria-label="Mese precedente">←</button><h3 style="margin:0">${MESI[M-1]} ${Y}</h3><button class="btn ghost" data-act="cal" data-m="1" aria-label="Mese successivo">→</button></div><div class="cal">${cells}</div>
+  <p class="muted small" style="margin-top:10px"><span style="color:var(--coral)">●</span> promemoria · <span style="color:var(--sky)">●</span> da fare in casa · i giorni in verde sono in viaggio</p></div>
+ </div>`};
+
+VIEWS.viaggi=()=>{if(S.trip)return tripView();
+ const ts=all('trip');const ord={prog:0,idea:1,fatto:2};ts.sort((a,b)=>(ord[a.status||'idea']-ord[b.status||'idea'])||String(a.from||'9').localeCompare(String(b.from||'9')));
+ return `<div class="head"><h1>Viaggi</h1><p class="lead">Ogni viaggio è una pagina libera: note, liste, link e foto, quello che vi serve.</p></div>
+ <form class="add card" data-form="trip" style="margin-bottom:18px"><input id="add-trip" placeholder="Dove andiamo? (es. Lisbona)" autocomplete="off" aria-label="Nome del viaggio"><input id="add-from" type="date" aria-label="Partenza (facoltativa)" style="flex:0 1 170px"><button class="btn pri">Nuovo viaggio</button></form>
+ ${ts.length?`<div class="cards">${ts.map(x=>{const st=x.status||'idea';const c=st==='fatto'?'--leccio':st==='prog'?'--sky':'--rock';const dd=x.from?daysTo(x.from):null;
+  return `<button class="tcard" id="r-${x.id}" data-act="trip" data-id="${x.id}" style="--c:var(${c})"><div class="cv">${x.cover?`<img src="${photoUrl(x.cover)}" alt="">`:tripArt(hash(x.id))}</div><div class="bd"><span><span class="st">${(STATI.find(s=>s[0]===st)||STATI[0])[1]}</span></span><h3 style="margin:0">${esc(x.title)}</h3><span class="muted small">${esc([x.place,x.from?fmtD(x.from)+(x.to&&x.to!==x.from?' – '+fmtD(x.to):''):'',dd!==null&&dd>0&&st!=='fatto'?rel(dd):''].filter(Boolean).join(' · '))}</span></div></button>`}).join('')}</div>`:'<p class="empty">Nessun viaggio ancora. Scrivete la prima meta qui sopra, anche solo come idea.</p>'}`};
+function blockHTML(x,b){const bh=(lab)=>`<div class="bh">${lab}<button class="xb x" data-act="bdel" data-id="${x.id}" data-b="${b.id}" aria-label="Elimina blocco">elimina</button></div>`;
+ if(b.t==='text')return `<div class="block"><div class="bh">Nota${madeTags(b.made)}<button class="xb x" data-act="tr-b" data-id="${x.id}" data-b="${b.id}">trasforma</button><button class="xb" data-act="bdel" data-id="${x.id}" data-b="${b.id}" aria-label="Elimina blocco">elimina</button></div><textarea id="b-${b.id}" data-ch="block" data-id="${x.id}" data-b="${b.id}" data-bf="text" aria-label="Nota" placeholder="Scrivi qui…">${esc(b.text||'')}</textarea></div>`;
+ if(b.t==='link')return `<div class="block">${bh('Link')}<input id="bl-${b.id}" data-ch="block" data-id="${x.id}" data-b="${b.id}" data-bf="text" value="${esc(b.text||'')}" placeholder="Cosa è (es. hotel, voli)" aria-label="Descrizione del link"><input id="bu-${b.id}" data-ch="block" data-id="${x.id}" data-b="${b.id}" data-bf="url" value="${esc(b.url||'')}" placeholder="https://…" inputmode="url" aria-label="Indirizzo">${/^https?:\/\//.test(b.url||'')?`<a class="btn ghost" href="${esc(b.url)}" target="_blank" rel="noopener">Apri il link</a>`:''}</div>`;
+ if(b.t==='photo')return `<div class="block">${bh('Foto')}${b.photo?`<img class="thumb" src="${photoUrl(b.photo)}" alt="">`:''}<input id="bp-${b.id}" data-ch="block" data-id="${x.id}" data-b="${b.id}" data-bf="text" value="${esc(b.text||'')}" placeholder="Didascalia" aria-label="Didascalia"><button class="btn ghost" data-act="bphoto" data-id="${x.id}" data-b="${b.id}">${b.photo?'Cambia foto':'Scegli una foto'}</button></div>`;
+ const its=b.items||[];return `<div class="block">${bh(`<input id="bt-${b.id}" data-ch="block" data-id="${x.id}" data-b="${b.id}" data-bf="text" value="${esc(b.text||'')}" placeholder="Titolo della lista" aria-label="Titolo della lista" style="min-height:36px;padding:4px 8px;font-weight:800">`)}
+  <ul class="list">${its.map((it,i)=>`<li class="row ${it.done?'done':''}"><button class="ck ${it.done?'on':''}" data-act="bcheck" data-id="${x.id}" data-b="${b.id}" data-i="${i}" aria-pressed="${!!it.done}" aria-label="Spunta"></button><span class="rt"><span class="t">${esc(it.t)}</span>${madeTags(it.made)}</span><button class="xb" data-act="tr-bi" data-id="${x.id}" data-b="${b.id}" data-i="${i}" aria-label="Trasforma in…" title="Trasforma in…">↗</button><button class="xb" data-act="bidel" data-id="${x.id}" data-b="${b.id}" data-i="${i}" aria-label="Togli">×</button></li>`).join('')}</ul>
+  <form class="add" data-form="bitem" data-id="${x.id}" data-b="${b.id}" style="margin:0"><input id="bi-${b.id}" placeholder="Aggiungi alla lista" autocomplete="off" aria-label="Nuova voce"><button class="btn">+</button></form></div>`}
+function tripView(){const x=S.items.get(S.trip);if(!x){if(S.pending.has(S.trip))return '<p class="empty">Un attimo…</p>';S.trip=null;return VIEWS.viaggi()}const dd=x.from?daysTo(x.from):null;const bl=x.blocks||[];
+ return `<div class="head"><button class="btn ghost" data-act="back-trip">← Tutti i viaggi</button></div>
+ <div class="cols"><div class="stack">
+  <div class="hero" style="aspect-ratio:16/7">${x.cover?`<img src="${photoUrl(x.cover)}" alt="">`:tripArt(hash(x.id))}<div class="cap">${dd!==null&&x.status!=='fatto'&&dd>=0?`<span>${dd===0?'Si parte oggi!':esc(rel(dd))}</span>`:'<i></i>'}<button class="btn ghost" data-act="cover" data-id="${x.id}" style="background:var(--card)">${x.cover?'Cambia copertina':'Aggiungi copertina'}</button></div></div>
+  <div class="card"><div class="fgrid">
+   <label class="fl" style="grid-column:1/-1"><span>Viaggio</span><input id="t-title" data-id="${x.id}" data-f="title" value="${esc(x.title)}" style="font:600 22px var(--fd)"></label>
+   <label class="fl"><span>Dove</span><input id="t-place" data-id="${x.id}" data-f="place" value="${esc(x.place||'')}" placeholder="Città, paese"></label>
+   <label class="fl"><span>Stato</span><select id="t-status" data-id="${x.id}" data-f="status">${opts(STATI,x.status||'idea')}</select></label>
+   <label class="fl"><span>Partenza</span><input id="t-from" type="date" data-id="${x.id}" data-f="from" value="${esc(x.from||'')}"></label>
+   <label class="fl"><span>Ritorno</span><input id="t-to" type="date" data-id="${x.id}" data-f="to" value="${esc(x.to||'')}"></label>
+  </div></div>
+  ${getBlocks(x).map(b=>blockHTML(x,b)).join('')}
+  <div class="row2"><span class="muted small">Aggiungi:</span><button class="btn ghost" data-act="badd" data-id="${x.id}" data-t="text">Nota</button><button class="btn ghost" data-act="badd" data-id="${x.id}" data-t="check">Lista</button><button class="btn ghost" data-act="badd" data-id="${x.id}" data-t="link">Link</button><button class="btn ghost" data-act="badd" data-id="${x.id}" data-t="photo">Foto</button></div>
+  <div class="row2 fatto"><button class="btn quartz" data-act="done-page" data-id="${x.id}">Fatto</button><span class="muted small">Tutto quello che scrivi si salva da solo.</span></div>
+ </div><div class="stack">
+  <div class="card"><h3>Commenti</h3>${comments(x.id)}</div>
+  <div class="card row2"><button class="btn sun" data-act="write-note" data-k="item:${x.id}">Nascondi un bigliettino qui</button><button class="btn danger" data-act="del" data-id="${x.id}">Elimina il viaggio</button></div>
+ </div></div>`}
+
+function dreamPct(d){if(d.mode==='passi'){const s=d.steps||[];return s.length?s.filter(x=>x.done).length/s.length:0}const t=Number(d.target)||0;const v=(d.adds||[]).reduce((a,x)=>a+(Number(x.v)||0),0);return t?v/t:0}
+function dreamTxt(d){if(d.mode==='passi'){const s=d.steps||[];return s.filter(x=>x.done).length+' passi su '+s.length}const v=(d.adds||[]).reduce((a,x)=>a+(Number(x.v)||0),0);return eur(v)+(Number(d.target)?' su '+eur(d.target):'')}
+VIEWS.sogni=()=>{if(S.dream)return dreamView();const ds=all('dream').sort((a,b)=>(a.done-b.done)||byAt(a,b));
+ return `<div class="head"><h1>Sogni</h1><p class="lead">Ogni sogno ha il suo salvadanaio, che si riempie in soldi o in passi fatti.</p></div>
+ <form class="add card" data-form="dream" style="margin-bottom:18px"><input id="add-dream" placeholder="Un sogno (es. una casa col giardino)" autocomplete="off" aria-label="Sogno"><select id="add-mode" aria-label="Come si misura" style="flex:0 1 200px"><option value="soldi">In soldi</option><option value="passi">In passi</option></select><button class="btn pri">Aggiungi</button></form>
+ ${ds.length?`<div class="cards">${ds.map(d=>`<button class="tcard" id="r-${d.id}" data-act="dream" data-id="${d.id}" style="--c:var(--rose)"><div class="bd" style="grid-template-columns:90px 1fr;align-items:center;gap:12px">${jarSVG(dreamPct(d),d.id,'Salvadanaio')}<div style="display:grid;gap:4px">${d.done?'<span><span class="st" style="--c:var(--mint)">Realizzato</span></span>':''}<h3 style="margin:0">${esc(d.title)}</h3><span class="muted small">${esc(dreamTxt(d))}</span></div></div></button>`).join('')}</div>`:'<p class="empty">Scrivete il primo sogno qui sopra. Può essere grande o piccolissimo.</p>'}`};
+function dreamView(){const d=S.items.get(S.dream);if(!d){if(S.pending.has(S.dream))return '<p class="empty">Un attimo…</p>';S.dream=null;return VIEWS.sogni()}const pct=dreamPct(d);
+ const body=d.mode==='passi'?`<h3>Passi</h3><ul class="list">${(d.steps||[]).map((s,i)=>`<li class="row ${s.done?'done':''}"><button class="ck ${s.done?'on':''}" data-act="step" data-id="${d.id}" data-i="${i}" aria-pressed="${!!s.done}" aria-label="Spunta"></button><span class="rt"><span class="t">${esc(s.t)}</span></span><button class="xb" data-act="stepdel" data-id="${d.id}" data-i="${i}" aria-label="Togli">×</button></li>`).join('')}</ul><form class="add" data-form="step" data-id="${d.id}" style="margin:8px 0 0"><input id="add-step" placeholder="Il prossimo passo" autocomplete="off" aria-label="Nuovo passo"><button class="btn">+</button></form>`
+  :`<label class="fl" style="margin-bottom:10px"><span>Obiettivo in euro</span><input id="d-target" type="number" min="0" inputmode="numeric" data-id="${d.id}" data-f="target" value="${esc(d.target||'')}"></label>
+   <form class="add" data-form="addv" data-id="${d.id}"><input id="add-v" type="number" inputmode="decimal" placeholder="Euro" aria-label="Quanto mettete da parte" style="flex:0 1 120px"><input id="add-vn" placeholder="Nota (facoltativa)" autocomplete="off" aria-label="Nota"><button class="btn pri">Metti nel salvadanaio</button></form>
+   ${ul((d.adds||[]).slice().reverse().map(a=>`<li class="row"><span class="rt"><span class="t">${eur(a.v)}</span><span class="s">${esc([nameOf(a.by),fmtD(iso(new Date(a.at))),a.note].filter(Boolean).join(' · '))}</span></span></li>`),'Ancora vuoto. Ogni piccola cifra conta.')}`;
+ return `<div class="head"><button class="btn ghost" data-act="back-dream">← Tutti i sogni</button></div>
+ <div class="cols"><div class="stack"><div class="card" style="display:grid;grid-template-columns:minmax(0,140px) minmax(0,1fr);gap:16px;align-items:center">${jarSVG(pct,'d'+d.id,'Salvadanaio pieno al '+Math.round(pct*100)+'%')}
+  <div style="display:grid;gap:8px"><input id="dr-title" data-id="${d.id}" data-f="title" value="${esc(d.title)}" aria-label="Nome del sogno" style="font:600 24px var(--fd)"><p class="big">${Math.round(pct*100)}%</p><p class="muted">${esc(dreamTxt(d))}</p><div class="prog" aria-hidden="true"><i style="width:${Math.min(100,pct*100).toFixed(0)}%"></i></div></div></div>
+  <div class="card">${body}</div>
+  <div class="card row2">${d.done?`<span class="st" style="--c:var(--mint)">Realizzato il ${esc(fmtD(d.doneAt))}</span><button class="btn ghost" data-act="dream-done" data-id="${d.id}">Non ancora</button>`:`<button class="btn sun" data-act="dream-done" data-id="${d.id}">Realizzato!</button>`}<button class="btn ghost" data-act="write-note" data-k="item:${d.id}">Nascondi un bigliettino qui</button><button class="btn danger" data-act="del" data-id="${d.id}">Elimina</button></div>
+  <div class="row2 fatto"><button class="btn quartz" data-act="done-page" data-id="${d.id}">Fatto</button><span class="muted small">Tutto quello che scrivi si salva da solo.</span></div>
+ </div><div class="card"><h3>Commenti</h3>${comments(d.id)}</div></div>`}
+
+VIEWS.barattolo=()=>{const ns=all('note');const found=ns.filter(n=>n.found).sort((a,b)=>b.found-a.found);const mine=ns.filter(n=>!n.found&&n.by===S.me).sort(byAt);
+ return `<div class="head"><h1>Il barattolo</h1><p class="lead">Qui finiscono i bigliettini trovati. Nascondetene di nuovi in giro per l’app: l’altra persona li scopre aprendo quella stanza, quel viaggio, quella pagina.</p></div>
+ <div class="cols"><div class="card" style="display:grid;justify-items:center;gap:12px">${bigJar(found.length)}<p class="big">${found.length} <span style="font-size:20px">${found.length===1?'bigliettino':'bigliettini'}</span></p><div class="row2" style="justify-content:center"><button class="btn sun" data-act="draw" ${found.length?'':'disabled'}>Pescane uno a caso</button><button class="btn pri" data-act="write-note">Scrivi un bigliettino</button></div></div>
+ <div class="card"><h3>Nascosti da te, non ancora trovati <span class="n">${mine.length||''}</span></h3>${ul(mine.map(n=>`<li class="row"><span class="rt"><span class="t">${esc(n.text.length>70?n.text.slice(0,70)+'…':n.text)}</span><span class="s">${esc(placeLabel(hideKey(n)))}${n.openAt?' · si apre il '+esc(fmtD(n.openAt)):''}</span></span><button class="xb" data-act="del" data-id="${n.id}">ritira</button></li>`),'Nessun bigliettino in attesa.')}</div></div>
+ <h2 style="margin:26px 0 14px">Tutti i bigliettini trovati</h2>
+ ${found.length?`<div class="notes">${found.map(n=>`<div class="paper">${esc(n.text)}<small>${esc(nameOf(n.by))} · scritto il ${esc(fmtD(iso(new Date(n.at))))} · trovato ${esc(n.foundIn||'')}${n.found?' il '+esc(fmtD(iso(new Date(n.found)))):''}</small></div>`).join('')}</div>`:'<p class="empty">Il barattolo è vuoto. Il primo bigliettino lo scrive chi arriva prima.</p>'}`};
+
+function getBlocks(x){if(Array.isArray(x.blocks))return clone(x.blocks);const b=[];if(x.text)b.push({id:'t0',t:'text',text:x.text});if(x.photo)b.push({id:'p0',t:'photo',photo:x.photo,text:''});return b}
+function memPreview(m){const bl=getBlocks(m);const t=bl.find(b=>(b.t==='text'||b.t==='photo'||b.t==='link')&&b.text);const ph=bl.find(b=>b.t==='photo'&&b.photo);return {t:t?t.text:'',ph:ph?ph.photo:''}}
+VIEWS.diario=()=>{if(S.page)return memView();const ms=all('mem').sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))||byAt(a,b));
+ return `<div class="head"><h1>Diario</h1><button class="btn quartz" data-act="mem-add">Aggiungi</button></div>
+ ${ms.length?`<div class="cards">${ms.map(m=>{const p=memPreview(m);return `<button class="tcard" id="r-${m.id}" data-act="mem" data-id="${m.id}">${p.ph?`<div class="cv"><img src="${photoUrl(p.ph)}" alt=""></div>`:''}<div class="bd">${m.date?`<span class="muted small">${esc(fmtD(m.date))}</span>`:''}<h3 style="margin:0">${esc(titleOf(m))}</h3>${p.t?`<p class="muted small">${esc(p.t.length>160?p.t.slice(0,160)+'…':p.t)}</p>`:''}</div></button>`}).join('')}</div>`:''}`};
+function memView(){const m=S.items.get(S.page);if(!m){if(S.pending.has(S.page))return '<p class="empty">Un attimo…</p>';S.page=null;return VIEWS.diario()}const bl=getBlocks(m);
+ return `<div class="head"><button class="btn ghost" data-act="back-mem">← Tutto il diario</button></div>
+ <div class="cols"><div class="stack">
+  <div class="card"><div class="fgrid"><label class="fl" style="grid-column:1/-1"><span>Titolo</span><input id="m-title" data-id="${m.id}" data-f="title" value="${esc(m.title||'')}" placeholder="Senza titolo" style="font:800 22px var(--fd)"></label><label class="fl"><span>Data</span><input id="m-date" type="date" data-id="${m.id}" data-f="date" value="${esc(m.date||'')}"></label></div>${m.from&&refLabel(m.from)?`<p class="muted small" style="margin-top:8px">Nata da ${esc(refLabel(m.from))} <button class="xb tag" data-act="goto" data-ref="${esc(m.from)}">vai</button></p>`:''}</div>
+  ${bl.map(b=>blockHTML(m,b)).join('')}
+  <div class="row2"><span class="muted small">Aggiungi:</span><button class="btn ghost" data-act="badd" data-id="${m.id}" data-t="text">Testo</button><button class="btn ghost" data-act="badd" data-id="${m.id}" data-t="check">Lista</button><button class="btn ghost" data-act="badd" data-id="${m.id}" data-t="link">Link</button><button class="btn ghost" data-act="badd" data-id="${m.id}" data-t="photo">Foto</button></div>
+  <div class="row2 fatto"><button class="btn quartz" data-act="done-page" data-id="${m.id}">Fatto</button><span class="muted small">Tutto quello che scrivi si salva da solo.</span></div>
+ </div><div class="stack">
+  <div class="card"><h3>Commenti</h3>${comments(m.id)}</div>
+  <div class="card row2"><button class="btn sun" data-act="write-note" data-k="item:${m.id}">Nascondi un bigliettino qui</button><button class="btn danger" data-act="del" data-id="${m.id}">Elimina la pagina</button></div>
+ </div></div>`}
+
+/* ---------- cantina ---------- */
+const WTYPE=[['rosso','Rosso'],['bianco','Bianco'],['rosato','Rosato'],['bollicine','Bollicine'],['dolce','Dolce o passito'],['altro','Altro']];
+const WSTAT=[['piace','Ci piace'],['provare','Da provare']];
+const WCOL={rosso:'#6d1f2e',bianco:'#d9c56a',rosato:'#e39aa7',bollicine:'#e8d98f',dolce:'#b9802a',altro:'#7d7563'};
+function bottle(type,cls){const c=WCOL[type]||WCOL.altro;const bub=type==='bollicine'?'<circle cx="17" cy="48" r="1.6" fill="#fff" opacity=".8"/><circle cx="23" cy="42" r="1.2" fill="#fff" opacity=".8"/><circle cx="20" cy="54" r="1" fill="#fff" opacity=".8"/>':'';
+ return `<svg class="${cls||'btl'}" viewBox="0 0 40 112" aria-hidden="true"><path d="M15 3h10v27c0 6 10 10 10 22v52c0 3-2 5-5 5H10c-3 0-5-2-5-5V52c0-12 10-16 10-22z" fill="${c}" stroke="var(--ink)" stroke-width="2"/><rect x="15" y="3" width="10" height="11" fill="var(--terra)" stroke="var(--ink)" stroke-width="2"/><rect x="9" y="64" width="22" height="26" rx="2" fill="var(--paper)" stroke="var(--ink)" stroke-width="1.5"/><path d="M13 72h14M13 78h10" stroke="var(--ink)" stroke-width="1.3" opacity=".5"/>${bub}<path d="M9 50c0-6 3-9 6-11" stroke="#fff" stroke-width="2.4" stroke-linecap="round" fill="none" opacity=".45"/></svg>`}
+const lastTaste=w=>(w.tastings||[]).slice().sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')))[0];
+function shelf(types){const ghost=t=>{const c=WCOL[t];return `<g><path d="M15 3h10v27c0 6 10 10 10 22v52c0 3-2 5-5 5H10c-3 0-5-2-5-5V52c0-12 10-16 10-22z" fill="${c}" fill-opacity=".18" stroke="var(--ink)" stroke-width="2" stroke-dasharray="4 4"/><rect x="9" y="64" width="22" height="26" rx="2" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="3 3"/></g>`};
+ return `<svg class="shelf" viewBox="0 0 200 128" aria-hidden="true">${types.map((t,i)=>`<g transform="translate(${18+i*58} 4)">${ghost(t)}</g>`).join('')}<rect x="4" y="114" width="192" height="10" rx="2" fill="var(--terra)" stroke="var(--ink)" stroke-width="2"/></svg>`}
+function emptyShelf(types,title,text,st){return `<div class="card eshelf">${shelf(types)}<div style="display:grid;gap:6px;align-content:center"><h3 style="margin:0">${title}</h3><p class="muted">${text}</p><div class="row2" style="margin-top:4px"><button class="btn ghost" data-act="wine-new" data-k="${st}">Aggiungi un vino</button></div></div></div>`}
+function wineCard(w){const lt=lastTaste(w);const n=(w.tastings||[]).length;const sub=[w.producer,w.region,w.year].filter(Boolean).join(' · ');
+ return `<button class="tcard wcard" id="r-${w.id}" data-act="wine" data-id="${w.id}">${w.photo?`<img class="wph" src="${photoUrl(w.photo)}" alt="">`:bottle(w.type)}<div class="bd"><span><span class="st" style="--c:${WCOL[w.type]||WCOL.altro}">${esc((WTYPE.find(t=>t[0]===w.type)||WTYPE[5])[1])}</span></span><h3 style="margin:0">${esc(w.title)}</h3>${sub?`<span class="muted small">${esc(sub)}</span>`:''}${lt?`<span class="small">${n>1?'Bevuto '+n+' volte, l’ultima':'Bevuto'}${lt.place?' a '+esc(lt.place):''}${lt.date?' il '+esc(fmtD(lt.date)):''}</span>`:''}</div></button>`}
+VIEWS.cantina=()=>{if(S.wine)return wineView();const ws=all('wine');const f=S.wfilt||'';const sel=ws.filter(w=>!f||w.type===f).sort((a,b)=>a.title.localeCompare(b.title,'it'));
+ const like=sel.filter(w=>w.status!=='provare'),want=sel.filter(w=>w.status==='provare');const types=WTYPE.filter(t=>ws.some(w=>w.type===t[0]));
+ return `<div class="head"><h1>Cantina</h1><p class="lead">I vini che vi piacciono, quelli che vorreste bere e dove li avete bevuti.</p></div>
+ 
+ ${types.length>1?`<div class="row2" style="margin-bottom:16px"><button class="pill" data-act="wfilt" data-k="" style="${!f?'background:var(--card);color:var(--ink)':'background:transparent;color:var(--onbg);border-color:var(--bgline)'}">Tutti</button>${types.map(([k,n])=>`<button class="pill" data-act="wfilt" data-k="${k}" style="${f===k?'background:var(--card);color:var(--ink)':'background:transparent;color:var(--onbg);border-color:var(--bgline)'}">${n}</button>`).join('')}</div>`:''}
+ <div class="sech"><h2>Ci piacciono <span class="muted small">${like.length||''}</span></h2><button class="btn quartz" data-act="wine-new" data-k="piace">+ Aggiungi</button></div>
+ ${like.length?`<div class="cards">${like.map(wineCard).join('')}</div>`:emptyShelf(['rosso','bianco','rosato'],'Lo scaffale è ancora vuoto','Il primo vino buono che bevete insieme, segnatelo qui: nome, tipo e dove l’avete bevuto.','piace')}
+ <div class="sech" style="margin-top:26px"><h2>Da provare <span class="muted small">${want.length||''}</span></h2><button class="btn quartz" data-act="wine-new" data-k="provare">+ Aggiungi</button></div>
+ ${want.length?`<div class="cards">${want.map(wineCard).join('')}</div>`:emptyShelf(['bollicine','rosso','dolce'],'Nessuna bottiglia in attesa','Quando qualcuno vi consiglia un vino, o ne vedete uno in enoteca, mettetelo qui per non dimenticarlo.','provare')}`};
+function wineNew(){const d=S.wdraft||(S.wdraft={status:'piace',type:'rosso',date:today()});const v=k=>esc(d[k]||'');
+ return `<div class="head"><button class="btn ghost" data-act="back-wine">← Tutta la cantina</button></div>
+ <div class="head"><h1>Nuovo vino</h1><p class="lead">${d.status==='provare'?'Una bottiglia da provare.':'Un vino che vi è piaciuto.'} Compilate quello che sapete: serve solo il nome.</p></div>
+ <form data-form="wnew" class="stack" style="max-width:780px">
+  <div class="card" style="display:grid;grid-template-columns:minmax(0,110px) minmax(0,1fr);gap:16px;align-items:start">
+   <div style="display:grid;gap:8px;justify-items:center">${d.photo?`<img class="wph big" src="${photoUrl(d.photo)}" alt="Etichetta">`:bottle(d.type||'rosso','btl big')}<button type="button" class="xb" data-act="wd-photo">${d.photo?'cambia foto':'foto etichetta'}</button></div>
+   <div class="fgrid">
+    <label class="fl" style="grid-column:1/-1"><span>Vino</span><input id="nw-title" data-wd="title" value="${v('title')}" placeholder="es. Cannonau di Mamoiada" autocomplete="off" style="font:800 22px var(--fd)"></label>
+    <label class="fl"><span>Produttore</span><input id="nw-prod" data-wd="producer" value="${v('producer')}" placeholder="Cantina" autocomplete="off"></label>
+    <label class="fl"><span>Zona</span><input id="nw-reg" data-wd="region" value="${v('region')}" placeholder="es. Barbagia" autocomplete="off"></label>
+    <label class="fl"><span>Annata</span><input id="nw-year" data-wd="year" value="${v('year')}" inputmode="numeric" placeholder="es. 2021" autocomplete="off"></label>
+    <label class="fl"><span>Tipo</span><select id="nw-type" data-wd="type">${opts(WTYPE,d.type||'rosso')}</select></label>
+    <label class="fl"><span>Stato</span><select id="nw-stat" data-wd="status">${opts(WSTAT,d.status||'piace')}</select></label>
+   </div></div>
+  <div class="card"><h3>Dove l’abbiamo bevuto</h3><p class="muted small" style="margin:-4px 0 10px">Facoltativo: lasciatelo vuoto se non l’avete ancora bevuto.</p><div class="add" style="margin:0"><input id="nw-place" data-wd="place" value="${v('place')}" placeholder="Dove (es. Su Gologone, a casa di Luca)" autocomplete="off"><input id="nw-date" data-wd="date" type="date" value="${v('date')}" style="flex:0 1 170px"><input id="nw-tnote" data-wd="tnote" value="${v('tnote')}" placeholder="Com’era" autocomplete="off" style="flex-basis:100%"></div></div>
+  <div class="card"><label class="fl"><span>Note</span><textarea id="nw-note" data-wd="note" placeholder="Profumi, abbinamenti, chi ve l’ha consigliato, dove comprarlo…">${v('note')}</textarea></label></div>
+  <div class="row2"><button class="btn quartz" style="min-width:140px">Crea</button><button type="button" class="btn ghost" data-act="back-wine">Annulla</button></div>
+ </form>`}
+function wineView(){if(S.wine==='new')return wineNew();const w=S.items.get(S.wine);if(!w){if(S.pending.has(S.wine))return '<p class="empty">Un attimo…</p>';S.wine=null;return VIEWS.cantina()}
+ const ts=(w.tastings||[]).map((t,i)=>Object.assign({i},t)).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')));
+ return `<div class="head"><button class="btn ghost" data-act="back-wine">← Tutta la cantina</button></div>
+ <div class="cols"><div class="stack">
+  <div class="card" style="display:grid;grid-template-columns:minmax(0,110px) minmax(0,1fr);gap:16px;align-items:start">
+   <div style="display:grid;gap:8px;justify-items:center">${w.photo?`<img class="wph big" src="${photoUrl(w.photo)}" alt="Etichetta">`:bottle(w.type,'btl big')}<button class="xb" data-act="iphoto" data-id="${w.id}">${w.photo?'cambia foto':'foto etichetta'}</button></div>
+   <div class="fgrid">
+    <label class="fl" style="grid-column:1/-1"><span>Vino</span><input id="w-title" data-id="${w.id}" data-f="title" value="${esc(w.title)}" style="font:800 22px var(--fd)"></label>
+    <label class="fl"><span>Produttore</span><input id="w-prod" data-id="${w.id}" data-f="producer" value="${esc(w.producer||'')}" placeholder="Cantina"></label>
+    <label class="fl"><span>Zona</span><input id="w-reg" data-id="${w.id}" data-f="region" value="${esc(w.region||'')}" placeholder="es. Barbagia"></label>
+    <label class="fl"><span>Annata</span><input id="w-year" data-id="${w.id}" data-f="year" value="${esc(w.year||'')}" inputmode="numeric" placeholder="es. 2021"></label>
+    <label class="fl"><span>Tipo</span><select id="w-type" data-id="${w.id}" data-f="type">${opts(WTYPE,w.type||'rosso')}</select></label>
+    <label class="fl"><span>Stato</span><select id="w-stat" data-id="${w.id}" data-f="status">${opts(WSTAT,w.status||'piace')}</select></label>
+   </div></div>
+  <div class="card"><h3>Dove l’abbiamo bevuto <span class="n">${ts.length||''}</span></h3>
+   <form class="add" data-form="taste" data-id="${w.id}"><input id="t-place" placeholder="Dove (es. Su Gologone, a casa di Luca)" autocomplete="off" aria-label="Dove"><input id="t-date" type="date" value="${today()}" aria-label="Quando" style="flex:0 1 170px"><input id="t-note" placeholder="Com’era (facoltativo)" autocomplete="off" aria-label="Nota" style="flex-basis:100%"><button class="btn pri">Aggiungi</button></form>
+   ${ul(ts.map(t=>`<li class="row"><span class="rt"><span class="t">${esc(t.place||'Da qualche parte')}</span><span class="s">${esc([t.date?fmtD(t.date):'',nameOf(t.by),t.note].filter(Boolean).join(' · '))}</span></span><button class="xb" data-act="tdel" data-id="${w.id}" data-i="${t.i}" aria-label="Togli">×</button></li>`),'Non ancora bevuto. Quando lo aprite, segnate dove.')}</div>
+  <div class="card"><label class="fl"><span>Note</span><textarea id="w-note" data-id="${w.id}" data-f="note" placeholder="Profumi, abbinamenti, chi ve l’ha consigliato, dove comprarlo…">${esc(w.note||'')}</textarea></label></div>
+  <div class="row2 fatto"><button class="btn quartz" data-act="done-page" data-id="${w.id}">Fatto</button><span class="muted small">Tutto quello che scrivi si salva da solo.</span></div>
+ </div><div class="stack">
+  <div class="card"><h3>Commenti</h3>${comments(w.id)}</div>
+  <div class="card row2"><button class="btn ghost" data-act="wine-shop" data-id="${w.id}">Aggiungi alla spesa</button><button class="btn sun" data-act="write-note" data-k="item:${w.id}">Nascondi un bigliettino qui</button><button class="btn danger" data-act="del" data-id="${w.id}">Elimina</button></div>
+ </div></div>`}
+
+/* ---------- idee ---------- */
+const ICAT=[['idea','Idee'],['fare','Cose da fare insieme'],['posto','Posti da vedere']];
+const ICOL={idea:'var(--ocra)',fare:'var(--leccio)',posto:'var(--sky)'};
+const IPH={idea:'es. Imparare a fare il pane',fare:'es. Corso di ceramica',posto:'es. Grotta di Ispinigoli'};
+function ideaIcon(cat,cls){const c=ICOL[cat]||ICOL.idea;let g='';
+ if(cat==='posto')g='<path d="M24 9c-6.6 0-11 4.6-11 10.6C13 28 24 39 24 39s11-11 11-19.4C35 13.6 30.6 9 24 9z" fill="var(--card)" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round"/><circle cx="24" cy="19.5" r="4" fill="'+c+'" stroke="var(--ink)" stroke-width="2"/>';
+ else if(cat==='fare')g='<rect x="12" y="12" width="24" height="24" rx="6" fill="var(--card)" stroke="var(--ink)" stroke-width="2.4"/><path d="M17.5 24.5l4.5 4.5 9-10" fill="none" stroke="'+c+'" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>';
+ else g='<path d="M24 9c-6.3 0-10.5 4.6-10.5 10.2 0 3.9 2.2 6.4 4 8.4 1.2 1.3 1.9 2.4 1.9 3.9V33h9.2v-1.5c0-1.5.7-2.6 1.9-3.9 1.8-2 4-4.5 4-8.4C34.5 13.6 30.3 9 24 9z" fill="var(--card)" stroke="var(--ink)" stroke-width="2.4" stroke-linejoin="round"/><path d="M20 37h8M21.5 40.5h5" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/><path d="M20.5 17.5c.6-2 2-3.2 4-3.5" stroke="'+c+'" stroke-width="2.6" stroke-linecap="round" fill="none"/>';
+ return `<svg class="${cls||'iic'}" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="${c}" opacity=".28"/>${g}</svg>`}
+function ideaCard(it){const sub=[it.where,it.when].filter(Boolean).join(' · ');const d=String(it.desc||'').trim();
+ return `<button class="tcard icard ${it.done?'idone':''}" id="r-${it.id}" data-act="idea" data-id="${it.id}">${it.photo?`<img class="iph" src="${photoUrl(it.photo)}" alt="">`:ideaIcon(it.cat)}<div class="bd">${it.done?'<span><span class="st" style="--c:var(--leccio)">Fatta</span></span>':''}<h3 style="margin:0">${esc(it.title)}</h3>${sub?`<span class="muted small">${esc(sub)}</span>`:''}${d?`<span class="small">${esc(d.length>110?d.slice(0,110)+'…':d)}</span>`:''}</div></button>`}
+const IEMPTY={idea:'Pensieri, progetti, cose che vi piacerebbe provare un giorno. Scrivetele qui prima che scappino.',fare:'Le cose da fare insieme: un corso, una cena da organizzare, un film da vedere al cinema.',posto:'Posti visti in foto o consigliati da qualcuno: una spiaggia, un borgo, una trattoria.'};
+VIEWS.idee=()=>{if(S.idea==='new')return ideaNew();if(S.idea)return ideaView();const xs=all('idea');const done=xs.filter(i=>i.done).sort((a,b)=>(b.doneAt||0)-(a.doneAt||0));
+ return `<div class="head"><h1>Idee</h1><p class="lead">Le vostre idee, le cose da fare insieme e i posti da vedere.</p></div>
+ ${ICAT.map(([k,n],ix)=>{const open=xs.filter(i=>!i.done&&(i.cat||'idea')===k).sort(byAt);
+  return `<div class="sech" ${ix?'style="margin-top:26px"':''}><h2>${n} <span class="muted small">${open.length||''}</span></h2><button class="btn quartz" data-act="idea-new" data-k="${k}">+ Aggiungi</button></div>
+  ${open.length?`<div class="cards">${open.map(ideaCard).join('')}</div>`:`<div class="card eidea">${ideaIcon(k,'iic big')}<div style="display:grid;gap:6px"><p class="muted">${IEMPTY[k]}</p><div class="row2"><button class="btn ghost" data-act="idea-new" data-k="${k}">Aggiungi</button></div></div></div>`}`}).join('')}
+ ${done.length?`<div class="sech" style="margin-top:30px"><h2>Già fatte <span class="muted small">${done.length}</span></h2></div><div class="cards">${done.map(ideaCard).join('')}</div>`:''}`};
+function ideaFields(d,mode){const v=k=>esc(d[k]||'');const cat=d.cat||'idea';const at=(k)=>mode==='new'?`data-wd="${k}"`:`data-id="${d.id}" data-f="${k}"`;const pre=mode==='new'?'ni':'ie';
+ return `<div class="card" style="display:grid;grid-template-columns:minmax(0,96px) minmax(0,1fr);gap:16px;align-items:start">
+  <div style="display:grid;gap:8px;justify-items:center">${d.photo?`<img class="iph big" src="${photoUrl(d.photo)}" alt="">`:ideaIcon(cat,'iic big')}<button type="button" class="xb" data-act="${mode==='new'?'wd-photo':'iphoto'}" ${mode==='new'?'':`data-id="${d.id}"`}>${d.photo?'cambia foto':'aggiungi foto'}</button></div>
+  <div class="fgrid">
+   <label class="fl" style="grid-column:1/-1"><span>${cat==='posto'?'Posto':cat==='fare'?'Cosa fare':'Idea'}</span><input id="${pre}-title" ${at('title')} value="${v('title')}" placeholder="${IPH[cat]}" autocomplete="off" style="font:800 22px var(--fd)"></label>
+   <label class="fl"><span>Tipo</span><select id="${pre}-cat" ${at('cat')}>${opts(ICAT.map(([k,n])=>[k,k==='idea'?'Idea':k==='fare'?'Cosa da fare':'Posto da vedere']),cat)}</select></label>
+   <label class="fl"><span>${cat==='posto'?'Dove si trova':'Dove (facoltativo)'}</span><input id="${pre}-where" ${at('where')} value="${v('where')}" placeholder="${cat==='posto'?'es. Dorgali, Nuoro':'es. a casa, a Cagliari'}" autocomplete="off"></label>
+   <label class="fl"><span>Quando (facoltativo)</span><input id="${pre}-when" ${at('when')} value="${v('when')}" placeholder="es. in primavera, un sabato" autocomplete="off"></label>
+   <label class="fl"><span>Link (facoltativo)</span><input id="${pre}-link" ${at('link')} value="${v('link')}" placeholder="https://…" inputmode="url" autocomplete="off"></label>
+  </div></div>
+ <div class="card"><label class="fl"><span>Descrizione</span><textarea id="${pre}-desc" ${at('desc')} placeholder="Perché vi piace, cosa serve, chi ve l’ha detto…">${v('desc')}</textarea></label>${mode!=='new'&&/^https?:\/\//.test(d.link||'')?`<div class="row2" style="margin-top:10px"><a class="btn ghost" href="${esc(d.link)}" target="_blank" rel="noopener">Apri il link</a></div>`:''}</div>`}
+function ideaNew(){const d=S.wdraft||(S.wdraft={cat:'idea'});
+ return `<div class="head"><button class="btn ghost" data-act="back-idea">← Tutte le idee</button></div>
+ <div class="head"><h1>${d.cat==='posto'?'Nuovo posto da vedere':d.cat==='fare'?'Nuova cosa da fare':'Nuova idea'}</h1><p class="lead">Scrivete quello che sapete: serve solo il titolo.</p></div>
+ <form data-form="inew" class="stack" style="max-width:780px">${ideaFields(d,'new')}
+  <div class="row2"><button class="btn quartz" style="min-width:140px">Crea</button><button type="button" class="btn ghost" data-act="back-idea">Annulla</button></div></form>`}
+function ideaView(){const it=S.items.get(S.idea);if(!it){if(S.pending.has(S.idea))return '<p class="empty">Un attimo…</p>';S.idea=null;return VIEWS.idee()}
+ return `<div class="head"><button class="btn ghost" data-act="back-idea">← Tutte le idee</button></div>
+ <div class="cols"><div class="stack">${ideaFields(it,'edit')}
+  <div class="card row2">${it.done?`<span class="st" style="--c:var(--leccio)">Fatta il ${esc(fmtD(iso(new Date(it.doneAt||it.upd||now()))))}</span><button class="btn ghost" data-act="idea-done" data-id="${it.id}">Non ancora</button>`:`<button class="btn sun" data-act="idea-done" data-id="${it.id}">${it.cat==='posto'?'Ci siamo stati!':'Fatta!'}</button>`}<button class="btn ghost" data-act="tr-i" data-id="${it.id}">Trasforma in…</button></div>
+  <div class="row2 fatto"><button class="btn quartz" data-act="done-page" data-id="${it.id}">Fatto</button><span class="muted small">Tutto quello che scrivi si salva da solo.</span></div>
+ </div><div class="stack">
+  <div class="card"><h3>Commenti</h3>${comments(it.id)}</div>
+  <div class="card row2"><button class="btn sun" data-act="write-note" data-k="item:${it.id}">Nascondi un bigliettino qui</button><button class="btn danger" data-act="del" data-id="${it.id}">Elimina</button></div>
+ </div></div>`}
+
+/* ---------- fogli (dialoghi) ---------- */
+function openSheet(s){S.sheets.push(s);renderSheet();setTimeout(()=>{const f=$('#sheet [autofocus]');if(f)f.focus()},30)}
+function closeSheet(){const s=S.sheets.pop();if(s&&s.type==='settings')S.onboard=false;if(s&&s.type==='found'){const n=S.items.get(s.id);if(n&&!n.found&&!s.reread){upd(s.id,{found:now(),foundBy:S.me,foundIn:placeLabel(hideKey(n))});confetti()}}renderSheet()}
+function fl(it,f,label,type,extra){return `<label class="fl"><span>${label}</span><input id="f-${f}" type="${type||'text'}" data-id="${it.id}" data-f="${f}" value="${esc(it[f]??'')}" ${extra||''}></label>`}
+function fs(it,f,label,list){return `<label class="fl"><span>${label}</span><select id="f-${f}" data-id="${it.id}" data-f="${f}">${opts(list,it[f]??'')}</select></label>`}
+function fc(it,f,label){return `<label class="ckl"><input type="checkbox" id="f-${f}" data-id="${it.id}" data-f="${f}" ${it[f]?'checked':''}> ${label}</label>`}
+function itemSheet(it){let f='';
+ if(it.kind==='shop')f=`<div class="fgrid">${fl(it,'qty','Quanto')}${fs(it,'rep','Reparto',REP)}${fs(it,'room','Stanza',roomOpts())}</div>${fc(it,'rec','Ricorrente: dopo la spesa aspetta tra i ricorrenti')}${fc(it,'done','Preso')}`;
+ else if(it.kind==='todo')f=`<div class="fgrid">${fs(it,'room','Stanza',roomOpts())}${fl(it,'due','Entro il','date')}</div>${fc(it,'done','Fatto')}`;
+ else if(it.kind==='where')f=`<div class="fgrid">${fl(it,'spot','Dove sta')}${fs(it,'room','Stanza',roomOpts())}</div>`;
+ else if(it.kind==='pantry')f=`<div class="fgrid">${fs(it,'state','Com’è',PANTRY)}${fs(it,'spot','Dove',PSPOT)}</div>`;
+ else if(it.kind==='bag')f=fc(it,'done','Preso');
+ else if(it.kind==='rem')f=`<div class="fgrid">${fl(it,'due','Data','date')}${fl(it,'time','Ora','time')}${fs(it,'room','Stanza',roomOpts())}</div>${fc(it,'done','Fatto')}`;
+ else if(it.kind==='mem')f=`<div class="fgrid">${fl(it,'date','Data','date')}${fl(it,'place','Dove')}</div><label class="fl"><span>Racconto</span><textarea id="f-text" data-id="${it.id}" data-f="text">${esc(it.text||'')}</textarea></label>${it.photo?`<img class="thumb" src="${photoUrl(it.photo)}" alt="">`:''}<div><button class="btn ghost" data-act="iphoto" data-id="${it.id}">${it.photo?'Cambia foto':'Aggiungi una foto'}</button></div>`;
+ return `<div class="sh"><h2 id="sheet-title">${KN[it.kind]||''}</h2><button class="btn ghost" data-act="close">Chiudi</button></div>
+ <label class="fl"><span>Titolo</span><input id="f-title" data-id="${it.id}" data-f="title" value="${esc(it.title)}" style="font:600 20px var(--fd)"></label>${f}
+ <p class="muted small">Aggiunto da ${esc(nameOf(it.by))} il ${esc(fmtT(it.at))}${it.from&&refLabel(it.from)?` · nato da ${esc(refLabel(it.from))} <button class="xb tag" data-act="goto" data-ref="${esc(it.from)}">vai</button>`:''}</p>
+ <div><h3 style="margin-bottom:6px">Commenti</h3>${comments(it.id)}</div>
+ <div class="row2"><button class="btn quartz" data-act="done-sheet" data-id="${it.id}">Fatto</button><button class="btn ghost" data-act="tr-i" data-id="${it.id}">Trasforma in…</button><button class="btn sun" data-act="write-note" data-k="item:${it.id}">Nascondi qui un bigliettino</button><button class="btn danger" data-act="del" data-id="${it.id}">Elimina</button></div>`}
+function noteSheet(s){const k=s.k||'now';const ho=hideOpts();if(!ho.some(o=>o[0]===k))ho.push([k,placeLabel(k)]);
+ return `<div class="sh"><h2 id="sheet-title">Un bigliettino</h2><button class="btn ghost" data-act="close">Chiudi</button></div>
+ <form data-form="note" style="display:grid;gap:12px"><textarea id="n-text" class="paper" style="min-height:150px;transform:none;border:0" placeholder="Scrivi qui il tuo bigliettino…" aria-label="Testo del bigliettino" autofocus></textarea>
+ <label class="fl"><span>Dove lo nascondi</span><select id="n-hide">${opts(ho,k)}</select></label>
+ <label class="fl"><span>Si apre dal (facoltativo, per una capsula del tempo)</span><input id="n-open" type="date" min="${today()}"></label>
+ <p class="muted small">${esc(other()?nameOf(other()):'L’altra persona')} lo trova solo quando apre quel punto dell’app. Nessuna notifica, è una sorpresa.</p>
+ <div class="row2"><button class="btn pri">Nascondilo</button></div></form>`}
+function foundSheet(s){const n=S.items.get(s.id);if(!n)return '';const first=!s.reread;
+ return `<div class="sh"><h2 id="sheet-title">${first?'Hai trovato un bigliettino!':'Dal barattolo'}</h2></div>
+ <div class="paper found" style="margin:6px 0 10px">${esc(n.text)}<small>${esc(nameOf(n.by))} · ${esc(fmtT(n.at))}${n.found&&!first?' · trovato '+esc(n.foundIn||''):''}</small></div>
+ <div class="row2"><button class="btn sun" data-act="close" autofocus>${first?'Mettilo nel barattolo':'Chiudi'}</button>${first?'':'<button class="btn ghost" data-act="draw">Pescane un altro</button>'}</div>`}
+function settingsSheet(){const m=S.members[S.me]||{};const mc=m.color||COLS[0];
+ return `<div class="sh"><h2 id="sheet-title">Pippi</h2><button class="btn ghost" data-act="close">Chiudi</button></div>
+ <form data-form="me" style="display:grid;gap:10px"><label class="fl"><span>Il tuo nome in Pippi</span><input id="me-name" value="${esc(m.name||'')}" placeholder="${esc(S.pnames[S.me]||'Come vuoi chiamarti')}" autocomplete="off" ></label>
+ <div class="sw" role="group" aria-label="Il tuo colore">${COLS.map(c=>`<button type="button" data-act="mecol" data-c="${c}" style="background:${c}" aria-pressed="${(S.pick||mc)===c}" aria-label="Colore ${c}"></button>`).join('')}</div>
+ <div class="row2"><button class="btn pri">Salva</button></div></form>
+ <hr style="border:0;border-top:1px solid var(--line);width:100%">
+ <div style="display:grid;gap:10px"><h3>La foto della home</h3><label class="fl"><span>Didascalia</span><input id="me-cap" data-ch="caption" value="${esc(S.meta.caption||'')}" placeholder="es. Domenica mattina"></label><div class="row2"><button class="btn ghost" data-act="photo-home">Scegli la foto</button></div></div>
+ <div style="display:grid;gap:10px"><h3>Scarica tutto</h3><p class="muted small">Un file con tutti i vostri dati, per non perdere niente; e il barattolo dei bigliettini da stampare.</p><div class="row2"><button class="btn ghost" data-act="export">Tutti i dati (.json)</button><button class="btn ghost" data-act="export-jar">Il barattolo (.html)</button></div></div>
+ ${S.installEvt?`<div style="display:grid;gap:8px"><h3>Installa Pippi</h3><p class="muted small">Mettila sulla schermata Home: si apre a tutto schermo, anche senza rete.</p><div class="row2"><button class="btn quartz" data-act="install">Installa Pippi</button></div></div>`:''}
+ <div style="display:grid;gap:8px"><h3>Dal vecchio Pippi</h3><p class="muted small">Importa il file .json scaricato dal Pippi su Claude (Impostazioni → Tutti i dati). Le foto non si possono portare: andranno ricaricate.</p><div class="row2"><button class="btn ghost" data-act="import">Importa un file</button></div></div>
+ <div style="display:grid;gap:8px"><h3>Il tuo account</h3>${S.demo?'<p class="muted small">Modalità prova: nessun account.</p>':`<p class="small">Sei entrato come <b>${esc(S.email||'')}</b>.</p><div class="row2"><button class="btn ghost" data-act="logout">Esci</button></div>`}<p class="muted small">Le notifiche arriveranno più avanti. Per ora le novità compaiono nella home e come pallino rosa sulle sezioni.</p></div>`}
+function confirmSheet(s){return `<div class="sh"><h2 id="sheet-title">${esc(s.title)}</h2></div><p>${esc(s.text)}</p><div class="row2"><button class="btn sun" data-act="confirm-yes">${esc(s.yes)}</button><button class="btn ghost" data-act="close">Annulla</button></div>`}
+function renderSheet(){const w=$('#sheetwrap'),s=S.sheets[S.sheets.length-1];
+ if(!s){w.classList.remove('on');$('#sheet').innerHTML='';document.body.style.overflow='';return}
+ let h='';if(s.type==='item'){const it=S.items.get(s.id);if(!it){S.sheets.pop();return renderSheet()}h=itemSheet(it)}
+ else if(s.type==='note')h=noteSheet(s);else if(s.type==='found')h=foundSheet(s);else if(s.type==='settings')h=settingsSheet();else if(s.type==='confirm')h=confirmSheet(s);else if(s.type==='tr')h=trSheet(s);else if(s.type==='search')h=searchSheet();else if(s.type==='import')h=importSheet(s);
+ const fresh=!w.classList.contains('on')||$('#sheet').dataset.k!==s.type+(s.id||'');
+ if(fresh){$('#sheet').innerHTML=h;$('#sheet').dataset.k=s.type+(s.id||'');$('#sheet').scrollTop=0}else paint($('#sheet'),h);
+ w.classList.add('on');document.body.style.overflow='hidden';
+ if(fresh&&s.type==='item')checkNotes()}
+
+/* ---------- azioni ---------- */
+const ACT={
+ go:el=>go(el.dataset.r),
+ room:el=>{S.room=el.dataset.id;S.roomTab=null;render();window.scrollTo(0,0)},
+ 'room-back':()=>{S.room=null;render()},
+ rtab:el=>{S.roomTab=el.dataset.k;render()},
+ open:el=>openSheet({type:'item',id:el.dataset.id}),
+ close:()=>closeSheet(),
+ toggle:el=>toggle(el.dataset.id),
+ del:el=>{const it=S.items.get(el.dataset.id);if(!it)return;if(S.sheets.length&&S.sheets[S.sheets.length-1].id===it.id)S.sheets.pop();if(S.trip===it.id)S.trip=null;if(S.dream===it.id)S.dream=null;if(S.page===it.id)S.page=null;if(S.wine===it.id)S.wine=null;if(S.idea===it.id)S.idea=null;del(it.id,it.kind==='note'?'Bigliettino ritirato':'«'+titleOf(it)+'» eliminato');render()},
+ delc:el=>delComment(el.dataset.id),
+ settings:()=>{S.pick=null;openSheet({type:'settings'})},
+ mecol:el=>{S.pick=el.dataset.c;renderSheet()},
+ 'photo-home':()=>pickPhoto({kind:'meta'}),
+ cover:el=>pickPhoto({kind:'item',id:el.dataset.id,f:'cover'}),
+ iphoto:el=>pickPhoto({kind:'item',id:el.dataset.id,f:'photo'}),
+ bphoto:el=>pickPhoto({kind:'block',id:el.dataset.id,b:el.dataset.b}),
+ seen:()=>setSeen(),
+ miss:el=>{if(guard())return;add('note',{text:MISS[+el.dataset.i],hide:'now',quick:true,found:0,title:'Bigliettino'},false);toast('✓ Mandato. Lo trova appena apre Pippi.')},
+ 'write-note':el=>{if(guard())return;openSheet({type:'note',k:el.dataset.k||(S.route==='casa'&&S.room?'room:'+S.room:'now')})},
+ draw:()=>{const f=all('note').filter(n=>n.found);if(!f.length)return;const top=S.sheets[S.sheets.length-1];let n=f[Math.floor(Math.random()*f.length)];
+  if(top&&top.type==='found'&&f.length>1)while(n.id===top.id)n=f[Math.floor(Math.random()*f.length)];if(top&&top.type==='found')S.sheets.pop();openSheet({type:'found',id:n.id,reread:true})},
+ turn:()=>{const o=other();if(!o)return;setMeta({turn:turn()===S.me?o:S.me})},
+ 'rec-on':el=>upd(el.dataset.id,{on:true,done:false}),
+ 'shop-done':()=>{const d=all('shop').filter(i=>i.on&&i.done);openSheet({type:'confirm',title:'Spesa fatta?',text:'Tolgo dalla lista le '+d.length+' cose prese. Quelle ricorrenti tornano tra i ricorrenti.'+(other()?' Il prossimo turno passa a '+nameOf(turn()===S.me?other():S.me)+'.':''),yes:'Sì, fatta',run:'shopDone'})},
+ 'confirm-yes':()=>{const s=S.sheets.pop();if(s&&s.run==='shopDone')shopDone();renderSheet()},
+ pstate:el=>{const it=S.items.get(el.dataset.id);if(!it)return;const order=['ok','poco','finito'];const nx=order[(order.indexOf(it.state||'ok')+1)%3];upd(it.id,{state:nx});
+  if(nx!=='ok'&&!all('shop').some(s=>s.on&&!s.done&&s.title.toLowerCase()===it.title.toLowerCase())){add('shop',{title:it.title,rep:it.spot==='frigo'?'frigo':it.spot==='freezer'?'surgelati':'dispensa',room:'cucina',on:true,done:false,rec:false,qty:''},false);toast('«'+it.title+'» aggiunto alla spesa.')}},
+ 'bag-reset':()=>{all('bag').filter(i=>i.done).forEach(i=>upd(i.id,{done:false,doneAt:0}))},
+ day:el=>{S.calSel=el.dataset.d||null;render()},
+ cal:el=>{const [y,m]=S.cal.split('-').map(Number);const d=new Date(y,m-1+Number(el.dataset.m),1);S.cal=d.getFullYear()+'-'+z(d.getMonth()+1);render()},
+ trip:el=>{S.route='viaggi';S.trip=el.dataset.id;S.dream=null;if(location.hash!=='#viaggi')history.replaceState(null,'','#viaggi');render();window.scrollTo(0,0)},
+ 'back-trip':()=>{S.trip=null;render()},
+ dream:el=>{S.route='sogni';S.dream=el.dataset.id;S.trip=null;if(location.hash!=='#sogni')history.replaceState(null,'','#sogni');render();window.scrollTo(0,0)},
+ 'back-dream':()=>{S.dream=null;render()},
+ mem:el=>{S.route='diario';S.page=el.dataset.id;S.trip=null;S.dream=null;if(location.hash!=='#diario')history.replaceState(null,'','#diario');render();window.scrollTo(0,0)},
+ 'back-mem':()=>{S.page=null;render()},
+ wine:el=>{S.route='cantina';S.wine=el.dataset.id;S.trip=null;S.dream=null;S.page=null;setHash('cantina');render();window.scrollTo(0,0)},
+ 'back-wine':()=>{S.wine=null;S.wdraft=null;render();window.scrollTo(0,0)},
+ idea:el=>{S.route='idee';S.idea=el.dataset.id;S.trip=null;S.dream=null;S.page=null;S.wine=null;setHash('idee');render();window.scrollTo(0,0)},
+ 'idea-new':el=>{S.route='idee';S.idea='new';S.wdraft={cat:el.dataset.k||'idea'};setHash('idee');render();window.scrollTo(0,0);setTimeout(()=>{const i=$('#ni-title');if(i)i.focus()},60)},
+ 'back-idea':()=>{S.idea=null;S.wdraft=null;render();window.scrollTo(0,0)},
+ 'idea-done':el=>{const it=S.items.get(el.dataset.id);if(!it)return;const d=!it.done;upd(it.id,{done:d,doneAt:d?now():0});if(d)toast(it.cat==='posto'?'✓ Visto! Lo trovate tra le «Già fatte».':'✓ Fatta! La trovate tra le «Già fatte».')},
+ 'wine-new':el=>{S.route='cantina';S.wine='new';S.wdraft={status:el.dataset.k||'piace',type:'rosso',date:today()};setHash('cantina');render();window.scrollTo(0,0);setTimeout(()=>{const i=$('#nw-title');if(i)i.focus()},60)},
+ 'wd-photo':()=>pickPhoto({kind:'draft'}),
+ wfilt:el=>{S.wfilt=el.dataset.k||'';render()},
+ tdel:el=>{const w=S.items.get(el.dataset.id);if(!w)return;const ts=clone(w.tastings)||[];ts.splice(+el.dataset.i,1);upd(w.id,{tastings:ts})},
+ 'wine-shop':el=>{const w=S.items.get(el.dataset.id);if(!w)return;if(all('shop').some(x=>x.on&&!x.done&&x.title.toLowerCase()===w.title.toLowerCase())){toast('È già nella lista della spesa.');return}add('shop',{title:w.title,qty:'',rep:'dispensa',room:'',on:true,done:false,rec:false,from:w.id},false);toast('«'+w.title+'» è nella lista della spesa.')},
+ 'wine-first':el=>{const st=$('#add-wstat');if(st)st.value=el.dataset.k;const i=$('#add-wine');if(i){i.scrollIntoView({block:'center',behavior:'smooth'});setTimeout(()=>i.focus(),250)}},
+ 'done-page':async el=>{const a=document.activeElement;if(a&&a.blur)a.blur();await new Promise(r=>setTimeout(r,40));await Promise.all(Object.values(chains));const id=el.dataset.id;S.trip=null;S.dream=null;S.page=null;S.wine=null;S.idea=null;S.flash='r-'+id;render();window.scrollTo(0,0);setTimeout(flashNow,120);toast('✓ Salvato.')},
+ 'done-sheet':async el=>{const a=document.activeElement;if(a&&a.blur)a.blur();await new Promise(r=>setTimeout(r,40));await Promise.all(Object.values(chains));const id=el.dataset.id;const top=S.sheets[S.sheets.length-1];if(top&&top.type==='item')S.sheets.pop();renderSheet();S.flash='r-'+id;setTimeout(flashNow,80);toast('✓ Salvato.')},
+ 'mem-add':()=>{const id=add('mem',{title:'',date:today(),blocks:[{id:rid(),t:'text',text:'',items:[]}]},false);if(id){S.page=id;render();window.scrollTo(0,0)}},
+ badd:el=>{const x=S.items.get(el.dataset.id);if(!x)return;const bl=getBlocks(x);const b={id:rid(),t:el.dataset.t,text:'',items:[]};bl.push(b);upd(x.id,{blocks:bl});if(b.t==='photo')setTimeout(()=>pickPhoto({kind:'block',id:x.id,b:b.id}),60)},
+ bdel:el=>{const x=S.items.get(el.dataset.id);if(!x)return;const bl=getBlocks(x).filter(b=>b.id!==el.dataset.b);upd(x.id,{blocks:bl})},
+ bcheck:el=>editBlock(el.dataset.id,el.dataset.b,b=>{const it=b.items[+el.dataset.i];if(it)it.done=!it.done}),
+ bidel:el=>editBlock(el.dataset.id,el.dataset.b,b=>{b.items.splice(+el.dataset.i,1)}),
+ step:el=>{const d=S.items.get(el.dataset.id);if(!d)return;const st=clone(d.steps)||[];const s=st[+el.dataset.i];if(!s)return;s.done=!s.done;upd(d.id,{steps:st});if(st.length&&st.every(x=>x.done))confetti()},
+ stepdel:el=>{const d=S.items.get(el.dataset.id);if(!d)return;const st=clone(d.steps)||[];st.splice(+el.dataset.i,1);upd(d.id,{steps:st})},
+ 'dream-done':el=>{const d=S.items.get(el.dataset.id);if(!d)return;if(!d.done){upd(d.id,{done:true,doneAt:today()});confetti()}else upd(d.id,{done:false,doneAt:''})},
+ export:()=>doExport(),
+ 'export-jar':()=>doExportJar()
+};
+function editBlock(id,bid,fn){const x=S.items.get(id);if(!x)return;const bl=getBlocks(x);const b=bl.find(y=>y.id===bid);if(!b)return;b.items=b.items||[];fn(b);upd(id,{blocks:bl})}
+function shopDone(){const d=all('shop').filter(i=>i.on&&i.done);const pan=all('pantry');let back=0;d.forEach(i=>{const p=pan.find(x=>x.title.trim().toLowerCase()===i.title.trim().toLowerCase()&&(x.state||'ok')!=='ok');if(p){upd(p.id,{state:'ok'});back++}});d.forEach(i=>{if(i.rec)upd(i.id,{on:false,done:false,doneAt:0});else q('items/'+i.id,()=>S.db.doc('items/'+i.id).delete())});const o=other();if(o)setMeta({turn:turn()===S.me?o:S.me});confetti();toast(back?'Spesa chiusa. '+back+(back===1?' prodotto è tornato':' prodotti sono tornati')+' «c’è» in dispensa.':'Spesa chiusa.')}
+const FORM={
+ inew:f=>{const d=S.wdraft||{};$('#view').querySelectorAll('[data-wd]').forEach(e=>{d[e.dataset.wd]=e.value});const title=String(d.title||'').trim();
+  if(!title){const i=$('#ni-title');if(i)i.focus();toast('Scrivi prima il titolo.');return}
+  const t=x=>String(d[x]||'').trim();
+  const id=add('idea',{title,cat:d.cat||'idea',desc:t('desc'),where:t('where'),when:t('when'),link:t('link'),photo:d.photo||'',done:false},'✓ «'+title+'» è tra le Idee.');
+  if(!id)return;S.idea=null;S.wdraft=null;render();window.scrollTo(0,0)},
+ wnew:f=>{const d=S.wdraft||{};$('#view').querySelectorAll('[data-wd]').forEach(e=>{d[e.dataset.wd]=e.value});const title=String(d.title||'').trim();
+  if(!title){const i=$('#nw-title');if(i)i.focus();toast('Scrivi il nome del vino.');return}
+  const pl=String(d.place||'').trim(),tn=String(d.tnote||'').trim();
+  const id=add('wine',{title,type:d.type||'rosso',status:d.status||'piace',producer:String(d.producer||'').trim(),region:String(d.region||'').trim(),year:String(d.year||'').trim(),note:String(d.note||'').trim(),photo:d.photo||'',tastings:pl||tn?[{place:pl,date:d.date||'',note:tn,by:S.me,at:now()}]:[]},'✓ «'+title+'» è in cantina.');
+  if(!id)return;S.wine=null;S.wdraft=null;render();window.scrollTo(0,0)},
+ wine:f=>{const i=$('#add-wine'),v=i.value.trim();if(!v)return;const type=$('#add-wtype').value;S.lastWtype=type;add('wine',{title:v,type,status:$('#add-wstat').value,producer:'',region:'',year:'',note:'',photo:'',tastings:[]},'✓ «'+v+'» è in cantina.');i.value='';delete i.dataset.dirty;i.focus()},
+ taste:f=>{const w=S.items.get(f.dataset.id);if(!w)return;const pl=$('#t-place').value.trim(),dt=$('#t-date').value,nt=$('#t-note').value.trim();if(!pl&&!nt){$('#t-place').focus();return}
+  upd(w.id,{tastings:[...(clone(w.tastings)||[]),{place:pl,date:dt,note:nt,by:S.me,at:now()}]});['#t-place','#t-note'].forEach(x=>{$(x).value='';delete $(x).dataset.dirty});
+  if(w.status==='provare')toast('Bevuto! Lo spostiamo tra quelli che vi piacciono?','Sì',()=>upd(w.id,{status:'piace'}))},
+ comment:f=>{const i=f.querySelector('input');const v=i.value.trim();if(!v)return;addComment(f.dataset.on,v);i.value='';delete i.dataset.dirty},
+ 'room-add':f=>{const k=f.dataset.k,id=S.room;const i=f.querySelector('input');const v=i.value.trim();if(!v)return;
+  if(k==='shop')add('shop',{title:v,room:id,on:true,done:false,rec:false,qty:'',rep:id==='bagno'?'persona':id==='cucina'?'dispensa':'casa'});
+  else if(k==='todo'){const d=$('#ra-due');add('todo',{title:v,room:id,done:false,due:d&&d.value||''});if(d){d.value='';delete d.dataset.dirty}}
+  else if(k==='where'){const s=$('#ra-spot');add('where',{title:v,room:id,spot:s?s.value.trim():''});if(s){s.value='';delete s.dataset.dirty}}
+  else if(k==='pantry'){const s=$('#ra-pspot');add('pantry',{title:v,room:'cucina',state:'ok',spot:s?s.value:'dispensa'})}
+  else if(k==='bag')add('bag',{title:v,room:'giro',done:false});
+  i.value='';delete i.dataset.dirty;i.focus()},
+ shop:f=>{const i=$('#add-shop'),v=i.value.trim();if(!v)return;const rep=$('#add-rep').value;S.lastRep=rep;const rec=$('#add-rec').checked;
+  const ex=all('shop').find(s=>s.title.toLowerCase()===v.toLowerCase()&&!s.on);
+  if(ex)upd(ex.id,{on:true,done:false,qty:$('#add-qty').value.trim()||ex.qty||''});
+  else add('shop',{title:v,qty:$('#add-qty').value.trim(),rep,rec,on:true,done:false,room:''});
+  ['#add-shop','#add-qty','#add-rec'].forEach(s=>{const e=$(s);if(e.type==='checkbox')e.checked=false;else e.value='';delete e.dataset.dirty});i.focus()},
+ rem:f=>{const i=$('#add-rem'),v=i.value.trim();if(!v)return;add('rem',{title:v,due:$('#add-due').value||today(),time:$('#add-time').value,done:false,room:''});i.value='';$('#add-time').value='';delete i.dataset.dirty;i.focus()},
+ trip:f=>{const i=$('#add-trip'),v=i.value.trim();if(!v)return;const from=$('#add-from').value;const id=add('trip',{title:v,place:'',from,to:'',status:from?'prog':'idea',blocks:[{id:rid(),t:'check',text:'Da prenotare',items:[]},{id:rid(),t:'check',text:'Valigia',items:[]}]},false);i.value='';delete i.dataset.dirty;if(id){S.trip=id;render()}},
+ dream:f=>{const i=$('#add-dream'),v=i.value.trim();if(!v)return;const id=add('dream',{title:v,mode:$('#add-mode').value,target:0,adds:[],steps:[],done:false},false);i.value='';delete i.dataset.dirty;if(id){S.dream=id;render()}},
+ step:f=>{const d=S.items.get(f.dataset.id);const i=$('#add-step'),v=i.value.trim();if(!d||!v)return;upd(d.id,{steps:[...(clone(d.steps)||[]),{id:rid(),t:v,done:false}]});i.value='';delete i.dataset.dirty;i.focus()},
+ addv:f=>{const d=S.items.get(f.dataset.id);const i=$('#add-v');const v=parseFloat(String(i.value).replace(',','.'));if(!d||!v)return;
+  const adds=[...(clone(d.adds)||[]),{v,note:$('#add-vn').value.trim(),by:S.me,at:now()}];upd(d.id,{adds});i.value='';$('#add-vn').value='';delete i.dataset.dirty;
+  if(Number(d.target)&&adds.reduce((a,x)=>a+x.v,0)>=Number(d.target))confetti()},
+ bitem:f=>{const i=f.querySelector('input'),v=i.value.trim();if(!v)return;editBlock(f.dataset.id,f.dataset.b,b=>{b.items.push({t:v,done:false})});i.value='';delete i.dataset.dirty;i.focus()},
+ mem:f=>{const i=$('#add-mem'),v=i.value.trim();if(!v)return;add('mem',{title:v,date:$('#add-mdate').value||today(),place:$('#add-mplace').value.trim(),text:$('#add-mtext').value.trim(),photo:''});
+  ['#add-mem','#add-mplace','#add-mtext'].forEach(s=>{$(s).value='';delete $(s).dataset.dirty});toast('Ricordo salvato nel diario.')},
+ note:f=>{const t=$('#n-text').value.trim();if(!t)return;add('note',{title:'Bigliettino',text:t,hide:$('#n-hide').value,openAt:$('#n-open').value||'',found:0},false);S.sheets.pop();renderSheet();toast('✓ Nascosto. Ora tocca a chi lo deve trovare.')},
+ me:f=>{const n=$('#me-name').value.trim();if(guard())return;const c=S.pick||(S.members[S.me]||{}).color||COLS[Object.keys(S.members).length%COLS.length];
+  q('members/'+S.me,()=>S.db.doc('members/'+S.me).set({name:n,color:c}));S.members=Object.assign({},S.members,{[S.me]:{name:n,color:c}});S.sheets.pop();renderSheet();render();toast('Salvato.')}
+};
+const CH={
+ find:el=>{S.find=el.value;render()},
+ rename:el=>{const v=el.value.trim();if(!v)return;setMeta({rooms:Object.assign({},S.meta.rooms||{},{[el.dataset.id]:v})})},
+ caption:el=>setMeta({caption:el.value.trim()}),
+ block:el=>{const v=el.value;editBlock(el.dataset.id,el.dataset.b,b=>{b[el.dataset.bf]=v})}
+};
+/* ---------- collegamenti: trasforma, vai a, cerca ---------- */
+const TRK=[['shop','Da comprare'],['todo','Cosa da fare'],['rem','Promemoria'],['step','Passo di un sogno'],['mem','Pagina di diario'],['wine','Vino da provare'],['idea','Idea']];
+const TRDEST={shop:'nella Spesa',todo:'tra le cose da fare',rem:'in Agenda',step:'nel sogno',mem:'nel Diario',wine:'in Cantina',idea:'tra le Idee'};
+function ctxRoom(on){if(!on)return '';if(on.startsWith('room:'))return on.slice(5)==='giro'?'':on.slice(5);const it=S.items.get(on);return it&&it.room&&it.room!=='giro'?it.room:''}
+function firstLine(t){return (String(t||'').split('\n').map(x=>x.trim()).find(Boolean)||'').slice(0,140)}
+function guessRep(room){return room==='bagno'?'persona':room==='cucina'?'dispensa':room?'casa':'altro'}
+function refLabel(ref){if(!ref)return '';if(ref.startsWith('room:'))return roomName(ref.slice(5));if(ref.startsWith('sec:'))return 'pagina '+((SECS.find(s=>s[0]===ref.slice(4))||[])[1]||'');const it=S.items.get(ref);return it?'«'+titleOf(it)+'»':''}
+function madeTags(made){const ms=(made||[]).filter(m=>m.k==='step'||S.items.has(m.id));return ms.length?`<span class="made">${ms.map(m=>`<button class="xb tag" data-act="goto" data-ref="${esc(m.id)}">→ ${esc(TRDEST[m.k]||'')}</button>`).join('')}</span>`:''}
+function openTr(src,text,full,on){if(guard())return;openSheet({type:'tr',src,text:text||'',full:full||text||'',on:on||'',k:'shop',room:ctxRoom(on)})}
+function trSheet(s){const k=s.k;const ds=all('dream').filter(d=>d.mode==='passi'&&!d.done);let f='';
+ if(k==='shop')f=`<div class="fgrid"><label class="fl"><span>Reparto</span><select id="tr-rep">${opts(REP,guessRep(s.room))}</select></label><label class="fl"><span>Stanza</span><select id="tr-room">${opts(roomOpts(),s.room)}</select></label></div>`;
+ else if(k==='todo')f=`<div class="fgrid"><label class="fl"><span>Stanza</span><select id="tr-room">${opts(roomOpts(),s.room)}</select></label><label class="fl"><span>Entro il (facoltativo)</span><input id="tr-due" type="date"></label></div>`;
+ else if(k==='rem')f=`<div class="fgrid"><label class="fl"><span>Data</span><input id="tr-due" type="date" value="${today()}"></label><label class="fl"><span>Ora (facoltativa)</span><input id="tr-time" type="time"></label></div>`;
+ else if(k==='step')f=ds.length?`<label class="fl"><span>Quale sogno</span><select id="tr-dream">${opts(ds.map(d=>[d.id,d.title]),'')}</select></label>`:'<p class="muted small">Non c’è ancora un sogno misurato in passi: createlo in Sogni scegliendo «In passi».</p>';
+ else if(k==='mem')f='<p class="muted small">Si apre una nuova pagina del diario con questo testo.</p>';
+ else if(k==='idea')f=`<label class="fl"><span>Tipo</span><select id="tr-icat">${opts([['idea','Idea'],['fare','Cosa da fare insieme'],['posto','Posto da vedere']],'idea')}</select></label>`;
+ else if(k==='wine')f=`<label class="fl"><span>Tipo</span><select id="tr-wtype">${opts(WTYPE,'rosso')}</select></label>`;
+ return `<div class="sh"><h2 id="sheet-title">Trasforma in…</h2><button class="btn ghost" data-act="close">Chiudi</button></div>
+ <form data-form="tr" style="display:grid;gap:12px">
+ <label class="fl"><span>Testo</span><input id="tr-text" value="${esc(s.text)}" autocomplete="off"></label>
+ <div class="row2" role="radiogroup" aria-label="Dove va">${TRK.map(([v,n])=>`<button type="button" class="pill" role="radio" aria-checked="${v===k}" data-act="tr-k" data-k="${v}" style="${v===k?'background:var(--niche);color:var(--onniche);border-color:var(--niche)':''}">${n}</button>`).join('')}</div>
+ ${f}
+ ${s.src.kind==='item'?'<label class="ckl"><input type="checkbox" id="tr-move" checked> Togli l’originale da dove si trova</label>':''}
+ ${s.on?`<p class="muted small">Resta collegato a ${esc(refLabel(s.on))}.</p>`:''}
+ <div class="row2"><button class="btn pri" ${k==='step'&&!ds.length?'disabled':''}>Trasforma</button></div></form>`}
+function markMade(src,nid,k){const m={id:nid,k};
+ if(src.kind==='comment'){const c=S.comments.find(x=>x.id===src.id);if(!c)return;const made=[...(c.made||[]).map(x=>Object.assign({},x)),m];q('comments/'+c.id,()=>S.db.doc('comments/'+c.id).update({made}))}
+ else if(src.kind==='bitem')editBlock(src.id,src.b,b=>{const it=b.items[src.i];if(it)it.made=[...(it.made||[]),m]});
+ else if(src.kind==='block')editBlock(src.id,src.b,b=>{b.made=[...(b.made||[]),m]})}
+function setHash(r){if(location.hash!=='#'+r)history.replaceState(null,'','#'+r)}
+function closeAll(){S.sheets=S.sheets.filter(s=>s.type==='found');renderSheet()}
+function goto(ref){if(!ref)return;
+ if(ref.startsWith('sec:')){go(ref.slice(4));return}
+ if(ref.startsWith('room:')){S.route='casa';S.room=ref.slice(5);S.roomTab=null;S.trip=null;S.dream=null;S.page=null;setHash('casa');render();window.scrollTo(0,0);return}
+ const it=S.items.get(ref);if(!it){S.flash=null;toast('Non c’è più: è stato eliminato.');return}
+ const k=it.kind;
+ if(k==='trip'||k==='dream'||k==='mem'||k==='wine'||k==='idea'){ACT[k]({dataset:{id:ref}});return}
+ if(k==='note'){go('barattolo');return}
+ if(k==='shop')go('spesa');
+ else if(k==='rem')go('agenda');
+ else{const r=k==='pantry'?'cucina':k==='bag'?'giro':it.room;if(r){S.route='casa';S.room=r;S.roomTab=k;S.trip=null;S.dream=null;S.page=null;setHash('casa');render();window.scrollTo(0,0)}else go('casa')}
+ openSheet({type:'item',id:ref})}
+function flashNow(){if(!S.flash)return;const el=document.getElementById(S.flash);if(!el)return;S.flash=null;try{el.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1800)}
+const norm=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+function itemSub(it){return [it.kind==='bag'?roomName('giro'):it.kind==='pantry'?roomName('cucina'):it.room?roomName(it.room):'',it.place||'',it.spot&&it.kind==='where'?it.spot:'',it.due?fmtD(it.due):'',it.from&&it.kind==='trip'?fmtD(it.from):'',it.kind==='mem'&&it.date?fmtD(it.date):'',it.kind==='wine'?[it.producer,it.region].filter(Boolean).join(', '):'',it.kind==='idea'?[it.where,it.when].filter(Boolean).join(', '):''].filter(Boolean).join(' · ')}
+function searchAll(qs){const qn=norm(qs).trim();if(qn.length<2)return [];const hit=t=>norm(t).includes(qn);const out=[];
+ for(const r of ROOMS)if(hit(roomName(r.id)))out.push({ref:'room:'+r.id,k:'Stanza',t:roomName(r.id),s:''});
+ for(const it of S.items.values()){
+  if(it.kind==='note'){if((it.found||it.by===S.me)&&hit(it.text))out.push({ref:'sec:barattolo',k:'Bigliettino',t:firstLine(it.text).slice(0,90),s:nameOf(it.by)});continue}
+  const bl=getBlocks(it);const extra=[it.spot,it.place,it.qty,it.desc,it.where,it.when,it.link,it.producer,it.region,it.year,it.note,...(it.tastings||[]).map(t=>[t.place,t.note].join(' ')),...bl.map(b=>[b.text,b.url,...(b.items||[]).map(x=>x.t)].join(' ')),...(it.steps||[]).map(x=>x.t)].join(' ');
+  if(hit(titleOf(it))||hit(extra))out.push({ref:it.id,k:KN[it.kind]||'',t:titleOf(it),s:itemSub(it)})}
+ for(const c of S.comments)if(hit(c.text))out.push({ref:c.on,fl:'cmr-'+c.id,k:'Commento di '+nameOf(c.by),t:firstLine(c.text).slice(0,90),s:refLabel(c.on)});
+ return out.slice(0,60)}
+function searchSheet(){const qv=S.q||'';const r=searchAll(qv);
+ return `<div class="sh"><h2 id="sheet-title">Cerca in Pippi</h2><button class="btn ghost" data-act="close">Chiudi</button></div>
+ <input id="q-in" data-ch="q" value="${esc(qv)}" placeholder="Una parola: trapano, Lisbona, lenzuola…" autocomplete="off" aria-label="Cerca in tutta l’app" autofocus>
+ ${qv.trim().length<2?'<p class="muted small">Cerca tra stanze, spesa, cose da fare, agenda, viaggi, sogni, diario, bigliettini trovati e commenti.</p>':r.length?`<ul class="list">${r.map(x=>`<li class="row"><button class="rt" data-act="goto" data-ref="${esc(x.ref)}" data-fl="${esc(x.fl||'')}"><span class="s">${esc(x.k)}</span><span class="t">${esc(x.t)}</span>${x.s?`<span class="s">${esc(x.s)}</span>`:''}</button></li>`).join('')}</ul>`:'<p class="empty">Niente con questa parola.</p>'}`}
+Object.assign(ACT,{
+ goto:el=>{S.flash=el.dataset.fl||null;closeAll();goto(el.dataset.ref);setTimeout(flashNow,120)},
+ search:()=>{S.q='';openSheet({type:'search'})},
+ 'tr-k':el=>{const s=S.sheets[S.sheets.length-1];if(s&&s.type==='tr'){s.k=el.dataset.k;renderSheet()}},
+ 'tr-c':el=>{const c=S.comments.find(x=>x.id===el.dataset.id);if(c)openTr({kind:'comment',id:c.id},firstLine(c.text),c.text,c.on)},
+ 'tr-bi':el=>{const x=S.items.get(el.dataset.id);if(!x)return;const b=getBlocks(x).find(y=>y.id===el.dataset.b);const it=b&&(b.items||[])[+el.dataset.i];if(it)openTr({kind:'bitem',id:x.id,b:b.id,i:+el.dataset.i},it.t,it.t,x.id)},
+ 'tr-b':el=>{const x=S.items.get(el.dataset.id);if(!x)return;const b=getBlocks(x).find(y=>y.id===el.dataset.b);if(!b)return;if(!String(b.text||'').trim()){toast('Scrivi prima qualcosa nella nota.');return}openTr({kind:'block',id:x.id,b:b.id},firstLine(b.text),b.text,x.id)},
+ 'tr-i':el=>{const it=S.items.get(el.dataset.id);if(!it)return;openTr({kind:'item',id:it.id},it.title,it.title,it.from||(it.room&&it.room!=='giro'?'room:'+it.room:''))}
+});
+FORM.tr=f=>{const s=S.sheets[S.sheets.length-1];if(!s||s.type!=='tr')return;const title=$('#tr-text').value.trim();if(!title){$('#tr-text').focus();return}
+ const k=s.k,from=s.on||'',v=sel=>{const e=$(sel);return e?e.value:''};let nid=null;
+ if(k==='shop')nid=add('shop',{title,rep:v('#tr-rep')||'altro',room:v('#tr-room'),on:true,done:false,rec:false,qty:'',from},false);
+ else if(k==='todo')nid=add('todo',{title,room:v('#tr-room'),due:v('#tr-due'),done:false,from},false);
+ else if(k==='rem')nid=add('rem',{title,due:v('#tr-due')||today(),time:v('#tr-time'),done:false,room:'',from},false);
+ else if(k==='mem'){const full=String(s.full||'').trim();nid=add('mem',{title,date:today(),blocks:[{id:rid(),t:'text',text:full&&full!==title?full:'',items:[]}],from},false)}
+ else if(k==='idea')nid=add('idea',{title,cat:v('#tr-icat')||'idea',desc:String(s.full||'').trim()!==title?String(s.full||'').trim():'',where:'',when:'',link:'',photo:'',done:false,from},false);
+ else if(k==='wine')nid=add('wine',{title,type:v('#tr-wtype')||'rosso',status:'provare',producer:'',region:'',year:'',note:'',photo:'',tastings:[],from},false);
+ else if(k==='step'){const d=S.items.get(v('#tr-dream'));if(!d)return;upd(d.id,{steps:[...(clone(d.steps)||[]),{id:rid(),t:title,done:false}]});nid=d.id}
+ if(!nid)return;
+ if(s.src.kind!=='item')markMade(s.src,nid,k);
+ const mv=$('#tr-move');const move=s.src.kind==='item'&&mv&&mv.checked;
+ S.sheets=S.sheets.filter(x=>x!==s);
+ if(move){S.sheets=S.sheets.filter(x=>!(x.type==='item'&&x.id===s.src.id));q('items/'+s.src.id,()=>S.db.doc('items/'+s.src.id).delete())}
+ renderSheet();render();
+ toast('✓ «'+title+'» ora è '+TRDEST[k]+'.','Vai',()=>{closeAll();goto(nid)})};
+CH.q=el=>{S.q=el.value;renderSheet()};
+function saveField(el){const id=el.dataset.id,f=el.dataset.f;let v=el.type==='checkbox'?el.checked:el.type==='number'?(Number(el.value)||0):el.value.trim();
+ if(f==='title'&&!v&&(S.items.get(id)||{}).kind!=='mem'){el.value=(S.items.get(id)||{}).title||'';return}
+ const p={[f]:v};if(f==='done')p.doneAt=v?now():0;if(f==='status'&&v==='fatto'){const x=S.items.get(id);if(x&&x.status!=='fatto')confetti()}
+ upd(id,p);delete el.dataset.dirty}
+
+async function doExport(){const data={app:'Pippi',esportato:new Date().toISOString(),persone:S.members,impostazioni:S.meta,cose:[...S.items.values()],commenti:S.comments};
+ await save('pippi-'+today()+'.json',JSON.stringify(data,null,2))}
+async function doExportJar(){const f=all('note').filter(n=>n.found).sort((a,b)=>a.found-b.found);
+ const html=`<!DOCTYPE html><html lang="it"><head><meta charset="utf-8"><title>Il barattolo di Pippi</title><style>body{font-family:Georgia,serif;max-width:720px;margin:40px auto;padding:0 20px;color:#1d2340}h1{font-size:34px}.n{border:1px solid #ccc;border-radius:6px;padding:18px 20px;margin:16px 0;background:#fff8d6;page-break-inside:avoid}.n p{font-size:22px;margin:0 0 10px;white-space:pre-wrap}.n small{color:#666}</style></head><body><h1>Il barattolo di Pippi</h1><p>${f.length} bigliettini, scaricati il ${esc(fmtD(today()))}.</p>${f.map(n=>`<div class="n"><p>${esc(n.text)}</p><small>${esc(nameOf(n.by))} · ${esc(fmtT(n.at))} · trovato ${esc(n.foundIn||'')}</small></div>`).join('')}</body></html>`;
+ await save('barattolo-pippi-'+today()+'.html',html)}
+async function save(name,data){if(!S.dl)S.dl=DL;if(S.dl){try{await S.dl.save({filename:name,data});toast('File pronto.')}catch(e){if(e&&e.code!=='declined')toast('Non sono riuscito a preparare il file.')}return}
+ try{await navigator.clipboard.writeText(data);toast('Copiato negli appunti: incollalo in un file.')}catch(e){toast('Il download non è disponibile qui.')}}
+
+document.addEventListener('click',e=>{const el=e.target.closest('[data-act]');if(el&&ACT[el.dataset.act]){e.preventDefault();ACT[el.dataset.act](el,e);return}
+ if(e.target.id==='sheetwrap'){const top=S.sheets[S.sheets.length-1];if(top&&top.type!=='found')closeSheet()}});
+document.addEventListener('submit',e=>{const f=e.target.closest('form[data-form]');if(!f)return;e.preventDefault();if(FORM[f.dataset.form])FORM[f.dataset.form](f)});
+document.addEventListener('change',e=>{const el=e.target;if(el.dataset.f)saveField(el);else if(el.dataset.ch&&el.dataset.ch!=='find'&&el.dataset.ch!=='q'){CH[el.dataset.ch](el);delete el.dataset.dirty}});
+document.addEventListener('input',e=>{const el=e.target;if(el.dataset.wd&&S.wdraft){S.wdraft[el.dataset.wd]=el.value;if(el.dataset.wd==='type'||el.dataset.wd==='status'||el.dataset.wd==='cat')render()}if(el.id&&el.matches('input,textarea,select'))el.dataset.dirty='1';if(el.dataset.ch==='find'||el.dataset.ch==='q')CH[el.dataset.ch](el)});
+document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('g[data-act]')){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}
+ if(e.key==='Escape'&&S.sheets.length&&!S.onboard)closeSheet()});
+document.addEventListener('error',e=>{if(e.target&&e.target.tagName==='IMG')e.target.classList.add('broken')},true);
+window.addEventListener('hashchange',()=>{const r=location.hash.slice(1);if(VIEWS[r]&&r!==S.route)go(r)});
+
+/* ---------- archivio in memoria (anteprima senza dati condivisi) ---------- */
+function memDb(){const docs=new Map(),subs=new Set();const colOf=p=>p.split('/').slice(0,-1).join('/');const later=f=>setTimeout(f,0);
+ const snap=(p,d)=>({id:p.split('/').pop(),exists:!!d,data:()=>d?JSON.parse(JSON.stringify(d)):undefined,metadata:{fromCache:false,hasPendingWrites:false}});
+ const fire=s=>{if(s.t==='doc')s.next(snap(s.p,docs.get(s.p)));else{const l=[...docs.entries()].filter(([p])=>colOf(p)===s.p).map(([p,d])=>snap(p,d));s.next({docs:l,size:l.length,empty:!l.length,metadata:{fromCache:false,hasPendingWrites:false},docChanges:()=>[]})}};
+ const notify=()=>subs.forEach(fire);
+ const merge=(a,b)=>{const o=Object.assign({},a);for(const k in b)o[k]=b[k]&&typeof b[k]==='object'&&!Array.isArray(b[k])&&a[k]&&typeof a[k]==='object'?merge(a[k],b[k]):b[k];return o};
+ const doc=p=>({id:p.split('/').pop(),path:p,get:async()=>snap(p,docs.get(p)),set:async v=>{docs.set(p,JSON.parse(JSON.stringify(v)));later(notify)},
+  update:async v=>{const o=docs.get(p);if(!o)throw{code:'invalid_argument'};docs.set(p,merge(o,JSON.parse(JSON.stringify(v))));later(notify)},
+  delete:async()=>{docs.delete(p);later(notify)},onSnapshot:next=>{const s={t:'doc',p,next};subs.add(s);later(()=>fire(s));return()=>subs.delete(s)}});
+ const collection=p=>({path:p,doc:id=>doc(p+'/'+(id||rid())),onSnapshot:next=>{const s={t:'col',p,next};subs.add(s);later(()=>fire(s));return()=>subs.delete(s)}});
+ return {doc,collection,docs,all:()=>new Map(docs),bulkSet:async rows=>{rows.forEach(r=>docs.set(r.path,JSON.parse(JSON.stringify(r.data))));later(notify)}}}
+function seedDemo(m){const t=now(),D=n=>iso(new Date(Date.now()+n*864e5)),put=(id,o)=>m.docs.set('items/'+id,Object.assign({by:'demo-a',at:t-36e5,upd:t},o));
+ m.docs.set('members/demo-a',{name:'Tu',color:COLS[1]});m.docs.set('members/demo-b',{name:'Noemi',color:COLS[4]});m.docs.set('meta/home',{turn:'demo-b',caption:'Domenica mattina'});
+ put('s1',{kind:'shop',title:'Latte',qty:'2',rep:'frigo',on:true,done:false,rec:true,room:'cucina'});put('s2',{kind:'shop',title:'Pomodori',qty:'1 kg',rep:'frutta',on:true,done:true,rec:false,room:''});
+ put('s3',{kind:'shop',title:'Sapone per le mani',rep:'persona',on:true,done:false,rec:false,room:'bagno',by:'demo-b',at:t-6e5});put('s4',{kind:'shop',title:'Caffè',rep:'dispensa',on:false,done:false,rec:true,room:'cucina'});
+ put('p1',{kind:'pantry',title:'Pasta',state:'ok',spot:'dispensa',room:'cucina'});put('p2',{kind:'pantry',title:'Uova',state:'poco',spot:'frigo',room:'cucina'});
+ put('w1',{kind:'where',title:'Trapano',spot:'cassettone sotto il letto',room:'camera'});put('w2',{kind:'where',title:'Passaporti',spot:'scatola blu, secondo cassetto',room:'studio'});
+ put('b1',{kind:'bag',title:'Caricabatterie',done:true,room:'giro',by:'demo-b'});put('b2',{kind:'bag',title:'Quaderno di anatomia',done:false,room:'giro',by:'demo-b'});put('b3',{kind:'bag',title:'Borraccia',done:false,room:'giro',by:'demo-b'});
+ put('t1',{kind:'todo',title:'Cambiare la lampadina',room:'bagno',done:false,due:D(0)});put('r1',{kind:'rem',title:'Pagare la bolletta della luce',due:D(3),time:'',done:false,room:''});
+ put('v1',{kind:'trip',title:'Lisbona',place:'Portogallo',from:D(40),to:D(44),status:'prog',blocks:[{id:'k1',t:'check',text:'Da prenotare',items:[{t:'Voli',done:true},{t:'Casa vicino all’Alfama',done:false}]},{id:'k2',t:'text',text:'Pasteis de nata a Belém, tram 28 al mattino presto.'}]});
+ put('v2',{kind:'trip',title:'Giappone',place:'',from:'',status:'idea',blocks:[]});
+ put('d1',{kind:'dream',title:'Una casa col giardino',mode:'soldi',target:5000,adds:[{v:300,note:'tredicesima',by:'demo-a',at:t-9e8},{v:150,note:'',by:'demo-b',at:t-2e8}],steps:[],done:false});
+ put('m1',{kind:'mem',title:'La prima cena insieme',date:D(-400),place:'Trattoria sotto casa',text:'Abbiamo diviso il tiramisù e parlato fino alla chiusura.',photo:''});
+ put('n1',{kind:'note',title:'Bigliettino',text:'Ieri sera ridevi così tanto che ho dimenticato il film.',hide:'room:cucina',openAt:'',found:0,by:'demo-b'});
+ put('n2',{kind:'note',title:'Bigliettino',text:'Grazie per il caffè di stamattina.',hide:'now',found:t-8e7,foundBy:'demo-a',foundIn:'appena aperta l’app',by:'demo-b',at:t-9e7});
+ put('w1',{kind:'wine',title:'Cannonau di Mamoiada',type:'rosso',status:'piace',producer:'Cantina di esempio',region:'Barbagia',year:'2021',note:'',photo:'',tastings:[{place:'Su Gologone, Oliena',date:D(-60),note:'Con il porceddu',by:'demo-b',at:t-5e9}]});
+ put('w2',{kind:'wine',title:'Vermentino di Gallura',type:'bianco',status:'provare',producer:'',region:'Gallura',year:'',note:'Consigliato da Luca',photo:'',tastings:[]});
+ put('i1',{kind:'idea',cat:'posto',title:'Grotta di Ispinigoli',where:'Dorgali',when:'in primavera',desc:'Ha una delle stalagmiti più alte d’Europa.',link:'',photo:'',done:false});
+ put('i2',{kind:'idea',cat:'fare',title:'Corso di ceramica',where:'',when:'',desc:'',link:'',photo:'',done:false,by:'demo-b'});
+ m.docs.set('comments/c1',{on:'v1',text:'Io voterei per la prima settimana di maggio',by:'demo-b',at:t-3e6})}
+
+/* ---------- avvio ---------- */
+/* ---------- avvio: Supabase, accesso, import, installazione ---------- */
+function subscribeAll(db){
+ const timer=setTimeout(()=>{if(!S.loaded||!S.fresh){S.slow=true;render()}},12000);
+ const onErr=e=>{clearTimeout(timer);S.slow=false;S.err=(e&&e.code)||'unavailable';S.loaded=true;schedule()};
+ db.collection('items').onSnapshot(sn=>{S.items=new Map(sn.docs.map(d=>[d.id,Object.assign({},d.data(),{id:d.id})]));S.loaded=true;if(!sn.metadata.fromCache){S.fresh=true;S.slow=false;clearTimeout(timer)}schedule()},onErr);
+ db.collection('comments').onSnapshot(sn=>{S.comments=sn.docs.map(d=>Object.assign({},d.data(),{id:d.id}));schedule()},onErr);
+ db.collection('members').onSnapshot(sn=>{S.members=Object.fromEntries(sn.docs.map(d=>[d.id,d.data()]));if(!sn.metadata.fromCache)S.membersLoaded=true;schedule();onboard()},onErr);
+ db.doc('meta/home').onSnapshot(d=>{S.meta=d.exists?Object.assign({},d.data()):{};schedule()},onErr);
+ db.doc('meta/import').onSnapshot(d=>{S.importMeta=d.exists?Object.assign({},d.data()):{};onboard()},()=>{});
+ if(S.me&&S.me!=='ospite')db.doc('data/users/'+S.me+'/state').onSnapshot(d=>{S.priv=d.exists?Object.assign({},d.data()):{};schedule()},()=>{});
+}
+async function boot(){
+ const r=location.hash.slice(1);if(VIEWS[r])S.route=r;
+ setupPWA();
+ const cfg=window.PIPPI_CONFIG||{};
+ if(!cfg.SUPABASE_URL||!cfg.SUPABASE_ANON_KEY||!window.supabase||!window.PippiDB){
+  S.demo=true;const db=memDb();seedDemo(db);S.me='demo-a';S.db=db;S.dl=DL;subscribeAll(db);render();return}
+ S.sb=window.supabase.createClient(cfg.SUPABASE_URL,cfg.SUPABASE_ANON_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,flowType:'implicit',storageKey:'pippi-auth'}});
+ S.sb.auth.onAuthStateChange((ev,ses)=>{if(ses&&!S.started)start(ses);if(ev==='SIGNED_OUT'&&S.started)location.reload()});
+ let session=null;try{session=(await S.sb.auth.getSession()).data.session}catch(e){}
+ if(session)start(session);
+ else{
+  const last=lastUser();
+  if(last&&!navigator.onLine){start({user:last,offline:true});return}
+  S.needLogin=true;S.login=S.login||{step:'email',email:''};render()}
+}
+function lastUser(){try{return JSON.parse(localStorage.getItem('pippi-last-user')||'null')}catch(e){return null}}
+async function start(ses){
+ if(S.started)return;S.started=true;S.needLogin=false;S.notAllowed=false;
+ S.me=ses.user.id;S.email=ses.user.email||'';
+ try{localStorage.setItem('pippi-last-user',JSON.stringify({id:S.me,email:S.email}))}catch(e){}
+ S.db=PippiDB.create(S.sb,S.me);S.assets=PippiDB.assets(S.sb);S.assets.onReady(()=>schedule());S.dl=DL;
+ S.db.onStatus(st=>{const was=S.net&&S.net.online;S.net=st;if(was!==st.online)schedule()});
+ subscribeAll(S.db);render();
+ try{await S.db.start()}
+ catch(e){const m=String(e&&e.message||e).toLowerCase();if(m.includes('relation')||m.includes('does not exist')||m.includes('schema cache'))S.err='setup';schedule()}
+ if(ses.offline)return;
+ try{const{data,error}=await S.sb.from('persone').select('email,nome');if(error)throw error;S.persone=data||[];
+  if(!S.persone.some(p=>String(p.email).toLowerCase()===S.email.toLowerCase())){S.notAllowed=true;render();return}
+  onboard()}catch(e){const m=String(e&&e.message||e).toLowerCase();if(m.includes('relation')||m.includes('does not exist')||m.includes('schema cache')){S.err='setup';schedule()}}
+}
+function myNome(){const p=(S.persone||[]).find(x=>String(x.email).toLowerCase()===String(S.email||'').toLowerCase());return p?String(p.nome||'').trim():''}
+let joining=false;
+async function onboard(){
+ if(S.ro||S.demo||!S.membersLoaded||!S.persone||joining)return;
+ const pend=(S.importMeta&&S.importMeta.pending)||{};
+ const mine=Object.keys(pend).filter(k=>String(pend[k]).toLowerCase()===String(S.email).toLowerCase());
+ if(!S.members[S.me]&&!S.onboarded){S.onboarded=true;joining=true;const c=COLS[Object.keys(S.members).length%COLS.length];
+  await q('members/'+S.me,()=>S.db.doc('members/'+S.me).set({name:myNome(),color:c}));joining=false}
+ else if(S.members[S.me]&&!S.members[S.me].name&&myNome()&&!S.named){S.named=true;q('members/'+S.me,()=>S.db.doc('members/'+S.me).update({name:myNome()}))}
+ if(mine.length&&!S.claiming){S.claiming=true;const map={};mine.forEach(k=>map[k]=S.me);await rewriteIds(map);
+  const rest=Object.assign({},pend);mine.forEach(k=>delete rest[k]);await q('meta/import',()=>S.db.doc('meta/import').set({pending:rest}));toast('✓ Ho collegato i tuoi dati del vecchio Pippi.')}
+}
+async function resolveNames(){}
+function rewriteIds(map){const keys=Object.keys(map).filter(k=>k&&map[k]&&k!==map[k]);if(!keys.length)return Promise.resolve();
+ const re=new RegExp(keys.map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|'),'g');const all=S.db.all();const rows=[],dels=[];
+ for(const[p,d]of all){if(p.startsWith('data/users/'))continue;let path=p;const txt=JSON.stringify(d),nt=txt.replace(re,m=>map[m]);
+  for(const k of keys)if(p==='members/'+k){path='members/'+map[k];dels.push(p)}
+  if(nt===txt&&path===p)continue;let nd=JSON.parse(nt);
+  if(path!==p&&all.has(path)){const cur=all.get(path);nd=Object.assign({},nd,cur,{name:cur.name||nd.name||'',color:cur.color||nd.color})}
+  rows.push({path,data:nd})}
+ return (rows.length?S.db.bulkSet(rows):Promise.resolve()).then(()=>Promise.all(dels.map(p=>S.db.doc(p).delete())))}
+
+/* ---------- schermata di accesso ---------- */
+function loginHTML(){const L=S.login||{step:'email',email:''};const logo=($('.logo svg')||{}).outerHTML||'';
+ if(S.notAllowed)return `<div class="card login-card"><h1>Questa email non è ammessa</h1><p class="muted">Sei entrato come <b>${esc(S.email||'')}</b>, ma Pippi è solo per le due email scritte nel database.</p><div class="row2"><button class="btn ghost" data-act="logout">Esci e cambia email</button></div></div>`;
+ return `<div class="card login-card">${logo.replace('<svg ','<svg class="lg" ')}<h1>Entra in Pippi</h1>
+ ${L.step==='email'?`<p class="muted">Scrivi la tua email: ti mando un codice per entrare. Niente password.</p>
+ <form data-form="login"><label class="fl"><span>Email</span><input id="lg-email" type="email" inputmode="email" autocomplete="email" value="${esc(L.email||'')}" placeholder="nome@gmail.com" required></label><div class="row2"><button class="btn quartz" ${L.busy?'disabled':''}>${L.busy?'Invio…':'Mandami il codice'}</button></div></form>`
+ :`<p class="muted">Ho mandato un codice a <b>${esc(L.email)}</b>. Scrivilo qui sotto, oppure tocca il link nella mail.</p>
+ <form data-form="code"><label class="fl"><span>Codice</span><input id="lg-code" class="code" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="••••••" required></label><div class="row2"><button class="btn quartz" ${L.busy?'disabled':''}>${L.busy?'Controllo…':'Entra'}</button><button type="button" class="btn ghost" data-act="login-back">Cambia email</button></div></form>
+ <button class="xb" data-act="login-resend">Non è arrivata? Rimanda il codice</button>`}</div>`}
+function authMsg(e){const m=String(e&&e.message||e).toLowerCase();
+ if(m.includes('signups not allowed')||m.includes('not found')||m.includes('user not found'))return 'Questa email non è tra quelle di Pippi.';
+ if(m.includes('rate')||m.includes('seconds')||m.includes('too many'))return 'Troppe richieste ravvicinate: aspetta un minuto e riprova.';
+ if(m.includes('expired')||m.includes('invalid'))return 'Codice scaduto o sbagliato: controllalo o fattene mandare un altro.';
+ if(m.includes('fetch')||m.includes('network'))return 'Sembra che tu sia offline.';return 'Qualcosa non è andato: riprova tra poco.'}
+async function sendCode(email){S.login={step:S.login.step,email,busy:true};render();
+ const{error}=await S.sb.auth.signInWithOtp({email,options:{shouldCreateUser:true,emailRedirectTo:location.origin+location.pathname}});
+ S.login.busy=false;if(error){toast(authMsg(error));render();return false}S.login.step='code';render();setTimeout(()=>{const i=$('#lg-code');if(i)i.focus()},60);toast('✓ Codice inviato. Controlla la posta (anche lo spam).');return true}
+Object.assign(FORM,{
+ login:f=>{const e=$('#lg-email').value.trim().toLowerCase();if(!e)return;sendCode(e)},
+ code:async f=>{const t=$('#lg-code').value.replace(/\s/g,'');if(!t)return;S.login.busy=true;render();
+  const{error}=await S.sb.auth.verifyOtp({email:S.login.email,token:t,type:'email'});S.login.busy=false;if(error){toast(authMsg(error));render()}}
+});
+Object.assign(ACT,{
+ 'login-back':()=>{S.login={step:'email',email:S.login.email};render()},
+ 'login-resend':()=>sendCode(S.login.email),
+ logout:async()=>{if(S.net&&S.net.pending){toast('Ci sono modifiche non ancora inviate: riprova quando sei online.');return}
+  try{await S.sb.auth.signOut()}catch(e){}try{Object.keys(localStorage).filter(k=>k.startsWith('pippi-')).forEach(k=>localStorage.removeItem(k))}catch(e){}location.reload()},
+ install:async()=>{const ev=S.installEvt;if(!ev)return;ev.prompt();try{const r=await ev.userChoice;if(r.outcome==='accepted')toast('✓ Pippi è sulla schermata Home.')}catch(e){}S.installEvt=null;render();renderSheet()},
+ import:()=>{if(guard())return;const f=$('#jsonfile');f.value='';f.click()},
+ 'import-me':el=>{const s=S.sheets[S.sheets.length-1];if(s&&s.type==='import'){s.me=el.dataset.id;renderSheet()}},
+ 'import-go':()=>doImport()
+});
+
+/* ---------- import dal vecchio Pippi ---------- */
+const jf=document.createElement('input');jf.type='file';jf.id='jsonfile';jf.accept='.json,application/json';jf.className='sr';jf.tabIndex=-1;document.body.appendChild(jf);
+jf.addEventListener('change',async()=>{const f=jf.files&&jf.files[0];if(!f)return;let d;try{d=JSON.parse(await f.text())}catch(e){toast('Questo file non si legge: è il .json di Pippi?');return}
+ if(!d||!Array.isArray(d.cose)){toast('Questo non sembra un file di Pippi.');return}
+ const ids=new Set(Object.keys(d.persone||{}));(d.cose||[]).forEach(c=>{if(c.by)ids.add(c.by)});(d.commenti||[]).forEach(c=>{if(c.by)ids.add(c.by)});
+ const olds=[...ids].filter(Boolean).map(id=>{const mine=(d.cose||[]).filter(c=>c.by===id);return{id,name:((d.persone||{})[id]||{}).name||'',color:((d.persone||{})[id]||{}).color||'#999',n:mine.length,ex:mine.slice(0,3).map(c=>c.title||c.text||'').filter(Boolean)}}).sort((a,b)=>b.n-a.n);
+ openSheet({type:'import',data:d,olds,me:olds.length===1?olds[0].id:''})});
+function importSheet(s){const d=s.data;
+ return `<div class="sh"><h2 id="sheet-title">Importa dal vecchio Pippi</h2><button class="btn ghost" data-act="close">Chiudi</button></div>
+ <p>${(d.cose||[]).length} cose e ${(d.commenti||[]).length} commenti${d.esportato?', salvati il '+esc(fmtD(String(d.esportato).slice(0,10))):''}.</p>
+ ${s.olds.length>1?`<p class="small">Chi eri tu nel vecchio Pippi? L’altra persona verrà collegata a ${esc(otherNome()||'lei')} quando entra.</p>
+ <div style="display:grid;gap:8px">${s.olds.map(o=>`<button class="pill" style="text-align:left;white-space:normal;padding:10px 14px;${s.me===o.id?'background:var(--niche);color:var(--onniche);border-color:var(--niche)':''}" data-act="import-me" data-id="${esc(o.id)}" aria-pressed="${s.me===o.id}"><span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:${esc(o.color)};margin-right:8px"></span>${o.name?esc(o.name)+' · ':''}${o.n} cose create${o.ex.length?': '+esc(o.ex.join(', ')):''}</button>`).join('')}</div>`:''}
+ <p class="muted small">Le foto non si possono portare dal vecchio Pippi: andranno ricaricate. Se importate due volte lo stesso file, le cose non si doppiano.</p>
+ <div class="row2"><button class="btn quartz" data-act="import-go" ${s.olds.length>1&&!s.me?'disabled':''}>Importa</button></div>`}
+function otherNome(){const p=(S.persone||[]).find(x=>String(x.email).toLowerCase()!==String(S.email||'').toLowerCase());return p?(p.nome||p.email):''}
+function otherEmail(){const p=(S.persone||[]).find(x=>String(x.email).toLowerCase()!==String(S.email||'').toLowerCase());return p?p.email:''}
+async function doImport(){const s=S.sheets[S.sheets.length-1];if(!s||s.type!=='import')return;const d=s.data;
+ const map={};if(s.me)map[s.me]=S.me;
+ const others=s.olds.map(o=>o.id).filter(id=>id!==s.me);const pending={};
+ const otherUid=Object.keys(S.members).find(u=>u!==S.me&&!others.includes(u)&&!String(u).startsWith('u_'));
+ others.forEach(id=>{if(otherUid)map[id]=otherUid;else if(otherEmail())pending[id]=otherEmail()});
+ const sub=v=>{let t=JSON.stringify(v);for(const k in map)t=t.split(k).join(map[k]);return JSON.parse(t)};
+ const clean=it=>{const o=Object.assign({},it);delete o.id;['photo','cover'].forEach(f=>{if(o[f]&&!String(o[f]).startsWith('sb:'))o[f]=''});if(Array.isArray(o.blocks))o.blocks=o.blocks.map(b=>b.photo&&!String(b.photo).startsWith('sb:')?Object.assign({},b,{photo:''}):b);return o};
+ const rows=[];
+ (d.cose||[]).forEach(it=>{if(it&&it.id)rows.push({path:'items/'+it.id,data:sub(clean(it))})});
+ (d.commenti||[]).forEach(c=>{if(c&&c.id){const o=Object.assign({},c);delete o.id;rows.push({path:'comments/'+c.id,data:sub(o)})}});
+ Object.entries(d.persone||{}).forEach(([id,m])=>{const nid=map[id]||id;const cur=S.members[nid]||{};rows.push({path:'members/'+nid,data:Object.assign({},m,cur,{name:cur.name||m.name||'',color:cur.color||m.color||COLS[0]})})});
+ if(d.impostazioni){const m=sub(Object.assign({},d.impostazioni));if(m.photo&&!String(m.photo).startsWith('sb:'))delete m.photo;rows.push({path:'meta/home',data:Object.assign({},m,S.meta.photo?{photo:S.meta.photo}:{})})}
+ if(Object.keys(pending).length)rows.push({path:'meta/import',data:{pending:Object.assign({},(S.importMeta||{}).pending||{},pending)}});
+ S.sheets.pop();renderSheet();toast('Importo…');
+ try{await S.db.bulkSet(rows);toast('✓ Importate '+(d.cose||[]).length+' cose e '+(d.commenti||[]).length+' commenti.')}catch(e){toast('L’import non è riuscito: '+(e&&e.message||'riprova'))}}
+
+/* ---------- installazione e aggiornamenti ---------- */
+function setupPWA(){
+ addEventListener('beforeinstallprompt',e=>{e.preventDefault();S.installEvt=e;schedule()});
+ addEventListener('appinstalled',()=>{S.installEvt=null;schedule()});
+ if(!('serviceWorker' in navigator)||!(location.protocol==='https:'||location.hostname==='localhost'||location.hostname==='127.0.0.1'))return;
+ let reloading=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(reloading)return;reloading=true;location.reload()});
+ navigator.serviceWorker.register('sw.js').then(reg=>{
+  const ask=w=>toast('È pronta una nuova versione di Pippi.','Aggiorna',()=>w.postMessage('skip'));
+  if(reg.waiting&&navigator.serviceWorker.controller)ask(reg.waiting);
+  reg.addEventListener('updatefound',()=>{const w=reg.installing;if(!w)return;w.addEventListener('statechange',()=>{if(w.state==='installed'&&navigator.serviceWorker.controller)ask(w)})});
+  setInterval(()=>reg.update().catch(()=>{}),60*60*1000);
+ }).catch(()=>{})}
+
+boot();
+}
+</script>
+</body>
+</html>
