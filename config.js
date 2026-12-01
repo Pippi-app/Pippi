@@ -7,5 +7,7 @@
 // NON mettere mai qui la chiave "service_role" / "secret".
 window.PIPPI_CONFIG = {
   SUPABASE_URL: 'https://gqqvqttmccojtiqdsgxa.supabase.co',
-  SUPABASE_ANON_KEY: 'sb_publishable_k2Vjncrl4PgpfAOtzg62sg_lqsImLWu'
+  SUPABASE_ANON_KEY: 'sb_publishable_k2Vjncrl4PgpfAOtzg62sg_lqsImLWu',
+  // chiave pubblica delle notifiche (quella privata sta solo nel database)
+  VAPID_PUBLIC: 'BHWY8HudNFCCPJ9nGVIk_sSFnkTEvxd0KEs6E7tHH4RWj0Bacx0wLlUWe4rclB5qmHZW4g7Z5a94sLW0pSL-Jg0'
 };

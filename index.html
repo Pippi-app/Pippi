@@ -210,6 +210,74 @@ body.login .ib,body.login .who{display:none}
 .login-card .lg{width:84px;height:84px}
 .login-card form{display:grid;gap:10px;width:100%}
 .code{font:800 28px var(--fd);letter-spacing:.3em;text-align:center}
+.evt{font:800 15px var(--fd);color:var(--sky);min-width:44px}
+.rsv{display:flex;gap:6px;flex:none}
+.pill.yes{background:var(--leccio);color:var(--onleccio);border-color:var(--leccio)}
+.pill.on,.pill[aria-pressed=true]{background:var(--niche);color:var(--onniche);border-color:var(--niche)}
+.invc{border:2px solid var(--quartz)}
+.invc .row{flex-wrap:wrap;padding:6px 0}
+.invc .rt{flex:1 1 200px}
+.qev{margin-bottom:6px}
+.qprev{display:flex;flex-wrap:wrap;gap:8px;align-items:center;min-height:36px;margin:0 0 10px}
+.qp{display:inline-flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;background:color-mix(in srgb,var(--sky) 12%,var(--card));border-radius:10px;padding:6px 12px;border:1px solid color-mix(in srgb,var(--sky) 30%,var(--card))}
+.qp span{color:var(--sky);font-weight:700;font-size:14px}
+.invt{display:flex;gap:12px;align-items:flex-start;text-align:left;border:1.5px solid var(--line);border-radius:12px;padding:12px;background:var(--card);color:var(--ink);font:inherit;cursor:pointer;width:100%}
+.invt.on{border-color:var(--quartz);background:color-mix(in srgb,var(--quartz) 18%,var(--card))}
+.invt .ck{flex:none;pointer-events:none}
+div.invt{cursor:default}
+.cal .ds i.i{background:var(--quartz)}
+.nt h3{margin-bottom:6px}
+.jtabs{display:flex;gap:8px;margin:0 0 18px}
+.jtabs .pill,.ofilt .pill{background:transparent;color:var(--onbg);border-color:var(--bgline);min-height:40px;padding:6px 16px;font-size:15px}
+.jtabs .pill[aria-selected=true],.ofilt .pill[aria-selected=true]{background:var(--card);color:var(--ink);border-color:var(--card)}
+.ofilt{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 16px;padding-bottom:2px}
+.ofilt::-webkit-scrollbar{display:none}
+.ofilt .pill span{opacity:.6;font-weight:800;margin-left:2px}
+.pad{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));grid-auto-rows:150px;grid-auto-flow:dense;gap:12px}
+@media(min-width:700px){.pad{grid-template-columns:repeat(auto-fill,minmax(190px,1fr));grid-auto-rows:180px;gap:14px}}
+.pt{position:relative;border:0;border-radius:18px;overflow:hidden;cursor:pointer;text-align:left;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;gap:3px;background:var(--card);color:var(--ink);font:inherit;animation:ptin .5s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*45ms);transition:transform .2s ease,box-shadow .2s ease}
+.pt:hover{transform:translateY(-3px);box-shadow:0 12px 26px -14px #000c}
+.pt:active{transform:scale(.96);transition-duration:.08s}
+.pt:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.pt b{font:800 18px/1.2 var(--fd);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;position:relative}
+.pt small{font-size:13px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;position:relative}
+.pt .k{position:absolute;top:12px;left:14px;right:60px;font-size:11.5px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;opacity:.78;z-index:1}
+.pt.w2{grid-column:span 2}
+.pt.h2{grid-row:span 2}
+.ptrip{color:#fff;background:var(--skyl)}
+.ptrip .bg{position:absolute;inset:0}
+.ptrip .bg img,.ptrip .bg svg{width:100%;height:100%;object-fit:cover;transition:transform 7s ease-out}
+.ptrip:hover .bg img,.ptrip:hover .bg svg{transform:scale(1.1)}
+.ptrip::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,#000b 0%,#0004 45%,#0000 70%),linear-gradient(to bottom,#0006,#0000 35%)}
+.ptrip .ov{position:relative;z-index:1;display:grid;gap:2px}
+.ptrip .k,.ptrip small{color:#fff;opacity:.92}
+.ptrip b{font-size:22px}
+.pdream{background:color-mix(in srgb,var(--quartz) 32%,var(--card))}
+.pdream .jar{width:62%;max-width:120px;margin:22px auto auto;max-height:none;transition:transform .4s ease}
+.pdream:hover .jar{transform:rotate(-4deg) scale(1.04)}
+.pidea.c-idea{background:color-mix(in srgb,var(--ocra) 26%,var(--card))}
+.pidea.c-fare{background:color-mix(in srgb,var(--leccio) 22%,var(--card))}
+.pidea.c-posto{background:color-mix(in srgb,var(--sky) 22%,var(--card))}
+.pidea .iic,.pidea .tph{position:absolute;top:10px;right:10px;width:46px;height:46px;margin:0;border-radius:12px;object-fit:cover;transition:transform .35s ease}
+.pidea:hover .iic{transform:scale(1.12) rotate(6deg)}
+.padd{background:transparent;color:var(--onbg);border:2px dashed var(--bgline);align-items:center;justify-content:center;text-align:center}
+.padd small{color:color-mix(in srgb,var(--onbg) 70%,transparent)}
+.padd .plus{font:300 56px/1 var(--fd);transition:transform .35s ease}
+.padd:hover .plus{transform:rotate(90deg)}
+.pick{grid-auto-rows:130px}
+.opick.o-trip{color:#fff;grid-column:span 2}
+.opick.o-trip .bg{position:absolute;inset:0}.opick.o-trip .bg svg{width:100%;height:100%}
+.opick.o-trip::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,#000a,#0000 65%)}
+.opick.o-trip b,.opick.o-trip small{z-index:1;color:#fff}
+.opick.o-dream{background:color-mix(in srgb,var(--quartz) 32%,var(--card))}
+.opick.o-dream .jar{position:absolute;top:10px;right:10px;width:44px;height:auto}
+.opick.o-idea{background:color-mix(in srgb,var(--ocra) 26%,var(--card))}
+.opick.o-fare{background:color-mix(in srgb,var(--leccio) 22%,var(--card))}
+.opick.o-posto{background:color-mix(in srgb,var(--sky) 22%,var(--card))}
+.opick .iic{position:absolute;top:10px;right:10px;width:44px;height:44px;margin:0}
+.opick small{white-space:normal;line-height:1.3}
+@keyframes ptin{from{opacity:0;transform:translateY(16px) scale(.95)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.pt,.pt .bg img,.pt .bg svg,.pt .jar,.pt .iic,.padd .plus{animation:none;transition:none}}
 #saveind{position:fixed;right:16px;bottom:76px;z-index:31;background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font-weight:700;font-size:14px;display:none;box-shadow:0 2px 0 var(--line)}
 #saveind.on{display:block}
 #saveind.ok{color:var(--leccio)}
@@ -259,7 +327,9 @@ const daysTo=s=>Math.round((new Date(s+'T12:00')-new Date(today()+'T12:00'))/864
 const rel=n=>n===0?'oggi':n===1?'domani':n===-1?'ieri':n>0?'tra '+n+' giorni':(-n)+' giorni fa';
 const eur=v=>(Number(v)||0).toLocaleString('it-IT',{style:'currency',currency:'EUR',maximumFractionDigits:0});
 
-const SECS=[['home','Home','--sun'],['casa','Casa','--coral'],['spesa','Spesa','--mint'],['agenda','Agenda','--sky'],['viaggi','Viaggi','--lilac'],['sogni','Sogni','--rose'],['cantina','Cantina','--terra'],['idee','Idee','--ocra'],['barattolo','Barattolo','--sun'],['diario','Diario','--mint']];
+const SECS=[['home','Home','--sun'],['casa','Casa','--coral'],['agenda','Agenda','--sky'],['orizzonte','Orizzonte','--lilac'],['cantina','Cantina','--terra'],['barattolo','Barattolo','--rose']];
+const OLDSEC={spesa:'casa',viaggi:'orizzonte',sogni:'orizzonte',idee:'orizzonte',diario:'barattolo'};
+const routeOf=r=>OLDSEC[r]||r;
 const REP=[['frutta','Frutta e verdura'],['frigo','Frigo e freschi'],['dispensa','Dispensa'],['surgelati','Surgelati'],['casa','Casa e pulizia'],['persona','Cura persona'],['farmacia','Farmacia'],['altro','Altro']];
 const ROOMS=[
  {id:'cucina',name:'Cucina',x:20,y:20,w:240,h:180},
@@ -271,9 +341,9 @@ const ROOMS=[
 const GREET=['Ciao Pippi, ti amo','Ciao amore','Ti amo Pippi','Ciao Pippi, sei il mio amore','Ti amo tanto'];
 const MISS=['Mi manchi','Ho bisogno di un abbraccio','Penso a te','Ne parliamo dopo. Ti amo'];
 const COLS=['#8a5733','#2a64c4','#3d5a29','#9c7524','#6a4c78','#3f7a80'];
-const KN={shop:'Da comprare',todo:'Da fare',where:'Dove sta',pantry:'Dispensa',bag:'Da portare',rem:'Promemoria',mem:'Ricordo',trip:'Viaggio',dream:'Sogno',note:'Bigliettino',wine:'Vino',idea:'Idea'};
+const KN={shop:'Da comprare',todo:'Da fare',where:'Dove sta',pantry:'Dispensa',bag:'Da portare',rem:'Evento',mem:'Pagina di diario',trip:'Viaggio',dream:'Sogno',note:'Bigliettino',wine:'Vino',idea:'Idea'};
 const NOVW={shop:'alla spesa',todo:'alle cose da fare',where:'a «dove sta»',pantry:'alla dispensa',bag:'alla borsa',rem:'all’agenda',trip:'ai viaggi',dream:'ai sogni',mem:'al diario',wine:'alla cantina',idea:'alle idee'};
-const KSEC={shop:'spesa',todo:'casa',where:'casa',pantry:'casa',bag:'casa',rem:'agenda',trip:'viaggi',dream:'sogni',mem:'diario',wine:'cantina',idea:'idee'};
+const KSEC={shop:'casa',todo:'casa',where:'casa',pantry:'casa',bag:'casa',rem:'agenda',trip:'orizzonte',dream:'orizzonte',mem:'barattolo',wine:'cantina',idea:'orizzonte'};
 const STATI=[['idea','Idea'],['prog','In programma'],['fatto','Fatto']];
 const PANTRY=[['ok','C’è'],['poco','Sta finendo'],['finito','Finito']];
 const PSPOT=[['frigo','Frigo'],['freezer','Freezer'],['dispensa','Dispensa']];
@@ -281,11 +351,11 @@ const HEART='<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 28C6 21 3 
 
 const S={db:null,assets:null,dl:null,me:null,demo:false,ro:false,err:null,slow:false,loaded:false,membersLoaded:false,
  items:new Map(),pending:new Set(),comments:[],members:{},meta:{},priv:{},route:'home',room:null,roomTab:null,trip:null,dream:null,
- greet:GREET[Math.floor(Math.random()*GREET.length)],calSel:null,cal:today().slice(0,7),find:'',sheets:[],noteSeen:new Set(),onboarded:false,pnames:{},user:null,page:null,wine:null,wfilt:'',idea:null,localImgs:{},photoTo:null,pick:null};
+ greet:GREET[Math.floor(Math.random()*GREET.length)],calSel:null,cal:today().slice(0,7),find:'',sheets:[],noteSeen:new Set(),onboarded:false,pnames:{},user:null,page:null,wine:null,wfilt:'',idea:null,localImgs:{},photoTo:null,pick:null,jtab:'note',ofilt:'tutto',evd:null,evq:{},evqInv:false,push:null};
 
 /* ---------- lettura ---------- */
 const all=k=>[...S.items.values()].filter(i=>i.kind===k);
-const nameOf=u=>(S.members[u]&&S.members[u].name)||S.pnames[u]||(u===S.me?'Tu':'Qualcuno');
+const nameOf=u=>(S.members[u]&&S.members[u].name)||S.pnames[u]||(u===S.me?'Tu':'Amore');
 const titleOf=it=>it.title||(it.kind==='mem'?'Pagina senza titolo':'Senza titolo');
 const colorOf=u=>(S.members[u]&&S.members[u].color)||'#c9cede';
 const other=()=>Object.keys(S.members).find(u=>u!==S.me);
@@ -294,10 +364,11 @@ const cCount=id=>S.comments.filter(c=>c.on===id).length;
 const turn=()=>S.meta.turn&&S.members[S.meta.turn]?S.meta.turn:S.me;
 const BLANK='data:image/gif;base64,R0lGODlhAQABAAAAACw=';
 const photoUrl=id=>{if(!id)return '';const s=String(id);if(s.startsWith('local:'))return S.localImgs[s]||BLANK;if(s.startsWith('sb:'))return (S.assets&&S.assets.url(s))||BLANK;return BLANK};
-const shopIn=r=>all('shop').filter(i=>i.on&&!i.done&&i.room===r);
+const roomOfShop=i=>i.room&&i.room!=='giro'?i.room:'cucina';
+const shopIn=r=>all('shop').filter(i=>i.on&&!i.done&&roomOfShop(i)===r);
 const todoIn=r=>all('todo').filter(i=>!i.done&&i.room===r);
 const byAt=(a,b)=>(b.at||0)-(a.at||0);
-function hideKey(n){const h=n.hide||'now';if(h.startsWith('item:')&&!S.items.has(h.slice(5)))return 'sec:home';if(h.startsWith('room:')&&!ROOMS.some(r=>'room:'+r.id===h))return 'sec:home';return h}
+function hideKey(n){const h=n.hide||'now';if(h.startsWith('sec:')&&OLDSEC[h.slice(4)])return 'sec:'+OLDSEC[h.slice(4)];if(h.startsWith('item:')&&!S.items.has(h.slice(5)))return 'sec:home';if(h.startsWith('room:')&&!ROOMS.some(r=>'room:'+r.id===h))return 'sec:home';return h}
 function notesWaiting(){const t=today();return all('note').filter(n=>!n.found&&n.by!==S.me&&(!n.openAt||n.openAt<=t))}
 function placeLabel(k){if(!k||k==='now')return 'appena aperta l’app';const i=k.indexOf(':'),t=k.slice(0,i),v=k.slice(i+1);
  if(t==='sec')return 'nella pagina '+((SECS.find(s=>s[0]===v)||[])[1]||v);if(t==='room')return 'in '+roomName(v);
@@ -366,8 +437,7 @@ function go(r){S.route=r;S.room=null;S.trip=null;S.dream=null;S.page=null;S.wine
 function render(){
  if(S.needLogin||S.notAllowed){document.body.classList.add('login');$('#tabs').innerHTML='';$('#who').innerHTML='';paint($('#view'),loginHTML());renderSheet();return}
  document.body.classList.remove('login');
- const nov=novita(),secs=new Set(nov.map(n=>n.sec));
- $('#tabs').innerHTML=SECS.map(([id,n,c])=>`<button class="tab" style="--c:var(${c})" data-act="go" data-r="${id}" ${S.route===id?'aria-current="page"':''}>${n}${secs.has(id)&&S.route!==id?'<span class="dot" aria-label="novità"></span>':''}</button>`).join('');
+ $('#tabs').innerHTML=SECS.map(([id,n,c])=>`<button class="tab" style="--c:var(${c})" data-act="go" data-r="${id}" ${S.route===id?'aria-current="page"':''}>${n}</button>`).join('');
  const ms=Object.entries(S.members);
  $('#who').innerHTML=ms.map(([u,m])=>`<span class="av" style="background:${esc(m.color||'#ccc')}" title="${esc(nameOf(u))}">${esc((nameOf(u)||'?').slice(0,1).toUpperCase())}</span>`).join('');
  let pre='';
@@ -447,6 +517,48 @@ function bigJar(n){const r=SEEDR(11);const cols=['var(--paper)','var(--lichen)',
  const J='M60 70h180c16 0 26 12 26 28v236c0 18-12 28-28 28H62c-16 0-28-10-28-28V98c0-16 10-28 26-28z';
  return `<svg viewBox="0 0 300 380" class="jar" style="max-height:330px" role="img" aria-label="Barattolo con ${n} bigliettini"><defs><clipPath id="bjc"><path d="${J}"/></clipPath></defs><path d="${J}" fill="var(--card)"/><g clip-path="url(#bjc)">${notes}</g><path d="${J}" fill="none" stroke="var(--ink)" stroke-width="3.5"/><rect x="62" y="32" width="176" height="38" rx="8" fill="var(--terra)" stroke="var(--ink)" stroke-width="3.5"/><path d="M58 112c0-14 6-22 16-22" stroke="var(--card)" stroke-width="6" stroke-linecap="round" fill="none" opacity=".8"/></svg>`}
 
+/* ---------- frase libera → evento (data, ora, titolo) ---------- */
+const WDN={'domenica':0,'lunedì':1,'lunedi':1,'martedì':2,'martedi':2,'mercoledì':3,'mercoledi':3,'giovedì':4,'giovedi':4,'venerdì':5,'venerdi':5,'sabato':6};
+const MON={gennaio:1,gen:1,febbraio:2,feb:2,marzo:3,mar:3,aprile:4,apr:4,maggio:5,mag:5,giugno:6,giu:6,luglio:7,lug:7,agosto:8,ago:8,settembre:9,set:9,sett:9,ottobre:10,ott:10,novembre:11,nov:11,dicembre:12,dic:12};
+const NUMW={un:1,una:1,uno:1,due:2,tre:3,quattro:4,cinque:5,sei:6,sette:7,otto:8,nove:9,dieci:10,quindici:15};
+function parseQuick(text,base){
+ const src=String(text||'');const low=src.toLowerCase();const cut=[];let due='',time='';
+ const b=base?new Date(base+'T12:00'):new Date();b.setHours(12,0,0,0);
+ const addD=n=>{const d=new Date(b);d.setDate(d.getDate()+n);return iso(d)};
+ const UB='(?:(?<![\\p{L}\\d])(?=[\\p{L}\\d])|(?<=[\\p{L}\\d])(?![\\p{L}\\d]))';
+ const take=(re0,fn)=>{const re=new RegExp(re0.source.replace(/\\b/g,UB),'gu');const m=re.exec(low);if(!m)return false;const r=fn(m);if(r===false)return false;cut.push([m.index,m.index+m[0].length]);return true};
+ const eve=/\b(sera|stasera|pomeriggio|notte|stanotte)\b/.test(low),morn=/\b(mattina|mattino|stamattina|stamani|domattina)\b/.test(low);
+ const fixH=(h,q,mi)=>{q=q||'';if(/sera|pomeriggio|notte/.test(q))return h<12?h+12:h;if(/mattin/.test(q))return h===12?0:h;if(eve&&h<12)return h+12;if(!morn&&!mi&&h>=1&&h<=7)return h+12;return h};
+ const setT=(h,mi)=>{if(h>23||mi>59)return false;time=z(h)+':'+z(mi)};
+ // ore
+ take(/\b(?:alle|all['’]|ore|h|dalle|verso le)\s*(\d{1,2})(?:[:.](\d{2}))?(\s+(?:di\s+|del\s+|della\s+)?(?:mattina|mattino|sera|pomeriggio|notte))?\b/g,m=>setT(fixH(+m[1],m[3],m[2]),+(m[2]||0)))
+ ||take(/\b(\d{1,2})[:.](\d{2})\b/g,m=>setT(fixH(+m[1],'',m[2]),+m[2]))
+ ||take(/\b(?:a\s+)?mezzogiorno\b/g,()=>setT(12,0))
+ ||take(/\b(?:a\s+)?mezzanotte\b/g,()=>setT(0,0));
+ // giorni
+ const y0=b.getFullYear();
+ const mk=(y,mo,d)=>{const dt=new Date(y,mo-1,d,12);if(dt.getMonth()!==mo-1)return '';return iso(dt)};
+ const future=(mo,d,y)=>{if(y)return mk(y<100?2000+y:y,mo,d);let s=mk(y0,mo,d);if(s&&s<iso(b))s=mk(y0+1,mo,d);return s};
+ take(/\b(dopodomani)\b/g,()=>{due=addD(2)})
+ ||take(/\b(domani|domattina)(\s+(?:mattina|sera|pomeriggio))?\b/g,()=>{due=addD(1)})
+ ||take(/\b(oggi|stasera|stamattina|stamani|stanotte|stasera)\b/g,()=>{due=addD(0)})
+ ||take(/\b(?:tra|fra)\s+(\d+|un|una|uno|due|tre|quattro|cinque|sei|sette|otto|nove|dieci|quindici)\s+(giorni|giorno|settimane|settimana|mesi|mese)\b/g,m=>{const n=+m[1]||NUMW[m[1]]||1;const u=m[2];if(u.startsWith('giorn'))due=addD(n);else if(u.startsWith('settiman'))due=addD(7*n);else{const d=new Date(b);d.setMonth(d.getMonth()+n);due=iso(d)}})
+ ||take(/\b(?:il\s+|l['’])?(\d{1,2})\s+(gennaio|febbraio|marzo|aprile|maggio|giugno|luglio|agosto|settembre|ottobre|novembre|dicembre|gen|feb|mar|apr|mag|giu|lug|ago|sett|set|ott|nov|dic)\.?(?:\s+(\d{4}))?\b/g,m=>{const s=future(MON[m[2]],+m[1],m[3]?+m[3]:0);if(!s)return false;due=s})
+ ||take(/\b(?:il\s+|l['’])?(\d{1,2})[\/-](\d{1,2})(?:[\/-](\d{2,4}))?\b/g,m=>{const s=future(+m[2],+m[1],m[3]?+m[3]:0);if(!s)return false;due=s})
+ ||take(/\b(?:(questo|questa|prossimo|prossima)\s+)?(domenica|lunedì|lunedi|martedì|martedi|mercoledì|mercoledi|giovedì|giovedi|venerdì|venerdi|sabato)(\s+(?:prossimo|prossima))?\b/g,m=>{const w=WDN[m[2]];let n=(w-b.getDay()+7)%7;const nx=/prossim/.test((m[1]||'')+(m[3]||''));if(nx&&n===0)n=7;due=addD(n)})
+ ||take(/\b(?:il|l['’])\s*(\d{1,2})\b(?!\s*[:.]\d)/g,m=>{const d=+m[1];if(d<1||d>31)return false;let s=mk(y0,b.getMonth()+1,d);if(!s||s<iso(b)){const n=new Date(y0,b.getMonth()+1,1,12);s=mk(n.getFullYear(),n.getMonth()+1,d)}if(!s)return false;due=s});
+ // titolo pulito
+ cut.sort((a,b)=>b[0]-a[0]);let t=src;for(const[a,e]of cut)t=t.slice(0,a)+' '+t.slice(e);
+ t=t.replace(/\s+/g,' ').trim();
+ const lead=/^(?:il|lo|la|alle|alla|a|ad|per|di|da|e|ed|,|-|–|·)\s+/i,trail=/\s+(?:il|lo|la|alle|alla|a|ad|per|di|da|e|ed|ore|,|-|–|·)$/i;
+ for(let i=0;i<4;i++){t=t.replace(lead,'').replace(trail,'').replace(/[\s,;:–-]+$/,'').replace(/^[\s,;:–-]+/,'')}
+ if(t)t=t.charAt(0).toUpperCase()+t.slice(1);
+ return {title:t,due,time,hasDate:!!due,hasTime:!!time}}
+const GGS=['dom','lun','mar','mer','gio','ven','sab'];
+function whenLabel(due,time){if(!due&&!time)return '';const n=due?daysTo(due):null;
+ const d=!due?'':n===0?'oggi':n===1?'domani':n===2?'dopodomani':GGS[new Date(due+'T12:00').getDay()]+' '+fmtD(due);
+ return [d,time?'alle '+time:''].filter(Boolean).join(' ')}
+
 /* ---------- pezzi riutilizzabili ---------- */
 const ck=it=>`<button class="ck ${it.done?'on':''}" data-act="toggle" data-id="${it.id}" aria-pressed="${!!it.done}" aria-label="Segna «${esc(it.title)}» come fatto"></button>`;
 function row(it,sub,left,right){const n=cCount(it.id);return `<li class="row ${it.done?'done':''}" id="r-${it.id}">${left||''}<button class="rt" data-act="open" data-id="${it.id}"><span class="t">${esc(it.title)}</span>${sub?`<span class="s">${sub}</span>`:''}</button>${n?`<span class="cc" aria-label="${n} commenti">${n}</span>`:''}${right||''}</li>`}
@@ -460,48 +572,104 @@ const hideOpts=()=>[['now','Appena apre l’app'],...SECS.map(s=>['sec:'+s[0],'P
 function evOn(d){const ev=[];for(const it of S.items.values()){
  if((it.kind==='rem'||it.kind==='todo')&&it.due===d)ev.push(it);
  else if(it.kind==='trip'&&it.from&&it.from<=d&&(it.to||it.from)>=d)ev.push(it);}return ev}
-function evRow(it){if(it.kind==='trip')return `<li class="row"><span class="st" style="--c:var(--lilac)">Viaggio</span><button class="rt" data-act="trip" data-id="${it.id}"><span class="t">${esc(it.title)}</span><span class="s">${esc(it.place||'')}</span></button></li>`;
- const sub=[it.time,it.room?roomName(it.room):'',it.kind==='todo'?'da fare':''].filter(Boolean).join(' · ');return row(it,esc(sub),ck(it))}
+const evSort=(a,b)=>String(a.due||'').localeCompare(String(b.due||''))||String(a.time||'').localeCompare(String(b.time||''));
+function invInfo(it){if(!it.inv)return {s:'',r:''};const o=it.inv===S.me?it.by:it.inv;const n=esc(nameOf(o));
+ if(it.inv===S.me){if(!it.rsvp)return {s:'invito di '+nameOf(o),r:`<span class="rsv"><button class="pill yes" data-act="rsvp" data-id="${it.id}" data-v="si">Ci sto</button><button class="pill" data-act="rsvp" data-id="${it.id}" data-v="no">No</button></span>`};
+  return {s:'invito di '+nameOf(o),r:`<span class="st" style="--c:var(${it.rsvp==='si'?'--leccio':'--terra'})">${it.rsvp==='si'?'ci sei':'non puoi'}</span>`}}
+ return {s:'',r:`<span class="st" style="--c:var(${it.rsvp==='si'?'--leccio':it.rsvp==='no'?'--terra':'--ocra'})">${n}: ${it.rsvp==='si'?'ci sta':it.rsvp==='no'?'non può':'in attesa'}</span>`}}
+function evRow(it,showDate){if(it.kind==='trip')return `<li class="row"><span class="st" style="--c:var(--lilac)">Viaggio</span><button class="rt" data-act="trip" data-id="${it.id}"><span class="t">${esc(it.title)}</span><span class="s">${esc(it.place||'')}</span></button></li>`;
+ const t=today(),late=it.due&&it.due<t&&!it.done;const iv=invInfo(it);
+ const sub=[showDate&&it.due?whenLabel(it.due,''):'',late&&!showDate?'era per '+fmtD(it.due):'',it.place,it.kind==='todo'?(it.room?'da fare in '+roomName(it.room).toLowerCase():'da fare'):'',iv.s,it.note?firstLine(it.note).slice(0,70):''].filter(Boolean).join(' · ');
+ return row(it,esc(sub),ck(it)+(it.time?`<span class="evt">${esc(it.time)}</span>`:''),iv.r)}
+const myInvites=()=>all('rem').filter(i=>i.inv===S.me&&!i.rsvp&&!i.done&&(!i.due||i.due>=today())).sort(evSort);
+function invitesCard(list){return `<div class="card invc"><h3>${list.length===1?'Un invito per te':'Inviti per te'}</h3><ul class="list">${list.map(i=>`<li class="row" id="iv-${i.id}"><button class="rt" data-act="open" data-id="${i.id}"><span class="s">${esc(nameOf(i.by))} ti invita</span><span class="t">${esc(i.title)}</span><span class="s">${esc([whenLabel(i.due,i.time),i.place].filter(Boolean).join(' · '))}</span></button><span class="rsv"><button class="btn sun" data-act="rsvp" data-id="${i.id}" data-v="si">Ci sto</button><button class="btn ghost" data-act="rsvp" data-id="${i.id}" data-v="no">Non posso</button></span></li>`).join('')}</ul></div>`}
+function qprevHTML(w){const v=String(S.evq[w]||'').trim();const o=other();
+ if(!v)return `<span class="muted small">Scrivi data e ora come le diresti: «domani alle 9», «sabato alle 20», «il 12».</span>`;
+ const p=parseQuick(v,today());const d=p.due||(w==='agenda'&&S.calSel)||today();
+ return `<span class="qp"><b>${esc(p.title||v)}</b><span>${esc(whenLabel(d,p.time)+(p.time?'':' · senza ora'))}</span></span>${o?`<button type="button" class="pill ${S.evqInv?'on':''}" data-act="evq-inv" aria-pressed="${!!S.evqInv}">${S.evqInv?'✓ ':''}Invita ${esc(nameOf(o))}</button>`:''}<button type="button" class="xb" data-act="ev-more" data-w="${w}">altri dettagli</button>`}
+function quickEv(w){return `<form class="add qev" data-form="ev-quick" data-w="${w}"><input id="evq-${w}" data-evq="${w}" placeholder="es. cena da Robi venerdì alle 20" autocomplete="off" enterkeyhint="done" aria-label="Nuovo evento, scritto a parole"><button class="btn quartz">Aggiungi</button></form><div class="qprev" id="evqp-${w}">${qprevHTML(w)}</div>`}
+function afterInvite(inv){if(!inv)return;if(S.push==='off')toast('✓ Invito mandato a '+nameOf(inv)+'. Vuoi una notifica quando risponde?','Attiva',()=>ACT['notif-on']());else toast('✓ Invito mandato a '+nameOf(inv)+'.')}
+function evNewSheet(){const d=S.evd||(S.evd={title:'',due:today(),time:'',place:'',note:'',inv:false});const o=other();
+ return `<div class="sh"><h2 id="sheet-title">Nuovo evento</h2><button class="btn ghost" data-act="close">Chiudi</button></div>
+ <form data-form="evnew" style="display:grid;gap:12px">
+  <label class="fl"><span>Cosa</span><input id="ev-title" data-ed="title" value="${esc(d.title)}" placeholder="es. cena da Robi venerdì alle 20" autocomplete="off" autofocus style="font:700 20px var(--fd)"></label>
+  <div class="row2">${[[0,'Oggi'],[1,'Domani'],[2,'Dopodomani']].map(([n,l])=>{const v=iso(new Date(Date.now()+n*864e5));return `<button type="button" class="pill ${d.due===v?'on':''}" data-act="ed-day" data-d="${v}" aria-pressed="${d.due===v}">${l}</button>`}).join('')}</div>
+  <div class="fgrid"><label class="fl"><span>Giorno</span><input id="ev-due" type="date" data-ed="due" value="${esc(d.due)}"></label><label class="fl"><span>Ora (facoltativa)</span><input id="ev-time" type="time" data-ed="time" value="${esc(d.time)}"></label></div>
+  <label class="fl"><span>Dove (facoltativo)</span><input id="ev-place" data-ed="place" value="${esc(d.place)}" autocomplete="off" placeholder="es. da Robi, a Cagliari"></label>
+  <label class="fl"><span>Note (facoltative)</span><textarea id="ev-note" data-ed="note" placeholder="Cosa portare, chi c’è, un link…">${esc(d.note)}</textarea></label>
+  ${o?`<button type="button" class="invt ${d.inv?'on':''}" data-act="ed-inv" aria-pressed="${!!d.inv}"><span class="ck ${d.inv?'on':''}" aria-hidden="true"></span><span><b>Invita ${esc(nameOf(o))}</b><br><span class="muted small">Riceve una notifica e può rispondere «ci sto» o «non posso».</span></span></button>`:''}
+  <div class="row2"><button class="btn quartz" style="min-width:140px">Crea</button><button type="button" class="btn ghost" data-act="close">Annulla</button></div></form>`}
+function syncDays(){const d=S.evd&&S.evd.due;document.querySelectorAll('#sheet [data-act=ed-day]').forEach(b=>{const on=b.dataset.d===d;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)})}
+function invBlock(it){const o=other();
+ if(it.inv===S.me)return `<div class="invt on"><span><b>${esc(nameOf(it.by))} ti invita</b><br><span class="muted small">${it.rsvp?(it.rsvp==='si'?'Hai detto che ci sei.':'Hai detto che non puoi.'):'Rispondi: riceve subito una notifica.'}</span></span></div><div class="row2"><button class="btn ${it.rsvp==='si'?'sun':'ghost'}" data-act="rsvp" data-id="${it.id}" data-v="si">Ci sto</button><button class="btn ${it.rsvp==='no'?'danger':'ghost'}" data-act="rsvp" data-id="${it.id}" data-v="no">Non posso</button></div>`;
+ if(it.inv)return `<div class="invt on"><span><b>Invito a ${esc(nameOf(it.inv))}</b><br><span class="muted small">${it.rsvp==='si'?'Ci sta!':it.rsvp==='no'?'Non può.':'Non ha ancora risposto.'}</span></span></div><div class="row2"><button class="btn ghost" data-act="inv-off" data-id="${it.id}">Annulla l’invito</button></div>`;
+ return o?`<div class="row2"><button class="btn ghost" data-act="inv-on" data-id="${it.id}">Invita ${esc(nameOf(o))}</button></div>`:''}
+function notifHTML(w){const st=S.push;if(!st||(st==='on'&&w==='home'))return '';
+ const ot=esc(other()?nameOf(other()):'l’altra persona');
+ if(st==='on')return `<div class="card nt"><p class="small"><b>✓ Notifiche attive</b> su questo telefono.</p><div class="row2" style="margin-top:8px"><button class="btn ghost" data-act="notif-test">Manda una prova</button>${w==='settings'?'<button class="btn ghost" data-act="notif-off">Disattiva</button>':''}</div></div>`;
+ if(st==='unsupported')return w==='home'?'':`<div class="card nt"><p class="small">Su questo telefono le notifiche arrivano solo dall’app installata sulla schermata Home${/iphone|ipad/i.test(navigator.userAgent)?' (su iPhone: Condividi → Aggiungi alla schermata Home)':''}.</p></div>`;
+ if(st==='denied')return w==='home'?'':`<div class="card nt"><p class="small">Le notifiche di Pippi sono bloccate. Si riattivano dalle impostazioni del sito nel browser: lucchetto accanto all’indirizzo → Notifiche → Consenti.</p></div>`;
+ if(w==='home'&&S.notifSkip)return '';
+ return `<div class="card nt"><h3>Avvisi sul telefono</h3><p class="small">Ti arriva una notifica quando ${ot} ti invita a qualcosa o risponde a un tuo invito.</p><div class="row2" style="margin-top:10px"><button class="btn quartz" data-act="notif-on">Attiva le notifiche</button>${w==='home'?'<button class="btn ghost" data-act="notif-skip">Non ora</button>':''}</div></div>`}
+
+const FOOD=[['frigo',/\b(latte|yogurt|formagg|burro|mozzarell|ricotta|uova|uovo|prosciutt|salame|panna|parmigian|pecorin|carne|pollo|pesce|affettat|wurstel)/i],['frutta',/\b(mel[ae]|banan|pomodor|insalat|patat|cipoll|limon|zucchin|carot|arance|aranc|frutta|verdur|aglio|pere|uva|fragol|spinac|melanzan|peperon|funghi|kiwi|basilic|prezzemol)/i],['surgelati',/\b(surgelat|gelat|piselli|bastoncin)/i],['casa',/\b(detersiv|carta igienica|scottex|carta da cucina|sacchett|spugn|candeggin|ammorbident|lampadin|pil[ae]\b|stagnola|pellicola)/i],['persona',/\b(shampoo|sapone|dentifric|spazzolin|deodorant|bagnoschiuma|assorbent|cotton|rasoi|crema)/i],['farmacia',/\b(farmac|tachipirin|cerott|aspirin|medicin|sciroppo)/i]];
+const guessFood=t=>(FOOD.find(([,re])=>re.test(t))||['dispensa'])[0];
+function shopBlock(room,w){const its=all('shop').filter(i=>i.on&&roomOfShop(i)===room);const k=room==='cucina';
+ const recs=all('shop').filter(i=>i.rec&&!i.on&&roomOfShop(i)===room).sort((a,b)=>a.title.localeCompare(b.title,'it'));
+ const done=all('shop').filter(i=>i.on&&i.done);
+ const form=`<form class="add" data-form="shop" data-room="${room}" data-w="${w}"><input id="sh-${w}" placeholder="${k?'Cosa serve? (es. latte, uova)':'Cosa serve in '+esc(roomName(room).toLowerCase())+'?'}" autocomplete="off" enterkeyhint="done" aria-label="Cosa comprare"><input id="shq-${w}" placeholder="Quanto" autocomplete="off" aria-label="Quantità" style="flex:0 1 90px"><button class="btn pri">Aggiungi</button></form>`;
+ const sub=i=>esc([i.qty,i.rec?'ricorrente':''].filter(Boolean).join(' · '));
+ const empty=k?'La lista della spesa è vuota.':'Niente da comprare per questa stanza.';
+ const srt=(a,b)=>(a.done-b.done)||a.title.localeCompare(b.title,'it');
+ const list=k&&its.length>5?REP.map(([kk,n])=>{const g=its.filter(i=>(i.rep||'altro')===kk).sort(srt);return g.length?`<p class="day">${n}</p>`+ul(g.map(i=>row(i,sub(i),ck(i))),''):''}).join(''):ul(its.sort(srt).map(i=>row(i,sub(i),ck(i))),empty);
+ const recH=recs.length?`<p class="muted small" style="margin-top:12px">Ricorrenti, un tocco e tornano in lista:</p><div class="chips" style="margin-top:6px">${recs.map(i=>`<button class="chip" data-act="rec-on" data-id="${i.id}">+ ${esc(i.title)}</button>`).join('')}</div>`:'';
+ const doneB=done.length?`<div class="row2" style="margin-top:12px"><button class="btn sun" data-act="shop-done">Spesa fatta: ${done.length} ${done.length===1?'cosa presa':'cose prese'}</button></div>`:'';
+ return form+list+recH+doneB}
+function shopCard(){const tu=turn(),ot=other();const others=ROOMS.filter(r=>r.id!=='cucina'&&r.id!=='giro').map(r=>[r,shopIn(r.id).length]).filter(x=>x[1]);
+ return `<div class="card" id="home-shop"><h3>Spesa di casa <span class="n">${shopIn('cucina').length||''}</span></h3><p class="small" style="margin:-4px 0 10px">Tocca a <b>${tu===S.me?'te':esc(nameOf(tu))}</b>${ot?` · <button class="xb" data-act="turn" style="padding:0;text-decoration:underline">${tu===S.me?'passa a '+esc(nameOf(ot)):'vado io'}</button>`:''}</p>${shopBlock('cucina','home')}
+ ${others.length?`<p class="muted small" style="margin-top:12px">Serve anche in:</p><div class="chips" style="margin-top:6px">${others.map(([r,n])=>`<button class="chip" data-act="room" data-id="${r.id}">${esc(roomName(r.id))}<b>${n}</b></button>`).join('')}</div>`:''}</div>`}
 
 /* ---------- pagine ---------- */
 const VIEWS={};
 VIEWS.home=()=>{
- const sal=S.greet;
- const t=today();const due=[...all('rem'),...all('todo')].filter(i=>!i.done&&i.due&&i.due<=t).sort((a,b)=>a.due<b.due?-1:1);
- const shop=all('shop').filter(i=>i.on&&!i.done);const tu=turn();
+ const sal=S.greet;const t=today();
+ const due=[...all('rem'),...all('todo')].filter(i=>!i.done&&i.due&&i.due<=t).sort(evSort);
+ const soon=all('rem').filter(i=>!i.done&&i.due&&i.due>t).sort(evSort).slice(0,4);
  const trips=all('trip').filter(x=>x.from&&x.from>=t&&x.status!=='fatto').sort((a,b)=>a.from<b.from?-1:1);const nx=trips[0];
  const wait=all('note').filter(n=>!n.found&&n.by!==S.me);const avail=wait.filter(n=>!n.openAt||n.openAt<=t).length;const caps=wait.filter(n=>n.openAt&&n.openAt>t).sort((a,b)=>a.openAt<b.openAt?-1:1);
  const md=t.slice(5);const ago=[...all('mem').filter(m=>m.date&&m.date.slice(5)===md&&m.date<t),...all('trip').filter(x=>x.status==='fatto'&&x.from&&x.from.slice(5)===md&&x.from<t)];
- const nov=novita();
+ const invs=myInvites();
  return `<div class="head"><h1>${esc(sal)}</h1><p class="lead">${new Date().toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long'})}</p></div>
  <div class="cols"><div class="stack">
   <div class="hero">${S.meta.photo?`<img src="${photoUrl(S.meta.photo)}" alt="La vostra foto">`:heroArt()}<div class="cap">${(S.meta.caption||!S.meta.photo)?`<span>${esc(S.meta.caption||'Scegliete una vostra foto')}</span>`:'<i></i>'}<button class="btn ghost" data-act="photo-home" style="background:var(--card)">${S.meta.photo?'Cambia foto':'Aggiungi foto'}</button></div></div>
-  <div class="card"><h3>Oggi <span class="n">${due.length?due.length+' da fare':''}</span></h3>${ul(due.map(i=>row(i,esc([i.due<t?'era per '+fmtD(i.due):'oggi',i.time,i.room?roomName(i.room):''].filter(Boolean).join(' · ')),ck(i))),'Niente in scadenza oggi.')}<div class="row2" style="margin-top:8px"><button class="btn ghost" data-act="go" data-r="agenda">Apri l’agenda</button></div></div>
-  <div class="card"><h3>Novità <span class="n">${nov.length||''}</span></h3>${nov.length?`<ul class="list nov">${nov.slice(0,8).map(n=>`<li><button class="nv" data-act="goto" data-ref="${esc(n.ref)}" data-fl="${esc(n.fl||'')}">${esc(n.t)}<time>${fmtT(n.at)}</time></button></li>`).join('')}</ul>${nov.length>8?`<p class="muted small">e altre ${nov.length-8}</p>`:''}<div class="row2" style="margin-top:10px"><button class="btn ghost" data-act="seen">Ho visto tutto</button></div>`:'<p class="muted">Nessuna novità da quando sei passata o passato di qui.</p>'}</div>
-  ${ago.length?`<div class="card"><h3>Un anno fa oggi</h3>${ago.map(m=>{const ph=m.kind==='mem'?memPreview(m).ph:m.cover;return `<p><button class="xb" style="padding:0;color:inherit;font-weight:800" data-act="${m.kind==='mem'?'mem':'trip'}" data-id="${m.id}">${esc(titleOf(m))}</button> <span class="muted">${esc(fmtD(m.date||m.from))}</span></p>${ph?`<img class="thumb" src="${photoUrl(ph)}" alt="">`:''}`}).join('')}</div>`:''}
+  ${invs.length?invitesCard(invs):''}
+  <div class="card"><h3>Oggi <span class="n">${due.length?due.length+' in programma':''}</span></h3>${quickEv('home')}${ul(due.map(i=>evRow(i,false)),'Niente in programma oggi.')}${soon.length?'<p class="day">Nei prossimi giorni</p>'+ul(soon.map(i=>evRow(i,true)),''):''}<div class="row2" style="margin-top:8px"><button class="btn ghost" data-act="go" data-r="agenda">Apri l’agenda</button></div></div>
+  ${shopCard()}
  </div><div class="stack">
+  ${notifHTML('home')}
   ${S.installEvt?`<div class="card" style="display:grid;gap:8px"><h3>Pippi sul telefono</h3><p class="muted small">Installala: icona sulla schermata Home, a tutto schermo, funziona anche senza rete.</p><div class="row2"><button class="btn quartz" data-act="install">Installa Pippi</button></div></div>`:''}
   <div class="card"><h3>Mi manchi</h3><p class="muted small" style="margin-bottom:10px">Un tocco e ${esc(other()?nameOf(other()):'l’altra persona')} lo trova appena apre Pippi.</p><div class="miss">${MISS.map((m,i)=>`<button class="btn" data-act="miss" data-i="${i}">${HEART}${esc(m)}</button>`).join('')}</div></div>
   <div class="card"><h3>Bigliettini</h3>${avail?`<p class="big">${avail}</p><p>${avail===1?'bigliettino nascosto per te. Cercalo in giro per l’app.':'bigliettini nascosti per te. Cercali in giro per l’app.'}</p>`:'<p class="muted">Per ora nessun bigliettino nascosto per te.</p>'}${caps.length?`<p class="small" style="margin-top:6px">Una capsula del tempo si apre il ${esc(fmtD(caps[0].openAt))}.</p>`:''}<div class="row2" style="margin-top:10px"><button class="btn sun" data-act="write-note">Nascondi un bigliettino</button></div></div>
-  <div class="card"><h3>Spesa</h3><p>Tocca a <b>${tu===S.me?'te':esc(nameOf(tu))}</b> · ${shop.length} ${shop.length===1?'cosa':'cose'} in lista</p><div class="row2" style="margin-top:10px"><button class="btn ghost" data-act="go" data-r="spesa">Apri la lista</button></div></div>
   ${nx?`<div class="card"><h3>Prossimo viaggio</h3><p class="big">${daysTo(nx.from)===0?'Si parte!':esc(rel(daysTo(nx.from)))}</p><p><b>${esc(nx.title)}</b>${nx.place?' · '+esc(nx.place):''}</p><div class="row2" style="margin-top:10px"><button class="btn ghost" data-act="trip" data-id="${nx.id}">Apri il viaggio</button></div></div>`:''}
+  ${ago.length?`<div class="card"><h3>Un anno fa oggi</h3>${ago.map(m=>{const ph=m.kind==='mem'?memPreview(m).ph:m.cover;return `<p><button class="xb" style="padding:0;color:inherit;font-weight:800" data-act="${m.kind==='mem'?'mem':'trip'}" data-id="${m.id}">${esc(titleOf(m))}</button> <span class="muted">${esc(fmtD(m.date||m.from))}</span></p>${ph?`<img class="thumb" src="${photoUrl(ph)}" alt="">`:''}`}).join('')}</div>`:''}
  </div></div>`};
 
 VIEWS.casa=()=>{
  if(S.room)return roomView();
  const fq=S.find.trim().toLowerCase();const hits=fq?[...all('where'),...all('pantry'),...all('bag')].filter(i=>(i.title+' '+(i.spot||'')).toLowerCase().includes(fq)):[];
- return `<div class="head"><h1>La casa</h1><p class="lead">Tocca una stanza: dentro ci sono le cose da comprare, quelle da fare e dove stanno le cose. I numeri marroni sono le cose da comprare, quelli blu le cose da fare.</p></div>
+ return `<div class="head"><h1>La casa</h1><p class="lead">Tocca una stanza: dentro c’è la sua spesa, le cose da fare e dove stanno le cose. I numeri marroni sono le cose da comprare, quelli blu le cose da fare.</p></div>
  <div class="cols"><div class="card" style="padding:10px">${planSVG()}</div><div class="stack">
   <div class="card"><h3>Dov’è…?</h3><input id="find" data-ch="find" placeholder="es. trapano, caricabatterie, passaporti" value="${esc(S.find)}" aria-label="Cerca dove sta una cosa" autocomplete="off">
   ${fq?ul(hits.map(i=>row(i,esc([i.kind==='pantry'?(PSPOT.find(p=>p[0]===i.spot)||['',''])[1]:i.spot,roomName(i.room||(i.kind==='bag'?'giro':i.kind==='pantry'?'cucina':''))].filter(Boolean).join(' · ')))),'Non trovo niente con questo nome. Aggiungilo in «Dove sta» nella sua stanza.'):''}</div>
   <div class="card"><h3>Stanze</h3><div class="chips">${ROOMS.map(r=>{const b=r.id==='giro'?all('bag').filter(i=>!i.done).length:shopIn(r.id).length,t=todoIn(r.id).length;return `<button class="chip" data-act="room" data-id="${r.id}">${esc(roomName(r.id))}${b?`<b>${b}</b>`:''}${t?`<b class="t">${t}</b>`:''}</button>`}).join('')}</div><p class="muted small" style="margin-top:10px">La piantina è di esempio: potete rinominare ogni stanza aprendola.</p></div>
+  ${allShopCard()}
  </div></div>`};
-function roomTabs(id){if(id==='giro')return [['bag','Da portare'],['where','Dove sta'],['todo','Da fare']];const t=[['shop','Da comprare'],['todo','Da fare'],['where','Dove sta']];if(id==='cucina')t.unshift(['pantry','Dispensa']);return t}
+function allShopCard(){const gs=ROOMS.filter(r=>r.id!=='giro').map(r=>[r.id,all('shop').filter(i=>i.on&&roomOfShop(i)===r.id).sort((a,b)=>(a.done-b.done)||a.title.localeCompare(b.title,'it'))]).filter(x=>x[1].length);const done=all('shop').filter(i=>i.on&&i.done).length;
+ return `<div class="card"><h3>Tutta la spesa <span class="n">${gs.reduce((a,g)=>a+g[1].filter(i=>!i.done).length,0)||''}</span></h3>${gs.length?gs.map(([rid,its])=>`<p class="day"><button class="xb" style="padding:0;color:inherit;font-weight:800" data-act="room" data-id="${rid}">${esc(roomName(rid))}</button></p>`+ul(its.map(i=>row(i,esc(i.qty||''),ck(i))),'')).join(''):'<p class="muted">Niente da comprare in nessuna stanza.</p>'}${done?`<div class="row2" style="margin-top:12px"><button class="btn sun" data-act="shop-done">Spesa fatta: ${done} ${done===1?'cosa presa':'cose prese'}</button></div>`:''}</div>`}
+function roomTabs(id){if(id==='giro')return [['bag','Da portare'],['where','Dove sta'],['todo','Da fare']];const t=[['shop','Spesa'],['todo','Da fare'],['where','Dove sta']];if(id==='cucina')t.splice(1,0,['pantry','Dispensa']);return t}
 function roomView(){const r=ROOMS.find(x=>x.id===S.room);if(!r){S.room=null;return VIEWS.casa()}
  const tabs=roomTabs(r.id);const tab=tabs.some(t=>t[0]===S.roomTab)?S.roomTab:tabs[0][0];const id=r.id;let list='',form='';
- if(tab==='shop'){const its=all('shop').filter(i=>i.on&&i.room===id).sort((a,b)=>(a.done-b.done)||byAt(a,b));
-  form=`<form class="add" data-form="room-add" data-k="shop"><input id="ra-shop" placeholder="Cosa serve in ${esc(roomName(id).toLowerCase())}?" autocomplete="off" aria-label="Cosa comprare"><button class="btn pri">Aggiungi</button></form>`;
-  list=ul(its.map(i=>row(i,esc([i.qty,(REP.find(p=>p[0]===i.rep)||['',''])[1]].filter(Boolean).join(' · ')),ck(i))),'Niente da comprare per questa stanza. Finisce anche nella lista della spesa.')}
+ if(tab==='shop'){list=shopBlock(id,'room');if(id==='cucina'){const tu=turn(),ot=other();form=`<p class="small" style="margin:0 0 10px">Tocca a <b>${tu===S.me?'te':esc(nameOf(tu))}</b>${ot?` · <button class="xb" data-act="turn" style="padding:0;text-decoration:underline">${tu===S.me?'passa a '+esc(nameOf(ot)):'vado io'}</button>`:''}</p>`}}
  else if(tab==='todo'){const its=all('todo').filter(i=>i.room===id).sort((a,b)=>(a.done-b.done)||byAt(a,b));
   form=`<form class="add" data-form="room-add" data-k="todo"><input id="ra-todo" placeholder="es. cambiare la lampadina" autocomplete="off" aria-label="Cosa fare"><input id="ra-due" type="date" aria-label="Entro quando" style="flex:0 1 170px"><button class="btn pri">Aggiungi</button></form>`;
   list=ul(its.map(i=>row(i,i.due?esc((i.done?'':'entro ')+fmtD(i.due)):'',ck(i))),'Niente da fare qui.')}
@@ -519,45 +687,67 @@ function roomView(){const r=ROOMS.find(x=>x.id===S.room);if(!r){S.room=null;retu
  <div class="row2" role="tablist" style="margin-bottom:14px">${tabs.map(([k,n])=>`<button class="pill" role="tab" aria-selected="${k===tab}" data-act="rtab" data-k="${k}" style="${k===tab?'background:var(--ink);color:var(--bg)':''}">${n}</button>`).join('')}</div>
  <div class="cols even"><div class="card">${form}${list}</div><div class="card"><h3>Note sulla stanza</h3>${comments('room:'+id)}</div></div>`}
 
-VIEWS.spesa=()=>{
- const on=all('shop').filter(i=>i.on);const done=on.filter(i=>i.done);const tu=turn(),ot=other();
- const recs=all('shop').filter(i=>i.rec&&!i.on).sort((a,b)=>a.title.localeCompare(b.title,'it'));
- const groups=REP.map(([k,n])=>{const g=on.filter(i=>(i.rep||'altro')===k).sort((a,b)=>(a.done-b.done)||a.title.localeCompare(b.title,'it'));return g.length?`<p class="day">${n}</p>`+ul(g.map(i=>row(i,esc([i.qty,i.room?roomName(i.room):'',i.rec?'ricorrente':''].filter(Boolean).join(' · ')),ck(i))),''):''}).join('');
- return `<div class="head"><h1>Spesa</h1><p class="lead">Tocca a <b>${tu===S.me?'te':esc(nameOf(tu))}</b>${ot?` · <button class="xb" data-act="turn" style="padding:0;text-decoration:underline">${tu===S.me?'passa a '+esc(nameOf(ot)):'vado io'}</button>`:''}</p></div>
- <div class="cols"><div class="card">
-  <form class="add" data-form="shop"><input id="add-shop" placeholder="Cosa serve? (es. latte)" autocomplete="off" aria-label="Cosa comprare"><input id="add-qty" placeholder="Quanto" autocomplete="off" aria-label="Quantità" style="flex:0 1 110px"><select id="add-rep" aria-label="Reparto" style="flex:0 1 190px">${opts(REP,S.lastRep||'frutta')}</select><label class="ckl" style="flex:none"><input type="checkbox" id="add-rec"> ricorrente</label><button class="btn pri">Aggiungi</button></form>
-  ${groups||'<p class="empty">La lista è vuota. Aggiungete qualcosa, o toccate un prodotto ricorrente qui accanto.</p>'}
-  ${done.length?`<div class="row2" style="margin-top:14px"><button class="btn sun" data-act="shop-done">Spesa fatta: ${done.length} ${done.length===1?'cosa presa':'cose prese'}</button></div>`:''}
- </div><div class="stack">
-  <div class="card"><h3>Ricorrenti</h3>${recs.length?`<div class="chips">${recs.map(i=>`<button class="chip" data-act="rec-on" data-id="${i.id}">+ ${esc(i.title)}</button>`).join('')}</div><p class="muted small" style="margin-top:10px">Un tocco e tornano in lista.</p>`:'<p class="muted">I prodotti segnati come ricorrenti, una volta comprati, aspettano qui.</p>'}</div>
-  <div class="card"><h3>Note sulla spesa</h3>${comments('sec:spesa')}</div>
- </div></div>`};
-
 VIEWS.agenda=()=>{
  const t=today();const [Y,M]=S.cal.split('-').map(Number);const first=new Date(Y,M-1,1);const lead=(first.getDay()+6)%7;const nd=new Date(Y,M,0).getDate();
  let cells=['lun','mar','mer','gio','ven','sab','dom'].map(d=>`<div class="dh">${d}</div>`).join('')+Array.from({length:lead},()=>'<button class="blank" tabindex="-1" aria-hidden="true"></button>').join('');
  for(let d=1;d<=nd;d++){const ds=Y+'-'+z(M)+'-'+z(d);const ev=evOn(ds);const tr=ev.some(e=>e.kind==='trip');
-  const dots=ev.filter(e=>e.kind!=='trip').slice(0,3).map(e=>`<i class="${e.kind==='todo'?'t':''}"></i>`).join('');
+  const dots=ev.filter(e=>e.kind!=='trip').slice(0,3).map(e=>`<i class="${e.inv?'i':e.kind==='todo'?'t':''}"></i>`).join('');
   cells+=`<button data-act="day" data-d="${ds}" class="${ds===t?'tod':''} ${ds===S.calSel?'sel':''} ${tr?'trip':''}" aria-label="${d} ${MESI[M-1]}: ${ev.length} impegni">${d}<span class="ds">${dots}</span></button>`}
+ const dayH=d=>d===t?'Oggi':daysTo(d)===1?'Domani':esc(whenLabel(d,''))+' <span class="muted small">'+esc(rel(daysTo(d)))+'</span>';
  let list;
- if(S.calSel){list=`<p class="day">${esc(fmtD(S.calSel))} <button class="xb" data-act="day" data-d="">mostra tutto</button></p>`+ul(evOn(S.calSel).map(evRow),'Niente in questo giorno.')}
- else{const open=[...all('rem'),...all('todo')].filter(i=>!i.done&&i.due);const late=open.filter(i=>i.due<t).sort((a,b)=>a.due<b.due?-1:1);
-  const lim=iso(new Date(Date.now()+45*864e5));const days=[...new Set([...open.filter(i=>i.due>=t&&i.due<=lim).map(i=>i.due),...all('trip').filter(x=>x.from&&x.from>=t&&x.from<=lim).map(x=>x.from)])].sort();
-  list=(late.length?'<p class="day">In ritardo</p>'+ul(late.map(evRow),''):'')+(days.length?days.map(d=>`<p class="day">${d===t?'Oggi':esc(fmtD(d))+' <span class="muted small">'+esc(rel(daysTo(d)))+'</span>'}</p>`+ul(evOn(d).filter(e=>e.kind==='trip'?e.from===d:!e.done).map(evRow),'')).join(''):'<p class="empty">Niente nei prossimi 45 giorni.</p>')}
- return `<div class="head"><h1>Agenda</h1><p class="lead">Promemoria con scadenza, cose da fare in casa e viaggi, tutto nello stesso calendario.</p></div>
- <div class="cols"><div class="stack"><div class="card">
-  <form class="add" data-form="rem"><input id="add-rem" placeholder="es. pagare la bolletta della luce" autocomplete="off" aria-label="Promemoria"><input id="add-due" type="date" value="${S.calSel||t}" aria-label="Data" style="flex:0 1 170px"><input id="add-time" type="time" aria-label="Ora (facoltativa)" style="flex:0 1 120px"><button class="btn pri">Aggiungi</button></form>
+ if(S.calSel){list=`<p class="day">${dayH(S.calSel)} <button class="xb" data-act="day" data-d="">mostra tutto</button></p>`+ul(evOn(S.calSel).sort(evSort).map(e=>evRow(e,false)),'Niente in questo giorno.')}
+ else{const open=[...all('rem'),...all('todo')].filter(i=>!i.done&&i.due);const late=open.filter(i=>i.due<t).sort(evSort);
+  const lim=iso(new Date(Date.now()+60*864e5));const days=[...new Set([...open.filter(i=>i.due>=t&&i.due<=lim).map(i=>i.due),...all('trip').filter(x=>x.from&&x.from>=t&&x.from<=lim).map(x=>x.from)])].sort();
+  list=(late.length?'<p class="day">Rimasti indietro</p>'+ul(late.map(e=>evRow(e,false)),''):'')+(days.length?days.map(d=>`<p class="day">${dayH(d)}</p>`+ul(evOn(d).filter(e=>e.kind==='trip'?e.from===d:!e.done).sort(evSort).map(e=>evRow(e,false)),'')).join(''):'<p class="empty">Niente nei prossimi due mesi. Scrivi qui sopra il primo evento.</p>')}
+ const invs=myInvites();const o=other();
+ return `<div class="head"><h1>Agenda</h1><button class="btn quartz" data-act="ev-new">+ Nuovo evento</button><p class="lead">Scrivi l’evento come lo diresti: giorno e ora li capisco da solo. ${o?'Se inviti '+esc(nameOf(o))+', riceve una notifica e ti risponde.':''}</p></div>
+ <div class="cols"><div class="stack">${invs.length?invitesCard(invs):''}<div class="card">
+  ${quickEv('agenda')}
   ${list}</div></div>
-  <div class="card"><div class="row2" style="justify-content:space-between;margin-bottom:10px"><button class="btn ghost" data-act="cal" data-m="-1" aria-label="Mese precedente">←</button><h3 style="margin:0">${MESI[M-1]} ${Y}</h3><button class="btn ghost" data-act="cal" data-m="1" aria-label="Mese successivo">→</button></div><div class="cal">${cells}</div>
-  <p class="muted small" style="margin-top:10px"><span style="color:var(--coral)">●</span> promemoria · <span style="color:var(--sky)">●</span> da fare in casa · i giorni in verde sono in viaggio</p></div>
+  <div class="stack"><div class="card"><div class="row2" style="justify-content:space-between;margin-bottom:10px"><button class="btn ghost" data-act="cal" data-m="-1" aria-label="Mese precedente">←</button><h3 style="margin:0">${MESI[M-1]} ${Y}</h3><button class="btn ghost" data-act="cal" data-m="1" aria-label="Mese successivo">→</button></div><div class="cal">${cells}</div>
+  <p class="muted small" style="margin-top:10px"><span style="color:var(--terra)">●</span> eventi · <span style="color:var(--quartz)">●</span> inviti · <span style="color:var(--sky)">●</span> da fare in casa · i giorni in verde sono in viaggio</p></div>${notifHTML('agenda')}</div>
  </div>`};
-
-VIEWS.viaggi=()=>{if(S.trip)return tripView();
- const ts=all('trip');const ord={prog:0,idea:1,fatto:2};ts.sort((a,b)=>(ord[a.status||'idea']-ord[b.status||'idea'])||String(a.from||'9').localeCompare(String(b.from||'9')));
- return `<div class="head"><h1>Viaggi</h1><p class="lead">Ogni viaggio è una pagina libera: note, liste, link e foto, quello che vi serve.</p></div>
- <form class="add card" data-form="trip" style="margin-bottom:18px"><input id="add-trip" placeholder="Dove andiamo? (es. Lisbona)" autocomplete="off" aria-label="Nome del viaggio"><input id="add-from" type="date" aria-label="Partenza (facoltativa)" style="flex:0 1 170px"><button class="btn pri">Nuovo viaggio</button></form>
- ${ts.length?`<div class="cards">${ts.map(x=>{const st=x.status||'idea';const c=st==='fatto'?'--leccio':st==='prog'?'--sky':'--rock';const dd=x.from?daysTo(x.from):null;
-  return `<button class="tcard" id="r-${x.id}" data-act="trip" data-id="${x.id}" style="--c:var(${c})"><div class="cv">${x.cover?`<img src="${photoUrl(x.cover)}" alt="">`:tripArt(hash(x.id))}</div><div class="bd"><span><span class="st">${(STATI.find(s=>s[0]===st)||STATI[0])[1]}</span></span><h3 style="margin:0">${esc(x.title)}</h3><span class="muted small">${esc([x.place,x.from?fmtD(x.from)+(x.to&&x.to!==x.from?' – '+fmtD(x.to):''):'',dd!==null&&dd>0&&st!=='fatto'?rel(dd):''].filter(Boolean).join(' · '))}</span></div></button>`}).join('')}</div>`:'<p class="empty">Nessun viaggio ancora. Scrivete la prima meta qui sopra, anche solo come idea.</p>'}`};
+const OF=[['tutto','Tutto'],['viaggi','Viaggi'],['sogni','Sogni'],['idea','Idee'],['fare','Da fare insieme'],['posto','Posti'],['fatti','Già fatti']];
+const ADDL={trip:'Nuovo viaggio',dream:'Nuovo sogno',idea:'Nuova idea',fare:'Cosa da fare',posto:'Posto da vedere'};
+const doneTs=x=>x.kind==='dream'?(Date.parse(x.doneAt||'')||x.upd||0):(x.doneAt||x.upd||0);
+function tile(x,i){const st=`style="--i:${Math.min(i,16)}"`;
+ if(x.kind==='trip'){const s=x.status||'idea';const dd=x.from?daysTo(x.from):null;const wide=s==='prog'||!!x.cover;
+  const tag=s==='fatto'?'fatto':s==='prog'?(dd!==null&&dd>=0?(dd===0?'si parte!':rel(dd)):'in programma'):'da sognare';
+  return `<button class="pt ptrip ${wide?'w2':''}" id="r-${x.id}" data-act="trip" data-id="${x.id}" ${st}><span class="bg">${x.cover?`<img src="${photoUrl(x.cover)}" alt="">`:tripArt(hash(x.id))}</span><span class="k">Viaggio · ${esc(tag)}</span><span class="ov"><b>${esc(x.title)}</b>${x.place||x.from?`<small>${esc([x.place,x.from?fmtD(x.from)+(x.to&&x.to!==x.from?' – '+fmtD(x.to):''):''].filter(Boolean).join(' · '))}</small>`:''}</span></button>`}
+ if(x.kind==='dream'){return `<button class="pt pdream h2" id="r-${x.id}" data-act="dream" data-id="${x.id}" ${st}><span class="k">Sogno${x.done?' · realizzato':''}</span>${jarSVG(dreamPct(x),'t'+x.id,'Salvadanaio')}<b>${esc(x.title)}</b><small>${esc(dreamTxt(x))}</small></button>`}
+ const c=x.cat||'idea';return `<button class="pt pidea c-${c}" id="r-${x.id}" data-act="idea" data-id="${x.id}" ${st}><span class="k">${c==='posto'?'Posto':c==='fare'?'Da fare':'Idea'}${x.done?' · fatta':''}</span>${x.photo?`<img class="tph" src="${photoUrl(x.photo)}" alt="">`:ideaIcon(c,'iic')}<b>${esc(x.title)}</b>${x.where||x.when?`<small>${esc([x.where,x.when].filter(Boolean).join(' · '))}</small>`:''}</button>`}
+VIEWS.orizzonte=()=>{if(S.trip)return S.trip==='new'?tripNew():tripView();if(S.dream)return S.dream==='new'?dreamNew():dreamView();if(S.idea==='new')return ideaNew();if(S.idea)return ideaView();
+ const f=S.ofilt||'tutto';const tr=all('trip'),dr=all('dream'),ide=all('idea');
+ const open={viaggi:tr.filter(x=>x.status!=='fatto'),sogni:dr.filter(x=>!x.done),idea:ide.filter(x=>!x.done&&(x.cat||'idea')==='idea'),fare:ide.filter(x=>!x.done&&x.cat==='fare'),posto:ide.filter(x=>!x.done&&x.cat==='posto')};
+ const fatti=[...tr.filter(x=>x.status==='fatto'),...dr.filter(x=>x.done),...ide.filter(x=>x.done)].sort((a,b)=>doneTs(b)-doneTs(a));
+ const ord={prog:0,idea:1,fatto:2};const sortT=a=>a.slice().sort((a,b)=>(ord[a.status||'idea']-ord[b.status||'idea'])||String(a.from||'9').localeCompare(String(b.from||'9')));
+ const cnt={viaggi:open.viaggi.length,sogni:open.sogni.length,idea:open.idea.length,fare:open.fare.length,posto:open.posto.length,fatti:fatti.length};cnt.tutto=cnt.viaggi+cnt.sogni+cnt.idea+cnt.fare+cnt.posto;
+ const list=f==='tutto'?[...sortT(open.viaggi),...open.sogni.sort(byAt),...[...open.idea,...open.fare,...open.posto].sort(byAt)]:f==='fatti'?fatti:f==='viaggi'?sortT(open.viaggi):(open[f]||[]).sort(byAt);
+ const addK=f==='viaggi'?'trip':f==='sogni'?'dream':['idea','fare','posto'].includes(f)?f:'';
+ return `<div class="head"><h1>Orizzonte</h1><p class="lead">Viaggi, sogni e idee: tutto quello che vi aspetta. Tocca un riquadro per aprirlo.</p></div>
+ <div class="ofilt" role="tablist" aria-label="Mostra">${OF.filter(([k])=>k==='tutto'||k===f||cnt[k]).map(([k,n])=>`<button class="pill" role="tab" aria-selected="${f===k}" data-act="ofilt" data-k="${k}">${n}${cnt[k]?` <span>${cnt[k]}</span>`:''}</button>`).join('')}</div>
+ <div class="pad">${f!=='fatti'?`<button class="pt padd" data-act="o-add" data-k="${addK}" style="--i:0"><span class="plus" aria-hidden="true">+</span><b>${addK?ADDL[addK]:'Aggiungi'}</b>${addK?'':'<small>viaggio, sogno, idea…</small>'}</button>`:''}${list.map((x,i)=>tile(x,i+1)).join('')}</div>
+ ${!list.length&&f==='fatti'?'<p class="empty">Quando realizzate qualcosa, lo ritrovate qui.</p>':''}`};
+function oaddSheet(){return `<div class="sh"><h2 id="sheet-title">Cosa aggiungiamo?</h2><button class="btn ghost" data-act="close">Chiudi</button></div>
+ <div class="pad pick">${[['trip','Viaggio','Una meta, con le date e una pagina libera'],['dream','Sogno','Con il suo salvadanaio'],['idea','Idea','Un pensiero da non perdere'],['fare','Da fare insieme','Un corso, una cena, un film'],['posto','Posto da vedere','Una spiaggia, un borgo, una trattoria']].map(([k,n,d],i)=>`<button class="pt opick o-${k}" data-act="o-add" data-k="${k}" style="--i:${i}">${k==='trip'?'<span class="bg">'+tripArt(7)+'</span>':k==='dream'?jarSVG(.55,'oa','Salvadanaio'):ideaIcon(k,'iic')}<b>${n}</b><small>${d}</small></button>`).join('')}</div>`}
+function tripNew(){const d=S.wdraft||(S.wdraft={status:'idea'});const v=k=>esc(d[k]||'');
+ return `<div class="head"><button class="btn ghost" data-act="back-o">← Orizzonte</button></div>
+ <div class="head"><h1>Nuovo viaggio</h1><p class="lead">Serve solo la meta. Dentro c’è una pagina libera per note, liste, link e foto.</p></div>
+ <form data-form="tnew" class="stack" style="max-width:780px"><div class="card"><div class="fgrid">
+  <label class="fl" style="grid-column:1/-1"><span>Dove andiamo?</span><input id="nt-title" data-wd="title" value="${v('title')}" placeholder="es. Lisbona" autocomplete="off" style="font:800 22px var(--fd)"></label>
+  <label class="fl"><span>Luogo</span><input id="nt-place" data-wd="place" value="${v('place')}" placeholder="Città, paese" autocomplete="off"></label>
+  <label class="fl"><span>Stato</span><select id="nt-status" data-wd="status">${opts(STATI,d.status||'idea')}</select></label>
+  <label class="fl"><span>Partenza</span><input id="nt-from" type="date" data-wd="from" value="${v('from')}"></label>
+  <label class="fl"><span>Ritorno</span><input id="nt-to" type="date" data-wd="to" value="${v('to')}"></label>
+ </div></div><div class="row2"><button class="btn quartz" style="min-width:140px">Crea</button><button type="button" class="btn ghost" data-act="back-o">Annulla</button></div></form>`}
+function dreamNew(){const d=S.wdraft||(S.wdraft={mode:'soldi'});const v=k=>esc(d[k]||'');
+ return `<div class="head"><button class="btn ghost" data-act="back-o">← Orizzonte</button></div>
+ <div class="head"><h1>Nuovo sogno</h1><p class="lead">Ogni sogno ha il suo salvadanaio: si riempie in soldi messi da parte o in passi fatti.</p></div>
+ <form data-form="dnew" class="stack" style="max-width:780px"><div class="card" style="display:grid;grid-template-columns:minmax(0,110px) minmax(0,1fr);gap:16px;align-items:center">${jarSVG(0,'nd','Salvadanaio vuoto')}<div class="fgrid">
+  <label class="fl" style="grid-column:1/-1"><span>Il sogno</span><input id="nd-title" data-wd="title" value="${v('title')}" placeholder="es. una casa col giardino" autocomplete="off" style="font:800 22px var(--fd)"></label>
+  <label class="fl"><span>Si misura</span><select id="nd-mode" data-wd="mode">${opts([['soldi','In soldi'],['passi','In passi']],d.mode||'soldi')}</select></label>
+  ${d.mode==='passi'?'':`<label class="fl"><span>Obiettivo in euro (facoltativo)</span><input id="nd-target" data-wd="target" type="number" min="0" inputmode="numeric" value="${v('target')}"></label>`}
+ </div></div><div class="row2"><button class="btn quartz" style="min-width:140px">Crea</button><button type="button" class="btn ghost" data-act="back-o">Annulla</button></div></form>`}
 function blockHTML(x,b){const bh=(lab)=>`<div class="bh">${lab}<button class="xb x" data-act="bdel" data-id="${x.id}" data-b="${b.id}" aria-label="Elimina blocco">elimina</button></div>`;
  if(b.t==='text')return `<div class="block"><div class="bh">Nota${madeTags(b.made)}<button class="xb x" data-act="tr-b" data-id="${x.id}" data-b="${b.id}">trasforma</button><button class="xb" data-act="bdel" data-id="${x.id}" data-b="${b.id}" aria-label="Elimina blocco">elimina</button></div><textarea id="b-${b.id}" data-ch="block" data-id="${x.id}" data-b="${b.id}" data-bf="text" aria-label="Nota" placeholder="Scrivi qui…">${esc(b.text||'')}</textarea></div>`;
  if(b.t==='link')return `<div class="block">${bh('Link')}<input id="bl-${b.id}" data-ch="block" data-id="${x.id}" data-b="${b.id}" data-bf="text" value="${esc(b.text||'')}" placeholder="Cosa è (es. hotel, voli)" aria-label="Descrizione del link"><input id="bu-${b.id}" data-ch="block" data-id="${x.id}" data-b="${b.id}" data-bf="url" value="${esc(b.url||'')}" placeholder="https://…" inputmode="url" aria-label="Indirizzo">${/^https?:\/\//.test(b.url||'')?`<a class="btn ghost" href="${esc(b.url)}" target="_blank" rel="noopener">Apri il link</a>`:''}</div>`;
@@ -565,8 +755,8 @@ function blockHTML(x,b){const bh=(lab)=>`<div class="bh">${lab}<button class="xb
  const its=b.items||[];return `<div class="block">${bh(`<input id="bt-${b.id}" data-ch="block" data-id="${x.id}" data-b="${b.id}" data-bf="text" value="${esc(b.text||'')}" placeholder="Titolo della lista" aria-label="Titolo della lista" style="min-height:36px;padding:4px 8px;font-weight:800">`)}
   <ul class="list">${its.map((it,i)=>`<li class="row ${it.done?'done':''}"><button class="ck ${it.done?'on':''}" data-act="bcheck" data-id="${x.id}" data-b="${b.id}" data-i="${i}" aria-pressed="${!!it.done}" aria-label="Spunta"></button><span class="rt"><span class="t">${esc(it.t)}</span>${madeTags(it.made)}</span><button class="xb" data-act="tr-bi" data-id="${x.id}" data-b="${b.id}" data-i="${i}" aria-label="Trasforma in…" title="Trasforma in…">↗</button><button class="xb" data-act="bidel" data-id="${x.id}" data-b="${b.id}" data-i="${i}" aria-label="Togli">×</button></li>`).join('')}</ul>
   <form class="add" data-form="bitem" data-id="${x.id}" data-b="${b.id}" style="margin:0"><input id="bi-${b.id}" placeholder="Aggiungi alla lista" autocomplete="off" aria-label="Nuova voce"><button class="btn">+</button></form></div>`}
-function tripView(){const x=S.items.get(S.trip);if(!x){if(S.pending.has(S.trip))return '<p class="empty">Un attimo…</p>';S.trip=null;return VIEWS.viaggi()}const dd=x.from?daysTo(x.from):null;const bl=x.blocks||[];
- return `<div class="head"><button class="btn ghost" data-act="back-trip">← Tutti i viaggi</button></div>
+function tripView(){const x=S.items.get(S.trip);if(!x){if(S.pending.has(S.trip))return '<p class="empty">Un attimo…</p>';S.trip=null;return VIEWS.orizzonte()}const dd=x.from?daysTo(x.from):null;const bl=x.blocks||[];
+ return `<div class="head"><button class="btn ghost" data-act="back-trip">← Orizzonte</button></div>
  <div class="cols"><div class="stack">
   <div class="hero" style="aspect-ratio:16/7">${x.cover?`<img src="${photoUrl(x.cover)}" alt="">`:tripArt(hash(x.id))}<div class="cap">${dd!==null&&x.status!=='fatto'&&dd>=0?`<span>${dd===0?'Si parte oggi!':esc(rel(dd))}</span>`:'<i></i>'}<button class="btn ghost" data-act="cover" data-id="${x.id}" style="background:var(--card)">${x.cover?'Cambia copertina':'Aggiungi copertina'}</button></div></div>
   <div class="card"><div class="fgrid">
@@ -586,16 +776,12 @@ function tripView(){const x=S.items.get(S.trip);if(!x){if(S.pending.has(S.trip))
 
 function dreamPct(d){if(d.mode==='passi'){const s=d.steps||[];return s.length?s.filter(x=>x.done).length/s.length:0}const t=Number(d.target)||0;const v=(d.adds||[]).reduce((a,x)=>a+(Number(x.v)||0),0);return t?v/t:0}
 function dreamTxt(d){if(d.mode==='passi'){const s=d.steps||[];return s.filter(x=>x.done).length+' passi su '+s.length}const v=(d.adds||[]).reduce((a,x)=>a+(Number(x.v)||0),0);return eur(v)+(Number(d.target)?' su '+eur(d.target):'')}
-VIEWS.sogni=()=>{if(S.dream)return dreamView();const ds=all('dream').sort((a,b)=>(a.done-b.done)||byAt(a,b));
- return `<div class="head"><h1>Sogni</h1><p class="lead">Ogni sogno ha il suo salvadanaio, che si riempie in soldi o in passi fatti.</p></div>
- <form class="add card" data-form="dream" style="margin-bottom:18px"><input id="add-dream" placeholder="Un sogno (es. una casa col giardino)" autocomplete="off" aria-label="Sogno"><select id="add-mode" aria-label="Come si misura" style="flex:0 1 200px"><option value="soldi">In soldi</option><option value="passi">In passi</option></select><button class="btn pri">Aggiungi</button></form>
- ${ds.length?`<div class="cards">${ds.map(d=>`<button class="tcard" id="r-${d.id}" data-act="dream" data-id="${d.id}" style="--c:var(--rose)"><div class="bd" style="grid-template-columns:90px 1fr;align-items:center;gap:12px">${jarSVG(dreamPct(d),d.id,'Salvadanaio')}<div style="display:grid;gap:4px">${d.done?'<span><span class="st" style="--c:var(--mint)">Realizzato</span></span>':''}<h3 style="margin:0">${esc(d.title)}</h3><span class="muted small">${esc(dreamTxt(d))}</span></div></div></button>`).join('')}</div>`:'<p class="empty">Scrivete il primo sogno qui sopra. Può essere grande o piccolissimo.</p>'}`};
-function dreamView(){const d=S.items.get(S.dream);if(!d){if(S.pending.has(S.dream))return '<p class="empty">Un attimo…</p>';S.dream=null;return VIEWS.sogni()}const pct=dreamPct(d);
+function dreamView(){const d=S.items.get(S.dream);if(!d){if(S.pending.has(S.dream))return '<p class="empty">Un attimo…</p>';S.dream=null;return VIEWS.orizzonte()}const pct=dreamPct(d);
  const body=d.mode==='passi'?`<h3>Passi</h3><ul class="list">${(d.steps||[]).map((s,i)=>`<li class="row ${s.done?'done':''}"><button class="ck ${s.done?'on':''}" data-act="step" data-id="${d.id}" data-i="${i}" aria-pressed="${!!s.done}" aria-label="Spunta"></button><span class="rt"><span class="t">${esc(s.t)}</span></span><button class="xb" data-act="stepdel" data-id="${d.id}" data-i="${i}" aria-label="Togli">×</button></li>`).join('')}</ul><form class="add" data-form="step" data-id="${d.id}" style="margin:8px 0 0"><input id="add-step" placeholder="Il prossimo passo" autocomplete="off" aria-label="Nuovo passo"><button class="btn">+</button></form>`
   :`<label class="fl" style="margin-bottom:10px"><span>Obiettivo in euro</span><input id="d-target" type="number" min="0" inputmode="numeric" data-id="${d.id}" data-f="target" value="${esc(d.target||'')}"></label>
    <form class="add" data-form="addv" data-id="${d.id}"><input id="add-v" type="number" inputmode="decimal" placeholder="Euro" aria-label="Quanto mettete da parte" style="flex:0 1 120px"><input id="add-vn" placeholder="Nota (facoltativa)" autocomplete="off" aria-label="Nota"><button class="btn pri">Metti nel salvadanaio</button></form>
    ${ul((d.adds||[]).slice().reverse().map(a=>`<li class="row"><span class="rt"><span class="t">${eur(a.v)}</span><span class="s">${esc([nameOf(a.by),fmtD(iso(new Date(a.at))),a.note].filter(Boolean).join(' · '))}</span></span></li>`),'Ancora vuoto. Ogni piccola cifra conta.')}`;
- return `<div class="head"><button class="btn ghost" data-act="back-dream">← Tutti i sogni</button></div>
+ return `<div class="head"><button class="btn ghost" data-act="back-dream">← Orizzonte</button></div>
  <div class="cols"><div class="stack"><div class="card" style="display:grid;grid-template-columns:minmax(0,140px) minmax(0,1fr);gap:16px;align-items:center">${jarSVG(pct,'d'+d.id,'Salvadanaio pieno al '+Math.round(pct*100)+'%')}
   <div style="display:grid;gap:8px"><input id="dr-title" data-id="${d.id}" data-f="title" value="${esc(d.title)}" aria-label="Nome del sogno" style="font:600 24px var(--fd)"><p class="big">${Math.round(pct*100)}%</p><p class="muted">${esc(dreamTxt(d))}</p><div class="prog" aria-hidden="true"><i style="width:${Math.min(100,pct*100).toFixed(0)}%"></i></div></div></div>
   <div class="card">${body}</div>
@@ -603,19 +789,21 @@ function dreamView(){const d=S.items.get(S.dream);if(!d){if(S.pending.has(S.drea
   <div class="row2 fatto"><button class="btn quartz" data-act="done-page" data-id="${d.id}">Fatto</button><span class="muted small">Tutto quello che scrivi si salva da solo.</span></div>
  </div><div class="card"><h3>Commenti</h3>${comments(d.id)}</div></div>`}
 
-VIEWS.barattolo=()=>{const ns=all('note');const found=ns.filter(n=>n.found).sort((a,b)=>b.found-a.found);const mine=ns.filter(n=>!n.found&&n.by===S.me).sort(byAt);
+function jarView(){const ns=all('note');const found=ns.filter(n=>n.found).sort((a,b)=>b.found-a.found);const mine=ns.filter(n=>!n.found&&n.by===S.me).sort(byAt);
  return `<div class="head"><h1>Il barattolo</h1><p class="lead">Qui finiscono i bigliettini trovati. Nascondetene di nuovi in giro per l’app: l’altra persona li scopre aprendo quella stanza, quel viaggio, quella pagina.</p></div>
  <div class="cols"><div class="card" style="display:grid;justify-items:center;gap:12px">${bigJar(found.length)}<p class="big">${found.length} <span style="font-size:20px">${found.length===1?'bigliettino':'bigliettini'}</span></p><div class="row2" style="justify-content:center"><button class="btn sun" data-act="draw" ${found.length?'':'disabled'}>Pescane uno a caso</button><button class="btn pri" data-act="write-note">Scrivi un bigliettino</button></div></div>
  <div class="card"><h3>Nascosti da te, non ancora trovati <span class="n">${mine.length||''}</span></h3>${ul(mine.map(n=>`<li class="row"><span class="rt"><span class="t">${esc(n.text.length>70?n.text.slice(0,70)+'…':n.text)}</span><span class="s">${esc(placeLabel(hideKey(n)))}${n.openAt?' · si apre il '+esc(fmtD(n.openAt)):''}</span></span><button class="xb" data-act="del" data-id="${n.id}">ritira</button></li>`),'Nessun bigliettino in attesa.')}</div></div>
  <h2 style="margin:26px 0 14px">Tutti i bigliettini trovati</h2>
- ${found.length?`<div class="notes">${found.map(n=>`<div class="paper">${esc(n.text)}<small>${esc(nameOf(n.by))} · scritto il ${esc(fmtD(iso(new Date(n.at))))} · trovato ${esc(n.foundIn||'')}${n.found?' il '+esc(fmtD(iso(new Date(n.found)))):''}</small></div>`).join('')}</div>`:'<p class="empty">Il barattolo è vuoto. Il primo bigliettino lo scrive chi arriva prima.</p>'}`};
+ ${found.length?`<div class="notes">${found.map(n=>`<div class="paper">${esc(n.text)}<small>${esc(nameOf(n.by))} · scritto il ${esc(fmtD(iso(new Date(n.at))))} · trovato ${esc(n.foundIn||'')}${n.found?' il '+esc(fmtD(iso(new Date(n.found)))):''}</small></div>`).join('')}</div>`:'<p class="empty">Il barattolo è vuoto. Il primo bigliettino lo scrive chi arriva prima.</p>'}`}
+VIEWS.barattolo=()=>{if(S.page)return memView();const d=S.jtab==='diario';
+ return `<div class="jtabs" role="tablist"><button class="pill" role="tab" aria-selected="${!d}" data-act="jtab" data-k="note">Bigliettini</button><button class="pill" role="tab" aria-selected="${d}" data-act="jtab" data-k="diario">Diario</button></div>`+(d?diaryView():jarView())};
 
 function getBlocks(x){if(Array.isArray(x.blocks))return clone(x.blocks);const b=[];if(x.text)b.push({id:'t0',t:'text',text:x.text});if(x.photo)b.push({id:'p0',t:'photo',photo:x.photo,text:''});return b}
 function memPreview(m){const bl=getBlocks(m);const t=bl.find(b=>(b.t==='text'||b.t==='photo'||b.t==='link')&&b.text);const ph=bl.find(b=>b.t==='photo'&&b.photo);return {t:t?t.text:'',ph:ph?ph.photo:''}}
-VIEWS.diario=()=>{if(S.page)return memView();const ms=all('mem').sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))||byAt(a,b));
+function diaryView(){const ms=all('mem').sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))||byAt(a,b));
  return `<div class="head"><h1>Diario</h1><button class="btn quartz" data-act="mem-add">Aggiungi</button></div>
- ${ms.length?`<div class="cards">${ms.map(m=>{const p=memPreview(m);return `<button class="tcard" id="r-${m.id}" data-act="mem" data-id="${m.id}">${p.ph?`<div class="cv"><img src="${photoUrl(p.ph)}" alt=""></div>`:''}<div class="bd">${m.date?`<span class="muted small">${esc(fmtD(m.date))}</span>`:''}<h3 style="margin:0">${esc(titleOf(m))}</h3>${p.t?`<p class="muted small">${esc(p.t.length>160?p.t.slice(0,160)+'…':p.t)}</p>`:''}</div></button>`}).join('')}</div>`:''}`};
-function memView(){const m=S.items.get(S.page);if(!m){if(S.pending.has(S.page))return '<p class="empty">Un attimo…</p>';S.page=null;return VIEWS.diario()}const bl=getBlocks(m);
+ ${ms.length?`<div class="cards">${ms.map(m=>{const p=memPreview(m);return `<button class="tcard" id="r-${m.id}" data-act="mem" data-id="${m.id}">${p.ph?`<div class="cv"><img src="${photoUrl(p.ph)}" alt=""></div>`:''}<div class="bd">${m.date?`<span class="muted small">${esc(fmtD(m.date))}</span>`:''}<h3 style="margin:0">${esc(titleOf(m))}</h3>${p.t?`<p class="muted small">${esc(p.t.length>160?p.t.slice(0,160)+'…':p.t)}</p>`:''}</div></button>`}).join('')}</div>`:'<p class="empty">Spazio libero: ricordi, pensieri, foto, liste. Tocca «Aggiungi».</p>'}`}
+function memView(){const m=S.items.get(S.page);if(!m){if(S.pending.has(S.page))return '<p class="empty">Un attimo…</p>';S.page=null;return VIEWS.barattolo()}const bl=getBlocks(m);
  return `<div class="head"><button class="btn ghost" data-act="back-mem">← Tutto il diario</button></div>
  <div class="cols"><div class="stack">
   <div class="card"><div class="fgrid"><label class="fl" style="grid-column:1/-1"><span>Titolo</span><input id="m-title" data-id="${m.id}" data-f="title" value="${esc(m.title||'')}" placeholder="Senza titolo" style="font:800 22px var(--fd)"></label><label class="fl"><span>Data</span><input id="m-date" type="date" data-id="${m.id}" data-f="date" value="${esc(m.date||'')}"></label></div>${m.from&&refLabel(m.from)?`<p class="muted small" style="margin-top:8px">Nata da ${esc(refLabel(m.from))} <button class="xb tag" data-act="goto" data-ref="${esc(m.from)}">vai</button></p>`:''}</div>
@@ -702,12 +890,6 @@ function ideaIcon(cat,cls){const c=ICOL[cat]||ICOL.idea;let g='';
 function ideaCard(it){const sub=[it.where,it.when].filter(Boolean).join(' · ');const d=String(it.desc||'').trim();
  return `<button class="tcard icard ${it.done?'idone':''}" id="r-${it.id}" data-act="idea" data-id="${it.id}">${it.photo?`<img class="iph" src="${photoUrl(it.photo)}" alt="">`:ideaIcon(it.cat)}<div class="bd">${it.done?'<span><span class="st" style="--c:var(--leccio)">Fatta</span></span>':''}<h3 style="margin:0">${esc(it.title)}</h3>${sub?`<span class="muted small">${esc(sub)}</span>`:''}${d?`<span class="small">${esc(d.length>110?d.slice(0,110)+'…':d)}</span>`:''}</div></button>`}
 const IEMPTY={idea:'Pensieri, progetti, cose che vi piacerebbe provare un giorno. Scrivetele qui prima che scappino.',fare:'Le cose da fare insieme: un corso, una cena da organizzare, un film da vedere al cinema.',posto:'Posti visti in foto o consigliati da qualcuno: una spiaggia, un borgo, una trattoria.'};
-VIEWS.idee=()=>{if(S.idea==='new')return ideaNew();if(S.idea)return ideaView();const xs=all('idea');const done=xs.filter(i=>i.done).sort((a,b)=>(b.doneAt||0)-(a.doneAt||0));
- return `<div class="head"><h1>Idee</h1><p class="lead">Le vostre idee, le cose da fare insieme e i posti da vedere.</p></div>
- ${ICAT.map(([k,n],ix)=>{const open=xs.filter(i=>!i.done&&(i.cat||'idea')===k).sort(byAt);
-  return `<div class="sech" ${ix?'style="margin-top:26px"':''}><h2>${n} <span class="muted small">${open.length||''}</span></h2><button class="btn quartz" data-act="idea-new" data-k="${k}">+ Aggiungi</button></div>
-  ${open.length?`<div class="cards">${open.map(ideaCard).join('')}</div>`:`<div class="card eidea">${ideaIcon(k,'iic big')}<div style="display:grid;gap:6px"><p class="muted">${IEMPTY[k]}</p><div class="row2"><button class="btn ghost" data-act="idea-new" data-k="${k}">Aggiungi</button></div></div></div>`}`}).join('')}
- ${done.length?`<div class="sech" style="margin-top:30px"><h2>Già fatte <span class="muted small">${done.length}</span></h2></div><div class="cards">${done.map(ideaCard).join('')}</div>`:''}`};
 function ideaFields(d,mode){const v=k=>esc(d[k]||'');const cat=d.cat||'idea';const at=(k)=>mode==='new'?`data-wd="${k}"`:`data-id="${d.id}" data-f="${k}"`;const pre=mode==='new'?'ni':'ie';
  return `<div class="card" style="display:grid;grid-template-columns:minmax(0,96px) minmax(0,1fr);gap:16px;align-items:start">
   <div style="display:grid;gap:8px;justify-items:center">${d.photo?`<img class="iph big" src="${photoUrl(d.photo)}" alt="">`:ideaIcon(cat,'iic big')}<button type="button" class="xb" data-act="${mode==='new'?'wd-photo':'iphoto'}" ${mode==='new'?'':`data-id="${d.id}"`}>${d.photo?'cambia foto':'aggiungi foto'}</button></div>
@@ -720,12 +902,12 @@ function ideaFields(d,mode){const v=k=>esc(d[k]||'');const cat=d.cat||'idea';con
   </div></div>
  <div class="card"><label class="fl"><span>Descrizione</span><textarea id="${pre}-desc" ${at('desc')} placeholder="Perché vi piace, cosa serve, chi ve l’ha detto…">${v('desc')}</textarea></label>${mode!=='new'&&/^https?:\/\//.test(d.link||'')?`<div class="row2" style="margin-top:10px"><a class="btn ghost" href="${esc(d.link)}" target="_blank" rel="noopener">Apri il link</a></div>`:''}</div>`}
 function ideaNew(){const d=S.wdraft||(S.wdraft={cat:'idea'});
- return `<div class="head"><button class="btn ghost" data-act="back-idea">← Tutte le idee</button></div>
+ return `<div class="head"><button class="btn ghost" data-act="back-idea">← Orizzonte</button></div>
  <div class="head"><h1>${d.cat==='posto'?'Nuovo posto da vedere':d.cat==='fare'?'Nuova cosa da fare':'Nuova idea'}</h1><p class="lead">Scrivete quello che sapete: serve solo il titolo.</p></div>
  <form data-form="inew" class="stack" style="max-width:780px">${ideaFields(d,'new')}
   <div class="row2"><button class="btn quartz" style="min-width:140px">Crea</button><button type="button" class="btn ghost" data-act="back-idea">Annulla</button></div></form>`}
-function ideaView(){const it=S.items.get(S.idea);if(!it){if(S.pending.has(S.idea))return '<p class="empty">Un attimo…</p>';S.idea=null;return VIEWS.idee()}
- return `<div class="head"><button class="btn ghost" data-act="back-idea">← Tutte le idee</button></div>
+function ideaView(){const it=S.items.get(S.idea);if(!it){if(S.pending.has(S.idea))return '<p class="empty">Un attimo…</p>';S.idea=null;return VIEWS.orizzonte()}
+ return `<div class="head"><button class="btn ghost" data-act="back-idea">← Orizzonte</button></div>
  <div class="cols"><div class="stack">${ideaFields(it,'edit')}
   <div class="card row2">${it.done?`<span class="st" style="--c:var(--leccio)">Fatta il ${esc(fmtD(iso(new Date(it.doneAt||it.upd||now()))))}</span><button class="btn ghost" data-act="idea-done" data-id="${it.id}">Non ancora</button>`:`<button class="btn sun" data-act="idea-done" data-id="${it.id}">${it.cat==='posto'?'Ci siamo stati!':'Fatta!'}</button>`}<button class="btn ghost" data-act="tr-i" data-id="${it.id}">Trasforma in…</button></div>
   <div class="row2 fatto"><button class="btn quartz" data-act="done-page" data-id="${it.id}">Fatto</button><span class="muted small">Tutto quello che scrivi si salva da solo.</span></div>
@@ -746,7 +928,7 @@ function itemSheet(it){let f='';
  else if(it.kind==='where')f=`<div class="fgrid">${fl(it,'spot','Dove sta')}${fs(it,'room','Stanza',roomOpts())}</div>`;
  else if(it.kind==='pantry')f=`<div class="fgrid">${fs(it,'state','Com’è',PANTRY)}${fs(it,'spot','Dove',PSPOT)}</div>`;
  else if(it.kind==='bag')f=fc(it,'done','Preso');
- else if(it.kind==='rem')f=`<div class="fgrid">${fl(it,'due','Data','date')}${fl(it,'time','Ora','time')}${fs(it,'room','Stanza',roomOpts())}</div>${fc(it,'done','Fatto')}`;
+ else if(it.kind==='rem')f=`<div class="fgrid">${fl(it,'due','Giorno','date')}${fl(it,'time','Ora','time')}</div>${fl(it,'place','Dove')}<label class="fl"><span>Note</span><textarea id="f-note" data-id="${it.id}" data-f="note" placeholder="Cosa portare, chi c’è, un link…">${esc(it.note||'')}</textarea></label>${invBlock(it)}${fc(it,'done','Fatto')}`;
  else if(it.kind==='mem')f=`<div class="fgrid">${fl(it,'date','Data','date')}${fl(it,'place','Dove')}</div><label class="fl"><span>Racconto</span><textarea id="f-text" data-id="${it.id}" data-f="text">${esc(it.text||'')}</textarea></label>${it.photo?`<img class="thumb" src="${photoUrl(it.photo)}" alt="">`:''}<div><button class="btn ghost" data-act="iphoto" data-id="${it.id}">${it.photo?'Cambia foto':'Aggiungi una foto'}</button></div>`;
  return `<div class="sh"><h2 id="sheet-title">${KN[it.kind]||''}</h2><button class="btn ghost" data-act="close">Chiudi</button></div>
  <label class="fl"><span>Titolo</span><input id="f-title" data-id="${it.id}" data-f="title" value="${esc(it.title)}" style="font:600 20px var(--fd)"></label>${f}
@@ -774,12 +956,13 @@ function settingsSheet(){const m=S.members[S.me]||{};const mc=m.color||COLS[0];
  <div style="display:grid;gap:10px"><h3>Scarica tutto</h3><p class="muted small">Un file con tutti i vostri dati, per non perdere niente; e il barattolo dei bigliettini da stampare.</p><div class="row2"><button class="btn ghost" data-act="export">Tutti i dati (.json)</button><button class="btn ghost" data-act="export-jar">Il barattolo (.html)</button></div></div>
  ${S.installEvt?`<div style="display:grid;gap:8px"><h3>Installa Pippi</h3><p class="muted small">Mettila sulla schermata Home: si apre a tutto schermo, anche senza rete.</p><div class="row2"><button class="btn quartz" data-act="install">Installa Pippi</button></div></div>`:''}
  <div style="display:grid;gap:8px"><h3>Dal vecchio Pippi</h3><p class="muted small">Importa il file .json scaricato dal Pippi su Claude (Impostazioni → Tutti i dati). Le foto non si possono portare: andranno ricaricate.</p><div class="row2"><button class="btn ghost" data-act="import">Importa un file</button></div></div>
- <div style="display:grid;gap:8px"><h3>Il tuo account</h3>${S.demo?'<p class="muted small">Modalità prova: nessun account.</p>':`<p class="small">Sei entrato come <b>${esc(S.email||'')}</b>.</p><div class="row2"><button class="btn ghost" data-act="logout">Esci</button></div>`}<p class="muted small">Le notifiche arriveranno più avanti. Per ora le novità compaiono nella home e come pallino rosa sulle sezioni.</p></div>`}
+ <div style="display:grid;gap:8px"><h3>Notifiche</h3>${S.push?notifHTML('settings'):'<p class="muted small">Disponibili dopo l’accesso.</p>'}</div>
+ <div style="display:grid;gap:8px"><h3>Il tuo account</h3>${S.demo?'<p class="muted small">Modalità prova: nessun account.</p>':`<p class="small">Sei entrato come <b>${esc(S.email||'')}</b>.</p><div class="row2"><button class="btn ghost" data-act="logout">Esci</button></div>`}</div>`}
 function confirmSheet(s){return `<div class="sh"><h2 id="sheet-title">${esc(s.title)}</h2></div><p>${esc(s.text)}</p><div class="row2"><button class="btn sun" data-act="confirm-yes">${esc(s.yes)}</button><button class="btn ghost" data-act="close">Annulla</button></div>`}
 function renderSheet(){const w=$('#sheetwrap'),s=S.sheets[S.sheets.length-1];
  if(!s){w.classList.remove('on');$('#sheet').innerHTML='';document.body.style.overflow='';return}
  let h='';if(s.type==='item'){const it=S.items.get(s.id);if(!it){S.sheets.pop();return renderSheet()}h=itemSheet(it)}
- else if(s.type==='note')h=noteSheet(s);else if(s.type==='found')h=foundSheet(s);else if(s.type==='settings')h=settingsSheet();else if(s.type==='confirm')h=confirmSheet(s);else if(s.type==='tr')h=trSheet(s);else if(s.type==='search')h=searchSheet();else if(s.type==='import')h=importSheet(s);
+ else if(s.type==='note')h=noteSheet(s);else if(s.type==='found')h=foundSheet(s);else if(s.type==='settings')h=settingsSheet();else if(s.type==='confirm')h=confirmSheet(s);else if(s.type==='tr')h=trSheet(s);else if(s.type==='search')h=searchSheet();else if(s.type==='import')h=importSheet(s);else if(s.type==='evnew')h=evNewSheet();else if(s.type==='oadd')h=oaddSheet();
  const fresh=!w.classList.contains('on')||$('#sheet').dataset.k!==s.type+(s.id||'');
  if(fresh){$('#sheet').innerHTML=h;$('#sheet').dataset.k=s.type+(s.id||'');$('#sheet').scrollTop=0}else paint($('#sheet'),h);
  w.classList.add('on');document.body.style.overflow='hidden';
@@ -788,7 +971,7 @@ function renderSheet(){const w=$('#sheetwrap'),s=S.sheets[S.sheets.length-1];
 /* ---------- azioni ---------- */
 const ACT={
  go:el=>go(el.dataset.r),
- room:el=>{S.room=el.dataset.id;S.roomTab=null;render();window.scrollTo(0,0)},
+ room:el=>{closeAll();S.route='casa';S.room=el.dataset.id;S.roomTab=null;S.trip=null;S.dream=null;S.page=null;S.wine=null;S.idea=null;setHash('casa');render();window.scrollTo(0,0)},
  'room-back':()=>{S.room=null;render()},
  rtab:el=>{S.roomTab=el.dataset.k;render()},
  open:el=>openSheet({type:'item',id:el.dataset.id}),
@@ -816,27 +999,27 @@ const ACT={
  'bag-reset':()=>{all('bag').filter(i=>i.done).forEach(i=>upd(i.id,{done:false,doneAt:0}))},
  day:el=>{S.calSel=el.dataset.d||null;render()},
  cal:el=>{const [y,m]=S.cal.split('-').map(Number);const d=new Date(y,m-1+Number(el.dataset.m),1);S.cal=d.getFullYear()+'-'+z(d.getMonth()+1);render()},
- trip:el=>{S.route='viaggi';S.trip=el.dataset.id;S.dream=null;if(location.hash!=='#viaggi')history.replaceState(null,'','#viaggi');render();window.scrollTo(0,0)},
+ trip:el=>{S.route='orizzonte';S.trip=el.dataset.id;S.dream=null;S.idea=null;setHash('orizzonte');render();window.scrollTo(0,0)},
  'back-trip':()=>{S.trip=null;render()},
- dream:el=>{S.route='sogni';S.dream=el.dataset.id;S.trip=null;if(location.hash!=='#sogni')history.replaceState(null,'','#sogni');render();window.scrollTo(0,0)},
+ dream:el=>{S.route='orizzonte';S.dream=el.dataset.id;S.trip=null;S.idea=null;setHash('orizzonte');render();window.scrollTo(0,0)},
  'back-dream':()=>{S.dream=null;render()},
- mem:el=>{S.route='diario';S.page=el.dataset.id;S.trip=null;S.dream=null;if(location.hash!=='#diario')history.replaceState(null,'','#diario');render();window.scrollTo(0,0)},
+ mem:el=>{S.route='barattolo';S.jtab='diario';S.page=el.dataset.id;S.trip=null;S.dream=null;setHash('barattolo');render();window.scrollTo(0,0)},
  'back-mem':()=>{S.page=null;render()},
  wine:el=>{S.route='cantina';S.wine=el.dataset.id;S.trip=null;S.dream=null;S.page=null;setHash('cantina');render();window.scrollTo(0,0)},
  'back-wine':()=>{S.wine=null;S.wdraft=null;render();window.scrollTo(0,0)},
- idea:el=>{S.route='idee';S.idea=el.dataset.id;S.trip=null;S.dream=null;S.page=null;S.wine=null;setHash('idee');render();window.scrollTo(0,0)},
- 'idea-new':el=>{S.route='idee';S.idea='new';S.wdraft={cat:el.dataset.k||'idea'};setHash('idee');render();window.scrollTo(0,0);setTimeout(()=>{const i=$('#ni-title');if(i)i.focus()},60)},
+ idea:el=>{S.route='orizzonte';S.idea=el.dataset.id;S.trip=null;S.dream=null;S.page=null;S.wine=null;setHash('orizzonte');render();window.scrollTo(0,0)},
+ 'idea-new':el=>{S.route='orizzonte';S.idea='new';S.trip=null;S.dream=null;S.wdraft={cat:el.dataset.k||'idea'};setHash('orizzonte');render();window.scrollTo(0,0);setTimeout(()=>{const i=$('#ni-title');if(i)i.focus()},60)},
  'back-idea':()=>{S.idea=null;S.wdraft=null;render();window.scrollTo(0,0)},
  'idea-done':el=>{const it=S.items.get(el.dataset.id);if(!it)return;const d=!it.done;upd(it.id,{done:d,doneAt:d?now():0});if(d)toast(it.cat==='posto'?'✓ Visto! Lo trovate tra le «Già fatte».':'✓ Fatta! La trovate tra le «Già fatte».')},
  'wine-new':el=>{S.route='cantina';S.wine='new';S.wdraft={status:el.dataset.k||'piace',type:'rosso',date:today()};setHash('cantina');render();window.scrollTo(0,0);setTimeout(()=>{const i=$('#nw-title');if(i)i.focus()},60)},
  'wd-photo':()=>pickPhoto({kind:'draft'}),
  wfilt:el=>{S.wfilt=el.dataset.k||'';render()},
  tdel:el=>{const w=S.items.get(el.dataset.id);if(!w)return;const ts=clone(w.tastings)||[];ts.splice(+el.dataset.i,1);upd(w.id,{tastings:ts})},
- 'wine-shop':el=>{const w=S.items.get(el.dataset.id);if(!w)return;if(all('shop').some(x=>x.on&&!x.done&&x.title.toLowerCase()===w.title.toLowerCase())){toast('È già nella lista della spesa.');return}add('shop',{title:w.title,qty:'',rep:'dispensa',room:'',on:true,done:false,rec:false,from:w.id},false);toast('«'+w.title+'» è nella lista della spesa.')},
+ 'wine-shop':el=>{const w=S.items.get(el.dataset.id);if(!w)return;if(all('shop').some(x=>x.on&&!x.done&&x.title.toLowerCase()===w.title.toLowerCase())){toast('È già nella lista della spesa.');return}add('shop',{title:w.title,qty:'',rep:'dispensa',room:'cucina',on:true,done:false,rec:false,from:w.id},false);toast('«'+w.title+'» è nella spesa di casa.')},
  'wine-first':el=>{const st=$('#add-wstat');if(st)st.value=el.dataset.k;const i=$('#add-wine');if(i){i.scrollIntoView({block:'center',behavior:'smooth'});setTimeout(()=>i.focus(),250)}},
  'done-page':async el=>{const a=document.activeElement;if(a&&a.blur)a.blur();await new Promise(r=>setTimeout(r,40));await Promise.all(Object.values(chains));const id=el.dataset.id;S.trip=null;S.dream=null;S.page=null;S.wine=null;S.idea=null;S.flash='r-'+id;render();window.scrollTo(0,0);setTimeout(flashNow,120);toast('✓ Salvato.')},
  'done-sheet':async el=>{const a=document.activeElement;if(a&&a.blur)a.blur();await new Promise(r=>setTimeout(r,40));await Promise.all(Object.values(chains));const id=el.dataset.id;const top=S.sheets[S.sheets.length-1];if(top&&top.type==='item')S.sheets.pop();renderSheet();S.flash='r-'+id;setTimeout(flashNow,80);toast('✓ Salvato.')},
- 'mem-add':()=>{const id=add('mem',{title:'',date:today(),blocks:[{id:rid(),t:'text',text:'',items:[]}]},false);if(id){S.page=id;render();window.scrollTo(0,0)}},
+ 'mem-add':()=>{const id=add('mem',{title:'',date:today(),blocks:[{id:rid(),t:'text',text:'',items:[]}]},false);if(id){S.route='barattolo';S.jtab='diario';S.page=id;setHash('barattolo');render();window.scrollTo(0,0)}},
  badd:el=>{const x=S.items.get(el.dataset.id);if(!x)return;const bl=getBlocks(x);const b={id:rid(),t:el.dataset.t,text:'',items:[]};bl.push(b);upd(x.id,{blocks:bl});if(b.t==='photo')setTimeout(()=>pickPhoto({kind:'block',id:x.id,b:b.id}),60)},
  bdel:el=>{const x=S.items.get(el.dataset.id);if(!x)return;const bl=getBlocks(x).filter(b=>b.id!==el.dataset.b);upd(x.id,{blocks:bl})},
  bcheck:el=>editBlock(el.dataset.id,el.dataset.b,b=>{const it=b.items[+el.dataset.i];if(it)it.done=!it.done}),
@@ -845,6 +1028,23 @@ const ACT={
  stepdel:el=>{const d=S.items.get(el.dataset.id);if(!d)return;const st=clone(d.steps)||[];st.splice(+el.dataset.i,1);upd(d.id,{steps:st})},
  'dream-done':el=>{const d=S.items.get(el.dataset.id);if(!d)return;if(!d.done){upd(d.id,{done:true,doneAt:today()});confetti()}else upd(d.id,{done:false,doneAt:''})},
  export:()=>doExport(),
+ jtab:el=>{S.jtab=el.dataset.k;S.page=null;render()},
+ ofilt:el=>{S.ofilt=el.dataset.k||'tutto';render()},
+ 'back-o':()=>{S.trip=null;S.dream=null;S.idea=null;S.wdraft=null;render();window.scrollTo(0,0)},
+ 'o-add':el=>{const k=el.dataset.k||'';if(!k){openSheet({type:'oadd'});return}if(guard())return;
+  S.sheets=S.sheets.filter(x=>x.type!=='oadd');renderSheet();S.route='orizzonte';S.trip=null;S.dream=null;S.idea=null;S.page=null;S.wine=null;
+  if(k==='trip'){S.trip='new';S.wdraft={status:'idea'}}else if(k==='dream'){S.dream='new';S.wdraft={mode:'soldi'}}else{S.idea='new';S.wdraft={cat:k}}
+  setHash('orizzonte');render();window.scrollTo(0,0);setTimeout(()=>{const i=$(k==='trip'?'#nt-title':k==='dream'?'#nd-title':'#ni-title');if(i)i.focus()},60)},
+ rsvp:el=>{const it=S.items.get(el.dataset.id);if(!it||guard())return;const v=el.dataset.v;upd(it.id,{rsvp:v,rsvpAt:now()});toast(v==='si'?'✓ Ci sei! '+nameOf(it.by)+' riceve la risposta.':'Ok, '+nameOf(it.by)+' sa che non puoi.')},
+ 'inv-on':el=>{const it=S.items.get(el.dataset.id);const o=other();if(!it||!o||guard())return;upd(it.id,{inv:o,rsvp:''});afterInvite(o)},
+ 'inv-off':el=>{const it=S.items.get(el.dataset.id);if(!it||guard())return;upd(it.id,{inv:'',rsvp:''});toast('Invito annullato.')},
+ 'ev-new':()=>{if(guard())return;S.evd={title:'',due:S.calSel||today(),time:'',place:'',note:'',inv:false};openSheet({type:'evnew'})},
+ 'ev-more':el=>{if(guard())return;const w=el.dataset.w;const v=String(S.evq[w]||'').trim();const p=parseQuick(v,today());
+  S.evd={title:v,due:p.due||(w==='agenda'&&S.calSel)||today(),time:p.time,place:'',note:'',inv:!!S.evqInv};
+  const i=$('#evq-'+w);if(i){i.value='';delete i.dataset.dirty}S.evq[w]='';S.evqInv=false;openSheet({type:'evnew'});render()},
+ 'evq-inv':()=>{S.evqInv=!S.evqInv;document.querySelectorAll('.qprev').forEach(p=>{p.innerHTML=qprevHTML(p.id.slice(5))})},
+ 'ed-day':el=>{if(!S.evd)return;S.evd.due=el.dataset.d;S.evd.tDue=1;const x=$('#ev-due');if(x){x.value=el.dataset.d;delete x.dataset.dirty}renderSheet()},
+ 'ed-inv':()=>{if(!S.evd)return;document.querySelectorAll('#sheet [data-ed]').forEach(e=>{S.evd[e.dataset.ed]=e.value});S.evd.inv=!S.evd.inv;renderSheet()},
  'export-jar':()=>doExportJar()
 };
 function editBlock(id,bid,fn){const x=S.items.get(id);if(!x)return;const bl=getBlocks(x);const b=bl.find(y=>y.id===bid);if(!b)return;b.items=b.items||[];fn(b);upd(id,{blocks:bl})}
@@ -872,11 +1072,36 @@ const FORM={
   else if(k==='pantry'){const s=$('#ra-pspot');add('pantry',{title:v,room:'cucina',state:'ok',spot:s?s.value:'dispensa'})}
   else if(k==='bag')add('bag',{title:v,room:'giro',done:false});
   i.value='';delete i.dataset.dirty;i.focus()},
- shop:f=>{const i=$('#add-shop'),v=i.value.trim();if(!v)return;const rep=$('#add-rep').value;S.lastRep=rep;const rec=$('#add-rec').checked;
+ shop:f=>{const w=f.dataset.w,room=f.dataset.room||'cucina';const i=$('#sh-'+w),v=i.value.trim();if(!v)return;const qn=$('#shq-'+w);const qty=qn?qn.value.trim():'';
+  const rep=room==='cucina'?guessFood(v):guessRep(room);const ex=all('shop').find(x=>x.title.toLowerCase()===v.toLowerCase()&&!x.on);
+  if(ex)upd(ex.id,{on:true,done:false,qty:qty||ex.qty||'',room:ex.room||room});else add('shop',{title:v,qty,rep,rec:false,on:true,done:false,room});
+  [i,qn].forEach(e=>{if(e){e.value='';delete e.dataset.dirty}});i.focus()},
+ oldshop:f=>{const i=$('#add-shop'),v=i.value.trim();if(!v)return;const rep=$('#add-rep').value;S.lastRep=rep;const rec=$('#add-rec').checked;
   const ex=all('shop').find(s=>s.title.toLowerCase()===v.toLowerCase()&&!s.on);
   if(ex)upd(ex.id,{on:true,done:false,qty:$('#add-qty').value.trim()||ex.qty||''});
   else add('shop',{title:v,qty:$('#add-qty').value.trim(),rep,rec,on:true,done:false,room:''});
   ['#add-shop','#add-qty','#add-rec'].forEach(s=>{const e=$(s);if(e.type==='checkbox')e.checked=false;else e.value='';delete e.dataset.dirty});i.focus()},
+ 'ev-quick':f=>{const w=f.dataset.w;const i=f.querySelector('input');const v=i.value.trim();if(!v){i.focus();return}const p=parseQuick(v,today());const due=p.due||(w==='agenda'&&S.calSel)||today();
+  const o=other();const inv=S.evqInv&&o?o:'';const title=p.title||v;
+  const id=add('rem',{title,due,time:p.time,place:'',note:'',inv,rsvp:'',done:false,room:''},false);if(!id)return;
+  i.value='';delete i.dataset.dirty;S.evq[w]='';S.evqInv=false;S.flash='r-'+id;render();setTimeout(flashNow,160);
+  if(inv)afterInvite(inv);else toast('✓ «'+title+'» '+whenLabel(due,p.time)+'.','Modifica',()=>openSheet({type:'item',id}))},
+ evnew:f=>{const d=S.evd||{};document.querySelectorAll('#sheet [data-ed]').forEach(e=>{d[e.dataset.ed]=e.value});const raw=String(d.title||'').trim();
+  if(!raw){const x=$('#ev-title');if(x)x.focus();toast('Scrivi prima cosa.');return}
+  const p=parseQuick(raw,today());const title=((p.hasDate&&p.due===d.due)||(p.hasTime&&p.time===d.time))?(p.title||raw):raw;
+  const o=other();const inv=d.inv&&o?o:'';
+  const id=add('rem',{title,due:d.due||today(),time:d.time||'',place:String(d.place||'').trim(),note:String(d.note||'').trim(),inv,rsvp:'',done:false,room:''},false);if(!id)return;
+  S.evd=null;S.sheets=S.sheets.filter(x=>x.type!=='evnew');renderSheet();S.flash='r-'+id;render();setTimeout(flashNow,160);
+  if(inv)afterInvite(inv);else toast('✓ «'+title+'» '+whenLabel(d.due||today(),d.time||'')+'.')},
+ tnew:f=>{const d=S.wdraft||{};$('#view').querySelectorAll('[data-wd]').forEach(e=>{d[e.dataset.wd]=e.value});const title=String(d.title||'').trim();
+  if(!title){const i=$('#nt-title');if(i)i.focus();toast('Scrivi la meta.');return}
+  const st=d.status==='idea'&&d.from?'prog':(d.status||'idea');
+  const id=add('trip',{title,place:String(d.place||'').trim(),from:d.from||'',to:d.to||'',status:st,blocks:[{id:rid(),t:'check',text:'Da prenotare',items:[]},{id:rid(),t:'check',text:'Valigia',items:[]}]},'✓ «'+title+'» è nell’Orizzonte.');
+  if(!id)return;S.wdraft=null;S.trip=id;render();window.scrollTo(0,0)},
+ dnew:f=>{const d=S.wdraft||{};$('#view').querySelectorAll('[data-wd]').forEach(e=>{d[e.dataset.wd]=e.value});const title=String(d.title||'').trim();
+  if(!title){const i=$('#nd-title');if(i)i.focus();toast('Scrivi il sogno.');return}
+  const id=add('dream',{title,mode:d.mode||'soldi',target:Number(d.target)||0,adds:[],steps:[],done:false},'✓ «'+title+'» è nell’Orizzonte.');
+  if(!id)return;S.wdraft=null;S.dream=id;render();window.scrollTo(0,0)},
  rem:f=>{const i=$('#add-rem'),v=i.value.trim();if(!v)return;add('rem',{title:v,due:$('#add-due').value||today(),time:$('#add-time').value,done:false,room:''});i.value='';$('#add-time').value='';delete i.dataset.dirty;i.focus()},
  trip:f=>{const i=$('#add-trip'),v=i.value.trim();if(!v)return;const from=$('#add-from').value;const id=add('trip',{title:v,place:'',from,to:'',status:from?'prog':'idea',blocks:[{id:rid(),t:'check',text:'Da prenotare',items:[]},{id:rid(),t:'check',text:'Valigia',items:[]}]},false);i.value='';delete i.dataset.dirty;if(id){S.trip=id;render()}},
  dream:f=>{const i=$('#add-dream'),v=i.value.trim();if(!v)return;const id=add('dream',{title:v,mode:$('#add-mode').value,target:0,adds:[],steps:[],done:false},false);i.value='';delete i.dataset.dirty;if(id){S.dream=id;render()}},
@@ -899,7 +1124,7 @@ const CH={
 };
 /* ---------- collegamenti: trasforma, vai a, cerca ---------- */
 const TRK=[['shop','Da comprare'],['todo','Cosa da fare'],['rem','Promemoria'],['step','Passo di un sogno'],['mem','Pagina di diario'],['wine','Vino da provare'],['idea','Idea']];
-const TRDEST={shop:'nella Spesa',todo:'tra le cose da fare',rem:'in Agenda',step:'nel sogno',mem:'nel Diario',wine:'in Cantina',idea:'tra le Idee'};
+const TRDEST={shop:'nella spesa',todo:'tra le cose da fare',rem:'in Agenda',step:'nel sogno',mem:'nel Diario',wine:'in Cantina',idea:'tra le Idee'};
 function ctxRoom(on){if(!on)return '';if(on.startsWith('room:'))return on.slice(5)==='giro'?'':on.slice(5);const it=S.items.get(on);return it&&it.room&&it.room!=='giro'?it.room:''}
 function firstLine(t){return (String(t||'').split('\n').map(x=>x.trim()).find(Boolean)||'').slice(0,140)}
 function guessRep(room){return room==='bagno'?'persona':room==='cucina'?'dispensa':room?'casa':'altro'}
@@ -935,9 +1160,8 @@ function goto(ref){if(!ref)return;
  const k=it.kind;
  if(k==='trip'||k==='dream'||k==='mem'||k==='wine'||k==='idea'){ACT[k]({dataset:{id:ref}});return}
  if(k==='note'){go('barattolo');return}
- if(k==='shop')go('spesa');
- else if(k==='rem')go('agenda');
- else{const r=k==='pantry'?'cucina':k==='bag'?'giro':it.room;if(r){S.route='casa';S.room=r;S.roomTab=k;S.trip=null;S.dream=null;S.page=null;setHash('casa');render();window.scrollTo(0,0)}else go('casa')}
+ if(k==='rem')go('agenda');
+ else{const r=k==='pantry'?'cucina':k==='bag'?'giro':k==='shop'?roomOfShop(it):it.room;if(r){S.route='casa';S.room=r;S.roomTab=k;S.trip=null;S.dream=null;S.page=null;setHash('casa');render();window.scrollTo(0,0)}else go('casa')}
  openSheet({type:'item',id:ref})}
 function flashNow(){if(!S.flash)return;const el=document.getElementById(S.flash);if(!el)return;S.flash=null;try{el.scrollIntoView({block:'center',behavior:'smooth'})}catch(e){}el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1800)}
 const norm=t=>String(t||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
@@ -953,7 +1177,7 @@ function searchAll(qs){const qn=norm(qs).trim();if(qn.length<2)return [];const h
 function searchSheet(){const qv=S.q||'';const r=searchAll(qv);
  return `<div class="sh"><h2 id="sheet-title">Cerca in Pippi</h2><button class="btn ghost" data-act="close">Chiudi</button></div>
  <input id="q-in" data-ch="q" value="${esc(qv)}" placeholder="Una parola: trapano, Lisbona, lenzuola…" autocomplete="off" aria-label="Cerca in tutta l’app" autofocus>
- ${qv.trim().length<2?'<p class="muted small">Cerca tra stanze, spesa, cose da fare, agenda, viaggi, sogni, diario, bigliettini trovati e commenti.</p>':r.length?`<ul class="list">${r.map(x=>`<li class="row"><button class="rt" data-act="goto" data-ref="${esc(x.ref)}" data-fl="${esc(x.fl||'')}"><span class="s">${esc(x.k)}</span><span class="t">${esc(x.t)}</span>${x.s?`<span class="s">${esc(x.s)}</span>`:''}</button></li>`).join('')}</ul>`:'<p class="empty">Niente con questa parola.</p>'}`}
+ ${qv.trim().length<2?'<p class="muted small">Cerca tra stanze, spesa, cose da fare, agenda, viaggi, sogni, idee, vini, diario, bigliettini trovati e commenti.</p>':r.length?`<ul class="list">${r.map(x=>`<li class="row"><button class="rt" data-act="goto" data-ref="${esc(x.ref)}" data-fl="${esc(x.fl||'')}"><span class="s">${esc(x.k)}</span><span class="t">${esc(x.t)}</span>${x.s?`<span class="s">${esc(x.s)}</span>`:''}</button></li>`).join('')}</ul>`:'<p class="empty">Niente con questa parola.</p>'}`}
 Object.assign(ACT,{
  goto:el=>{S.flash=el.dataset.fl||null;closeAll();goto(el.dataset.ref);setTimeout(flashNow,120)},
  search:()=>{S.q='';openSheet({type:'search'})},
@@ -997,11 +1221,13 @@ document.addEventListener('click',e=>{const el=e.target.closest('[data-act]');if
  if(e.target.id==='sheetwrap'){const top=S.sheets[S.sheets.length-1];if(top&&top.type!=='found')closeSheet()}});
 document.addEventListener('submit',e=>{const f=e.target.closest('form[data-form]');if(!f)return;e.preventDefault();if(FORM[f.dataset.form])FORM[f.dataset.form](f)});
 document.addEventListener('change',e=>{const el=e.target;if(el.dataset.f)saveField(el);else if(el.dataset.ch&&el.dataset.ch!=='find'&&el.dataset.ch!=='q'){CH[el.dataset.ch](el);delete el.dataset.dirty}});
-document.addEventListener('input',e=>{const el=e.target;if(el.dataset.wd&&S.wdraft){S.wdraft[el.dataset.wd]=el.value;if(el.dataset.wd==='type'||el.dataset.wd==='status'||el.dataset.wd==='cat')render()}if(el.id&&el.matches('input,textarea,select'))el.dataset.dirty='1';if(el.dataset.ch==='find'||el.dataset.ch==='q')CH[el.dataset.ch](el)});
+document.addEventListener('input',e=>{const el=e.target;if(el.dataset.wd&&S.wdraft){S.wdraft[el.dataset.wd]=el.value;if(el.dataset.wd==='type'||el.dataset.wd==='status'||el.dataset.wd==='cat'||el.dataset.wd==='mode')render()}
+ if(el.dataset.evq!=null){S.evq[el.dataset.evq]=el.value;const pv=document.getElementById('evqp-'+el.dataset.evq);if(pv)pv.innerHTML=qprevHTML(el.dataset.evq)}
+ if(el.dataset.ed&&S.evd){const k=el.dataset.ed;S.evd[k]=el.value;if(k==='due'){S.evd.tDue=1;syncDays()}if(k==='time')S.evd.tTime=1;if(k==='title'){const p=parseQuick(el.value,today());if(p.due&&!S.evd.tDue){S.evd.due=p.due;const x=$('#ev-due');if(x){x.value=p.due;delete x.dataset.dirty}syncDays()}if(p.time&&!S.evd.tTime){S.evd.time=p.time;const x=$('#ev-time');if(x){x.value=p.time;delete x.dataset.dirty}}}}if(el.id&&el.matches('input,textarea,select'))el.dataset.dirty='1';if(el.dataset.ch==='find'||el.dataset.ch==='q')CH[el.dataset.ch](el)});
 document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('g[data-act]')){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}
  if(e.key==='Escape'&&S.sheets.length&&!S.onboard)closeSheet()});
 document.addEventListener('error',e=>{if(e.target&&e.target.tagName==='IMG')e.target.classList.add('broken')},true);
-window.addEventListener('hashchange',()=>{const r=location.hash.slice(1);if(VIEWS[r]&&r!==S.route)go(r)});
+window.addEventListener('hashchange',()=>{const r=routeOf(location.hash.slice(1));if(VIEWS[r]&&r!==S.route)go(r)});
 
 /* ---------- archivio in memoria (anteprima senza dati condivisi) ---------- */
 function memDb(){const docs=new Map(),subs=new Set();const colOf=p=>p.split('/').slice(0,-1).join('/');const later=f=>setTimeout(f,0);
@@ -1047,7 +1273,7 @@ function subscribeAll(db){
  if(S.me&&S.me!=='ospite')db.doc('data/users/'+S.me+'/state').onSnapshot(d=>{S.priv=d.exists?Object.assign({},d.data()):{};schedule()},()=>{});
 }
 async function boot(){
- const r=location.hash.slice(1);if(VIEWS[r])S.route=r;
+ const r=routeOf(location.hash.slice(1));if(VIEWS[r])S.route=r;
  setupPWA();
  const cfg=window.PIPPI_CONFIG||{};
  if(!cfg.SUPABASE_URL||!cfg.SUPABASE_ANON_KEY||!window.supabase||!window.PippiDB){
@@ -1074,7 +1300,7 @@ async function start(ses){
  if(ses.offline)return;
  try{const{data,error}=await S.sb.from('persone').select('email,nome');if(error)throw error;S.persone=data||[];
   if(!S.persone.some(p=>String(p.email).toLowerCase()===S.email.toLowerCase())){S.notAllowed=true;render();return}
-  onboard()}catch(e){const k=dbErr(e);if(k){S.err=k;schedule()}}
+  onboard();pushInit()}catch(e){const k=dbErr(e);if(k){S.err=k;schedule()}}
 }
 function dbErr(e){const m=String(e&&e.message||e).toLowerCase(),c=String(e&&e.code||'');
  if(m.includes('relation')||m.includes('does not exist')||m.includes('schema cache'))return 'setup';
@@ -1106,8 +1332,8 @@ function rewriteIds(map){const keys=Object.keys(map).filter(k=>k&&map[k]&&k!==ma
 function loginHTML(){const L=S.login||{step:'email',email:''};const logo=($('.logo svg')||{}).outerHTML||'';
  if(S.notAllowed)return `<div class="card login-card"><h1>Questa email non è ammessa</h1><p class="muted">Sei entrato come <b>${esc(S.email||'')}</b>, ma Pippi è solo per le due email scritte nel database.</p><div class="row2"><button class="btn ghost" data-act="logout">Esci e cambia email</button></div></div>`;
  return `<div class="card login-card">${logo.replace('<svg ','<svg class="lg" ')}<h1>Entra in Pippi</h1>
- ${L.step==='email'?`<p class="muted">Scrivi la tua email: ti mando un codice per entrare. Niente password.</p>
- <form data-form="login"><label class="fl"><span>Email</span><input id="lg-email" type="email" inputmode="email" autocomplete="email" value="${esc(L.email||'')}" placeholder="nome@gmail.com" required></label><div class="row2"><button class="btn quartz" ${L.busy?'disabled':''}>${L.busy?'Invio…':'Mandami il codice'}</button></div></form>`
+ ${L.step==='email'?`<p class="muted">Scrivi la tua email per entrare. Niente password: se serve, ti mando un codice.</p>
+ <form data-form="login"><label class="fl"><span>Email</span><input id="lg-email" type="email" inputmode="email" autocomplete="email" value="${esc(L.email||'')}" placeholder="nome@gmail.com" required></label><div class="row2"><button class="btn quartz" ${L.busy?'disabled':''}>${L.busy?'Un attimo…':'Entra'}</button></div></form>`
  :`<p class="muted">Ho mandato un codice a <b>${esc(L.email)}</b>. Scrivilo qui sotto, oppure tocca il link nella mail.</p>
  <form data-form="code"><label class="fl"><span>Codice</span><input id="lg-code" class="code" inputmode="numeric" autocomplete="one-time-code" maxlength="10" placeholder="••••••" required></label><div class="row2"><button class="btn quartz" ${L.busy?'disabled':''}>${L.busy?'Controllo…':'Entra'}</button><button type="button" class="btn ghost" data-act="login-back">Cambia email</button></div></form>
  <button class="xb" data-act="login-resend">Non è arrivata? Rimanda il codice</button>`}</div>`}
@@ -1120,7 +1346,10 @@ async function sendCode(email){S.login={step:S.login.step,email,busy:true};rende
  const{error}=await S.sb.auth.signInWithOtp({email,options:{shouldCreateUser:true,emailRedirectTo:location.origin+location.pathname}});
  S.login.busy=false;if(error){toast(authMsg(error));render();return false}S.login.step='code';render();setTimeout(()=>{const i=$('#lg-code');if(i)i.focus()},60);toast('✓ Codice inviato. Controlla la posta (anche lo spam).');return true}
 Object.assign(FORM,{
- login:f=>{const e=$('#lg-email').value.trim().toLowerCase();if(!e)return;sendCode(e)},
+ login:async f=>{const e=$('#lg-email').value.trim().toLowerCase();if(!e)return;S.login={step:'email',email:e,busy:true};render();
+  try{const{data}=await S.sb.functions.invoke('entra',{body:{email:e}});
+   if(data&&data.libero&&data.token_hash){let r=await S.sb.auth.verifyOtp({token_hash:data.token_hash,type:'magiclink'});if(r.error)r=await S.sb.auth.verifyOtp({token_hash:data.token_hash,type:'email'});if(!r.error){S.login.busy=false;return}}}catch(err){}
+  S.login.busy=false;sendCode(e)},
  code:async f=>{const t=$('#lg-code').value.replace(/\s/g,'');if(!t)return;S.login.busy=true;render();
   const{error}=await S.sb.auth.verifyOtp({email:S.login.email,token:t,type:'email'});S.login.busy=false;if(error){toast(authMsg(error));render()}}
 });
@@ -1179,6 +1408,31 @@ function setupPWA(){
   reg.addEventListener('updatefound',()=>{const w=reg.installing;if(!w)return;w.addEventListener('statechange',()=>{if(w.state==='installed'&&navigator.serviceWorker.controller)ask(w)})});
   setInterval(()=>reg.update().catch(()=>{}),60*60*1000);
  }).catch(()=>{})}
+
+/* ---------- notifiche sul telefono ---------- */
+const VAPID=(window.PIPPI_CONFIG||{}).VAPID_PUBLIC||'';
+function u8(b){const p='='.repeat((4-b.length%4)%4);const x=atob((b+p).replace(/-/g,'+').replace(/_/g,'/'));return Uint8Array.from(x,c=>c.charCodeAt(0))}
+function swReady(){return Promise.race([navigator.serviceWorker.ready,new Promise((_,rej)=>setTimeout(()=>rej(new Error('sw')),8000))])}
+async function saveSub(sub){const j=sub.toJSON();const{error}=await S.sb.from('push').upsert({endpoint:j.endpoint,user_id:S.me,sub:j});if(error)throw error}
+async function pushInit(){try{S.notifSkip=localStorage.getItem('pippi-notif-skip')==='1'}catch(e){}
+ if(!VAPID||!('serviceWorker' in navigator)||!('PushManager' in window)||!('Notification' in window)){S.push='unsupported';schedule();return}
+ if(Notification.permission==='denied'){S.push='denied';schedule();return}
+ try{const reg=await swReady();const sub=await reg.pushManager.getSubscription();
+  if(sub&&Notification.permission==='granted'){S.push='on';saveSub(sub).catch(()=>{})}else S.push='off'}catch(e){S.push='off'}
+ schedule()}
+function testPush(){return S.sb.functions.invoke('avvisa',{body:{ev:'test'}})}
+Object.assign(ACT,{
+ 'notif-on':async()=>{if(S.push==='unsupported'||!S.sb)return;
+  try{const p=await Notification.requestPermission();
+   if(p!=='granted'){S.push=p==='denied'?'denied':'off';render();toast('Senza il permesso non posso mandarti le notifiche.');return}
+   const reg=await swReady();let sub=await reg.pushManager.getSubscription();
+   if(!sub)sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:u8(VAPID)});
+   await saveSub(sub);S.push='on';render();toast('✓ Notifiche attive. Ti mando una prova.');testPush().catch(()=>{})}
+  catch(e){console.warn(e);toast('Non sono riuscito ad attivare le notifiche: riprova tra poco.')}},
+ 'notif-test':()=>{testPush().then(r=>{const d=r&&r.data;toast(d&&d.n?'Prova mandata: arriva tra un attimo.':'Questo telefono non risulta iscritto: riattiva le notifiche.')}).catch(()=>toast('Non sono riuscito a mandare la prova.'))},
+ 'notif-off':async()=>{try{const reg=await swReady();const sub=await reg.pushManager.getSubscription();if(sub){await S.sb.from('push').delete().eq('endpoint',sub.endpoint);await sub.unsubscribe()}}catch(e){}S.push='off';render();toast('Notifiche disattivate su questo telefono.')},
+ 'notif-skip':()=>{S.notifSkip=true;try{localStorage.setItem('pippi-notif-skip','1')}catch(e){}render()}
+});
 
 boot();
 }

@@ -1,7 +1,7 @@
 // Service worker di Pippi: rende l'app installabile e utilizzabile anche senza rete.
 // Quando cambi un file dell'app, cambia anche VERSION: così i telefoni ricevono
 // l'avviso "È pronta una nuova versione di Pippi".
-const VERSION = 'pippi-2026-11-28-2';
+const VERSION = 'pippi-2026-12-01-1';
 const SHELL = ['./', './index.html', './config.js', './db.js', './vendor/supabase.js', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png'];
 const FONTS = 'pippi-fonts';
@@ -39,4 +39,29 @@ self.addEventListener('fetch', e => {
     return;
   }
   e.respondWith(caches.match(req, { ignoreSearch: true }).then(r => r || fetch(req)));
+});
+
+// Notifiche: inviti, risposte e cambi di orario.
+self.addEventListener('push', e => {
+  let d = {};
+  try { d = e.data ? e.data.json() : {}; } catch (_) { d = { body: e.data ? e.data.text() : '' }; }
+  e.waitUntil(self.registration.showNotification(d.title || 'Pippi', {
+    body: d.body || '',
+    icon: 'icons/icon-192.png',
+    badge: 'icons/icon-192.png',
+    tag: d.tag || 'pippi',
+    renotify: true,
+    data: { url: d.url || '' },
+  }));
+});
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  const target = new URL('./' + ((e.notification.data && e.notification.data.url) || ''), self.registration.scope).href;
+  e.waitUntil((async () => {
+    const list = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+    for (const c of list) {
+      if (c.url.startsWith(self.registration.scope)) { await c.focus(); try { await c.navigate(target); } catch (_) {} return; }
+    }
+    await self.clients.openWindow(target);
+  })());
 });
