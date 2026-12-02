@@ -210,6 +210,42 @@ body.login .ib,body.login .who{display:none}
 .login-card .lg{width:84px;height:84px}
 .login-card form{display:grid;gap:10px;width:100%}
 .code{font:800 28px var(--fd);letter-spacing:.3em;text-align:center}
+.fgrid3{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:10px}
+@media(max-width:420px){.fgrid3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.fgrid3>:first-child{grid-column:1/-1}}
+.dayc{padding-bottom:14px}
+.dgh{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.dgh .dgt{flex:1;display:grid;line-height:1.2;min-width:0}
+.dgh .dgt b{font:800 24px var(--fd)}
+.dgh .dgt span{color:var(--soft);font-size:14px}
+.ib.sm{width:40px;height:40px;background:color-mix(in srgb,var(--ink) 8%,var(--card));font:700 22px/1 var(--fd);flex:none}
+.btn.sm{min-height:40px;padding:6px 12px}
+.dga{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.dgc{display:inline-flex;align-items:center;gap:4px;border-radius:10px;padding:2px 10px 2px 4px;background:color-mix(in srgb,var(--mc) 16%,var(--card));border-left:4px solid var(--mc);font-size:14px;max-width:100%}
+.dgc button:not(.ck){border:0;background:none;font:600 14px/1.25 inherit;color:var(--ink);cursor:pointer;padding:6px 0;text-align:left}
+.dgc small{color:var(--soft);font-weight:600}
+.dgc.done button:not(.ck){text-decoration:line-through;opacity:.6}
+.dgc.late{--mc:var(--terra)!important}
+.dgc.trip{--mc:var(--leccio);border:0;border-left:4px solid var(--mc);cursor:pointer;font:700 14px inherit;padding:8px 12px;color:var(--ink)}
+.dg{position:relative;height:440px;overflow-y:auto;border-radius:12px;border:1px solid var(--line);background:var(--card);--gl:54px;overscroll-behavior:contain;scrollbar-width:thin}
+@media(min-width:900px){.dg{height:580px}}
+.dgi{position:relative}
+.dgl{position:absolute;left:0;right:0;border-top:1px solid var(--line);pointer-events:none}
+.dgl span{position:absolute;left:6px;top:-9px;font-size:12px;font-weight:700;color:var(--soft);background:var(--card);padding:0 4px;font-variant-numeric:tabular-nums}
+.dgl:first-child span{top:3px}
+.dgs{position:absolute;left:var(--gl);right:0;border:0;background:transparent;cursor:pointer;padding:0;z-index:1;border-radius:6px}
+.dgs:hover{background:color-mix(in srgb,var(--sky) 9%,transparent)}
+.dgs:active{background:color-mix(in srgb,var(--sky) 22%,transparent)}
+.dge{position:absolute;z-index:2;border:0;border-left:4px solid var(--mc);border-radius:8px;background:color-mix(in srgb,var(--mc) 22%,var(--card));color:var(--ink);text-align:left;padding:4px 8px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;gap:1px;font:inherit;box-shadow:0 1px 2px #0002;transition:filter .15s}
+.dge:hover{filter:brightness(.97)}
+.dge b{font:700 14px/1.2 var(--fd);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dge small{font-size:12px;color:var(--soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.dge.short{flex-direction:row;align-items:center;gap:6px;padding:0 8px}
+.dge.inv{box-shadow:inset 0 0 0 2px var(--quartz)}
+.dge.done{opacity:.55}.dge.done b{text-decoration:line-through}
+.dgn{position:absolute;left:calc(var(--gl) - 4px);right:0;height:2px;background:var(--quartz);z-index:3;pointer-events:none}
+.dgn::before{content:'';position:absolute;left:-5px;top:-4px;width:10px;height:10px;border-radius:50%;background:var(--quartz)}
+@media(max-width:380px){#who{display:none}}
+#toast{width:max-content;max-width:min(calc(100% - 32px),520px)}
 .evt{font:800 15px var(--fd);color:var(--sky);min-width:44px}
 .rsv{display:flex;gap:6px;flex:none}
 .pill.yes{background:var(--leccio);color:var(--onleccio);border-color:var(--leccio)}
@@ -298,6 +334,7 @@ div.invt{cursor:default}
 <header class="top">
   <div class="logo"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><clipPath id="lh"><path d="M22 43C10 35 4 28 4 20.5 4 14.5 8.5 10.5 13.5 10.5 17 10.5 20 12.5 22 15.5 24 12.5 27 10.5 30.5 10.5 35.5 10.5 40 14.5 40 20.5 40 28 34 35 22 43Z"/></clipPath></defs><g clip-path="url(#lh)"><path d="M0 8H14L18 24 0 22Z" fill="#fce3e9"/><path d="M30 8H44V22L26 24Z" fill="#f4bfcc"/><path d="M14 8 22 15.5 30 8 26 24H18Z" fill="#fff4f6"/><path d="M0 22 18 24 22 46Z" fill="#e79bae"/><path d="M44 22 26 24 22 46Z" fill="#efafbf"/><path d="M18 24H26L22 46Z" fill="#f9d6de"/></g><path d="M22 43C10 35 4 28 4 20.5 4 14.5 8.5 10.5 13.5 10.5 17 10.5 20 12.5 22 15.5 24 12.5 27 10.5 30.5 10.5 35.5 10.5 40 14.5 40 20.5 40 28 34 35 22 43Z" fill="none" stroke="#b9637c" stroke-width="1.3"/><path d="M10 15.5l1 2.2 2.2 1-2.2 1-1 2.2-1-2.2-2.2-1 2.2-1z" fill="#fff"/><g transform="translate(32 12) rotate(-15) scale(.8)"><circle cx="-17" cy="8" r="1.1" fill="#d6e8fb"/><circle cx="-20" cy="5.5" r=".8" fill="#d6e8fb"/><path d="M-3 1.6C-6 5-9.5 6.2-12.5 6.2-9.5 4.2-7 2.4-6 1.2Z" fill="#cfe3f7" stroke="#2f5d8c" stroke-width=".8" stroke-linejoin="round"/><path d="M-9 0L-14 -4.5-12.4 .2-15.5 5.5Z" fill="#3f6f9e" stroke="#2f5d8c" stroke-width=".8" stroke-linejoin="round"/><path d="M-10 0C-6 -3.4 4 -3.6 10 0 4 3-6 3-10 0Z" fill="#a9c9ea" stroke="#2f5d8c" stroke-width=".9"/><path d="M-8.5 -1C-3 -3 3.5 -3 9 -.6" fill="none" stroke="#3f6f9e" stroke-width="1.3" stroke-linecap="round"/><path d="M3 -1.4C0 -8-6 -11.5-12.5 -11.5-7.5 -8.2-3.6 -4.2-2.4 -1Z" fill="#e3effc" stroke="#2f5d8c" stroke-width=".8" stroke-linejoin="round"/><path d="M0 -2.2-8 -9M-2 -1.8-10 -7.4" stroke="#7aa3cc" stroke-width=".5"/><circle cx="7" cy="-.5" r=".95" fill="#1d2f42"/></g></svg>Pippi</div>
   <div class="who" id="who"></div>
+  <button class="ib" data-act="write-here" aria-label="Scrivi un bigliettino e nascondilo qui" title="Scrivi un bigliettino e nascondilo qui"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="5.5" width="18" height="13" rx="2.2"/><path d="m3.6 6.6 8.4 6.4 8.4-6.4"/></svg></button>
   <button class="ib" data-act="search" aria-label="Cerca in Pippi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg></button>
   <button class="ib" data-act="settings" aria-label="Impostazioni e condivisione"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
 </header>
@@ -432,7 +469,7 @@ function paint(el,html){const keep={};el.querySelectorAll('input[id],textarea[id
  if(fid){const i=document.getElementById(fid);if(i&&el.contains(i)){i.focus({preventScroll:true});try{if(s1!=null)i.setSelectionRange(s1,s2)}catch(e){}}}
  el.scrollTop=st}
 let raf=0;function schedule(){if(!raf)raf=requestAnimationFrame(()=>{raf=0;render()})}
-function go(r){S.route=r;S.room=null;S.trip=null;S.dream=null;S.page=null;S.wine=null;S.idea=null;S.calSel=null;if(location.hash!=='#'+r)history.replaceState(null,'','#'+r);render();window.scrollTo(0,0);const t=$('.tab[aria-current]');if(t)t.scrollIntoView({inline:'nearest',block:'nearest'})}
+function go(r){S.dgTop=null;S.hday=null;S.route=r;S.room=null;S.trip=null;S.dream=null;S.page=null;S.wine=null;S.idea=null;S.calSel=null;if(location.hash!=='#'+r)history.replaceState(null,'','#'+r);render();window.scrollTo(0,0);const t=$('.tab[aria-current]');if(t)t.scrollIntoView({inline:'nearest',block:'nearest'})}
 
 function render(){
  if(S.needLogin||S.notAllowed){document.body.classList.add('login');$('#tabs').innerHTML='';$('#who').innerHTML='';paint($('#view'),loginHTML());renderSheet();return}
@@ -448,6 +485,7 @@ function render(){
  if(S.ro&&!S.demo)pre+='<div class="banner">Puoi guardare ma non modificare: questa email non è tra quelle ammesse.</div>';
  const v=VIEWS[S.route]||VIEWS.home;
  paint($('#view'),pre+(S.loaded?v():'<p class="empty">Sto aprendo il quaderno…</p>'));
+ const dg=$('#dg');if(dg){const k=S.hday||today();if(S.dgKey!==k){S.dgKey=k;S.dgTop=null}dg.scrollTop=S.dgTop!=null?S.dgTop:dgStart();dg.onscroll=()=>{S.dgTop=dg.scrollTop}}
  renderSheet();
  if(S.loaded)checkNotes();
  flashNow();
@@ -522,7 +560,7 @@ const WDN={'domenica':0,'lunedì':1,'lunedi':1,'martedì':2,'martedi':2,'mercole
 const MON={gennaio:1,gen:1,febbraio:2,feb:2,marzo:3,mar:3,aprile:4,apr:4,maggio:5,mag:5,giugno:6,giu:6,luglio:7,lug:7,agosto:8,ago:8,settembre:9,set:9,sett:9,ottobre:10,ott:10,novembre:11,nov:11,dicembre:12,dic:12};
 const NUMW={un:1,una:1,uno:1,due:2,tre:3,quattro:4,cinque:5,sei:6,sette:7,otto:8,nove:9,dieci:10,quindici:15};
 function parseQuick(text,base){
- const src=String(text||'');const low=src.toLowerCase();const cut=[];let due='',time='';
+ const src=String(text||'');const low=src.toLowerCase();const cut=[];let due='',time='',end='';
  const b=base?new Date(base+'T12:00'):new Date();b.setHours(12,0,0,0);
  const addD=n=>{const d=new Date(b);d.setDate(d.getDate()+n);return iso(d)};
  const UB='(?:(?<![\\p{L}\\d])(?=[\\p{L}\\d])|(?<=[\\p{L}\\d])(?![\\p{L}\\d]))';
@@ -531,7 +569,9 @@ function parseQuick(text,base){
  const fixH=(h,q,mi)=>{q=q||'';if(/sera|pomeriggio|notte/.test(q))return h<12?h+12:h;if(/mattin/.test(q))return h===12?0:h;if(eve&&h<12)return h+12;if(!morn&&!mi&&h>=1&&h<=7)return h+12;return h};
  const setT=(h,mi)=>{if(h>23||mi>59)return false;time=z(h)+':'+z(mi)};
  // ore
- take(/\b(?:alle|all['’]|ore|h|dalle|verso le)\s*(\d{1,2})(?:[:.](\d{2}))?(\s+(?:di\s+|del\s+|della\s+)?(?:mattina|mattino|sera|pomeriggio|notte))?\b/g,m=>setT(fixH(+m[1],m[3],m[2]),+(m[2]||0)))
+ take(/\b(?:dalle|tra le|fra le)\s*(\d{1,2})(?:[:.](\d{2}))?\s*(?:alle|a|e le|-|–)\s*(\d{1,2})(?:[:.](\d{2}))?(\s+(?:di\s+|del\s+)?(?:mattina|mattino|sera|pomeriggio|notte))?\b/g,m=>{const h1=fixH(+m[1],m[5],m[2]);let h2=fixH(+m[3],m[5],m[4]);if(h2<h1&&h2<12)h2+=12;if(h2>23||+(m[4]||0)>59||setT(h1,+(m[2]||0))===false)return false;end=z(h2)+':'+z(+(m[4]||0))})
+ ||take(/\b(\d{1,2})[:.](\d{2})\s*[-–]\s*(\d{1,2})[:.](\d{2})\b/g,m=>{const h1=+m[1],h2=+m[3];if(h2>23||+m[4]>59||setT(h1,+m[2])===false)return false;end=z(h2)+':'+m[4]})
+ ||take(/\b(?:alle|all['’]|ore|h|dalle|verso le)\s*(\d{1,2})(?:[:.](\d{2}))?(\s+(?:di\s+|del\s+|della\s+)?(?:mattina|mattino|sera|pomeriggio|notte))?\b/g,m=>setT(fixH(+m[1],m[3],m[2]),+(m[2]||0)))
  ||take(/\b(\d{1,2})[:.](\d{2})\b/g,m=>setT(fixH(+m[1],'',m[2]),+m[2]))
  ||take(/\b(?:a\s+)?mezzogiorno\b/g,()=>setT(12,0))
  ||take(/\b(?:a\s+)?mezzanotte\b/g,()=>setT(0,0));
@@ -553,7 +593,7 @@ function parseQuick(text,base){
  const lead=/^(?:il|lo|la|alle|alla|a|ad|per|di|da|e|ed|,|-|–|·)\s+/i,trail=/\s+(?:il|lo|la|alle|alla|a|ad|per|di|da|e|ed|ore|,|-|–|·)$/i;
  for(let i=0;i<4;i++){t=t.replace(lead,'').replace(trail,'').replace(/[\s,;:–-]+$/,'').replace(/^[\s,;:–-]+/,'')}
  if(t)t=t.charAt(0).toUpperCase()+t.slice(1);
- return {title:t,due,time,hasDate:!!due,hasTime:!!time}}
+ return {title:t,due,time,end,hasDate:!!due,hasTime:!!time}}
 const GGS=['dom','lun','mar','mer','gio','ven','sab'];
 function whenLabel(due,time){if(!due&&!time)return '';const n=due?daysTo(due):null;
  const d=!due?'':n===0?'oggi':n===1?'domani':n===2?'dopodomani':GGS[new Date(due+'T12:00').getDay()]+' '+fmtD(due);
@@ -572,6 +612,9 @@ const hideOpts=()=>[['now','Appena apre l’app'],...SECS.map(s=>['sec:'+s[0],'P
 function evOn(d){const ev=[];for(const it of S.items.values()){
  if((it.kind==='rem'||it.kind==='todo')&&it.due===d)ev.push(it);
  else if(it.kind==='trip'&&it.from&&it.from<=d&&(it.to||it.from)>=d)ev.push(it);}return ev}
+const tmin=t=>{const p=String(t||'').split(':').map(Number);return (p[0]||0)*60+(p[1]||0)};
+const tfmt=m=>{m=Math.max(0,Math.min(m,24*60-1));return z(Math.floor(m/60))+':'+z(m%60)};
+const evDef=w=>(w==='agenda'&&S.calSel)||(w==='home'&&S.hday)||today();
 const evSort=(a,b)=>String(a.due||'').localeCompare(String(b.due||''))||String(a.time||'').localeCompare(String(b.time||''));
 function invInfo(it){if(!it.inv)return {s:'',r:''};const o=it.inv===S.me?it.by:it.inv;const n=esc(nameOf(o));
  if(it.inv===S.me){if(!it.rsvp)return {s:'invito di '+nameOf(o),r:`<span class="rsv"><button class="pill yes" data-act="rsvp" data-id="${it.id}" data-v="si">Ci sto</button><button class="pill" data-act="rsvp" data-id="${it.id}" data-v="no">No</button></span>`};
@@ -579,14 +622,39 @@ function invInfo(it){if(!it.inv)return {s:'',r:''};const o=it.inv===S.me?it.by:i
  return {s:'',r:`<span class="st" style="--c:var(${it.rsvp==='si'?'--leccio':it.rsvp==='no'?'--terra':'--ocra'})">${n}: ${it.rsvp==='si'?'ci sta':it.rsvp==='no'?'non può':'in attesa'}</span>`}}
 function evRow(it,showDate){if(it.kind==='trip')return `<li class="row"><span class="st" style="--c:var(--lilac)">Viaggio</span><button class="rt" data-act="trip" data-id="${it.id}"><span class="t">${esc(it.title)}</span><span class="s">${esc(it.place||'')}</span></button></li>`;
  const t=today(),late=it.due&&it.due<t&&!it.done;const iv=invInfo(it);
- const sub=[showDate&&it.due?whenLabel(it.due,''):'',late&&!showDate?'era per '+fmtD(it.due):'',it.place,it.kind==='todo'?(it.room?'da fare in '+roomName(it.room).toLowerCase():'da fare'):'',iv.s,it.note?firstLine(it.note).slice(0,70):''].filter(Boolean).join(' · ');
+ const sub=[showDate&&it.due?whenLabel(it.due,''):'',late&&!showDate?'era per '+fmtD(it.due):'',it.end&&it.time?'fino alle '+it.end:'',it.place,it.kind==='todo'?(it.room?'da fare in '+roomName(it.room).toLowerCase():'da fare'):'',iv.s,it.note?firstLine(it.note).slice(0,70):''].filter(Boolean).join(' · ');
  return row(it,esc(sub),ck(it)+(it.time?`<span class="evt">${esc(it.time)}</span>`:''),iv.r)}
+const PH=52;
+function dayLayout(evs){const xs=evs.map(e=>{const s=tmin(e.time);let en=e.end?tmin(e.end):s+60;if(en<=s)en=s+60;return {e,s,en:Math.min(en,24*60)}}).sort((a,b)=>a.s-b.s||b.en-a.en);
+ const out=[];let cl=[],cend=-1;
+ const flush=()=>{const cols=[];for(const x of cl){let c=cols.findIndex(en=>en<=x.s);if(c<0){c=cols.length;cols.push(0)}cols[c]=x.en;x.c=c}for(const x of cl)x.n=cols.length;out.push(...cl);cl=[]};
+ for(const x of xs){if(cl.length&&x.s>=cend){flush();cend=-1}cl.push(x);cend=Math.max(cend,x.en)}if(cl.length)flush();return out}
+function dgStart(){const d=S.hday||today();if(d===today()){const n=new Date();return Math.max(0,n.getHours()-1)*PH}
+ const ts=evOn(d).filter(e=>e.kind==='rem'&&e.time).map(e=>tmin(e.time));return (ts.length?Math.max(0,Math.floor(Math.min(...ts)/60)-1):8)*PH}
+function dayCard(){const d=S.hday||today();const t=today();const isT=d===t;const n=daysTo(d);
+ const evs=evOn(d);const timed=evs.filter(e=>e.kind==='rem'&&e.time);
+ const late=isT?[...all('rem'),...all('todo')].filter(i=>!i.done&&i.due&&i.due<t).sort(evSort):[];
+ const allday=[...late,...evs.filter(e=>e.kind==='trip'||!(e.kind==='rem'&&e.time))];
+ const col=u=>(S.members[u]&&S.members[u].color)||'var(--sky)';
+ const dt=new Date(d+'T12:00');const wd=dt.toLocaleDateString('it-IT',{weekday:'long'});
+ const lab=isT?'Oggi':n===1?'Domani':n===-1?'Ieri':wd.charAt(0).toUpperCase()+wd.slice(1);
+ const sub=(isT||n===1||n===-1?wd+' ':'')+dt.toLocaleDateString('it-IT',{day:'numeric',month:'long'});
+ const head=`<div class="dgh"><button class="ib sm" data-act="hday" data-n="-1" aria-label="Giorno prima">‹</button><div class="dgt"><b>${esc(lab)}</b><span>${esc(sub)}</span></div>${isT?'':'<button class="btn ghost sm" data-act="hday" data-n="0">Oggi</button>'}<button class="ib sm" data-act="hday" data-n="1" aria-label="Giorno dopo">›</button></div>`;
+ const ad=allday.length?`<div class="dga">${allday.map(e=>e.kind==='trip'?`<button class="dgc trip" data-act="trip" data-id="${e.id}">Viaggio: ${esc(e.title)}</button>`:`<span class="dgc ${e.done?'done':''} ${e.due<d?'late':''}" style="--mc:${col(e.by)}">${ck(e)}<button data-act="open" data-id="${e.id}">${esc(e.title)}${e.due<d?' <small>era per '+esc(fmtD(e.due))+'</small>':e.kind==='todo'?' <small>da fare</small>':' <small>tutto il giorno</small>'}</button></span>`).join('')}</div>`:'';
+ let g='';for(let h=0;h<24;h++)g+=`<div class="dgl" style="top:${h*PH}px"><span>${z(h)}:00</span></div>`;
+ for(let m=0;m<24*60;m+=30)g+=`<button class="dgs" data-act="slot" data-t="${tfmt(m)}" style="top:${m/60*PH}px;height:${PH/2}px" aria-label="Nuovo impegno alle ${tfmt(m)}" tabindex="-1"></button>`;
+ for(const x of dayLayout(timed)){const e=x.e;const top=x.s/60*PH,hh=Math.max((x.en-x.s)/60*PH-2,24);
+  const iv=e.inv?(e.inv===S.me?(e.rsvp==='si'?' · ci sei':e.rsvp==='no'?' · non puoi':' · ti invita'):' · '+nameOf(e.inv)+(e.rsvp==='si'?' ci sta':e.rsvp==='no'?' non può':' non ha risposto')):'';
+  g+=`<button class="dge ${e.done?'done':''} ${e.inv?'inv':''} ${hh<44?'short':''}" data-act="open" data-id="${e.id}" id="r-${e.id}" style="top:${top+1}px;height:${hh}px;left:calc(var(--gl) + (100% - var(--gl) - 4px) * ${x.c} / ${x.n});width:calc((100% - var(--gl) - 4px) / ${x.n} - 3px);--mc:${col(e.by)}"><b>${esc(e.title)}</b><small>${esc(e.time+(e.end?'–'+e.end:''))}${e.place?' · '+esc(e.place):''}${esc(iv)}</small></button>`}
+ if(isT){const nw=new Date();g+=`<div class="dgn" style="top:${(nw.getHours()*60+nw.getMinutes())/60*PH}px" aria-hidden="true"></div>`}
+ return `<div class="card dayc">${head}${quickEv('home')}${ad}<div class="dg" id="dg"><div class="dgi" style="height:${24*PH}px">${g}</div></div>
+ <p class="muted small" style="margin-top:8px">Tocca un orario libero per fissare un impegno. ${timed.length?'':'Per ora la giornata è libera.'}</p><div class="row2" style="margin-top:8px"><button class="btn ghost" data-act="go" data-r="agenda">Apri l’agenda</button></div></div>`}
 const myInvites=()=>all('rem').filter(i=>i.inv===S.me&&!i.rsvp&&!i.done&&(!i.due||i.due>=today())).sort(evSort);
 function invitesCard(list){return `<div class="card invc"><h3>${list.length===1?'Un invito per te':'Inviti per te'}</h3><ul class="list">${list.map(i=>`<li class="row" id="iv-${i.id}"><button class="rt" data-act="open" data-id="${i.id}"><span class="s">${esc(nameOf(i.by))} ti invita</span><span class="t">${esc(i.title)}</span><span class="s">${esc([whenLabel(i.due,i.time),i.place].filter(Boolean).join(' · '))}</span></button><span class="rsv"><button class="btn sun" data-act="rsvp" data-id="${i.id}" data-v="si">Ci sto</button><button class="btn ghost" data-act="rsvp" data-id="${i.id}" data-v="no">Non posso</button></span></li>`).join('')}</ul></div>`}
 function qprevHTML(w){const v=String(S.evq[w]||'').trim();const o=other();
  if(!v)return `<span class="muted small">Scrivi data e ora come le diresti: «domani alle 9», «sabato alle 20», «il 12».</span>`;
- const p=parseQuick(v,today());const d=p.due||(w==='agenda'&&S.calSel)||today();
- return `<span class="qp"><b>${esc(p.title||v)}</b><span>${esc(whenLabel(d,p.time)+(p.time?'':' · senza ora'))}</span></span>${o?`<button type="button" class="pill ${S.evqInv?'on':''}" data-act="evq-inv" aria-pressed="${!!S.evqInv}">${S.evqInv?'✓ ':''}Invita ${esc(nameOf(o))}</button>`:''}<button type="button" class="xb" data-act="ev-more" data-w="${w}">altri dettagli</button>`}
+ const p=parseQuick(v,today());const d=p.due||evDef(w);
+ return `<span class="qp"><b>${esc(p.title||v)}</b><span>${esc(whenLabel(d,p.time)+(p.end?'–'+p.end:'')+(p.time?'':' · senza ora'))}</span></span>${o?`<button type="button" class="pill ${S.evqInv?'on':''}" data-act="evq-inv" aria-pressed="${!!S.evqInv}">${S.evqInv?'✓ ':''}Invita ${esc(nameOf(o))}</button>`:''}<button type="button" class="xb" data-act="ev-more" data-w="${w}">altri dettagli</button>`}
 function quickEv(w){return `<form class="add qev" data-form="ev-quick" data-w="${w}"><input id="evq-${w}" data-evq="${w}" placeholder="es. cena da Robi venerdì alle 20" autocomplete="off" enterkeyhint="done" aria-label="Nuovo evento, scritto a parole"><button class="btn quartz">Aggiungi</button></form><div class="qprev" id="evqp-${w}">${qprevHTML(w)}</div>`}
 function afterInvite(inv){if(!inv)return;if(S.push==='off')toast('✓ Invito mandato a '+nameOf(inv)+'. Vuoi una notifica quando risponde?','Attiva',()=>ACT['notif-on']());else toast('✓ Invito mandato a '+nameOf(inv)+'.')}
 function evNewSheet(){const d=S.evd||(S.evd={title:'',due:today(),time:'',place:'',note:'',inv:false});const o=other();
@@ -594,7 +662,7 @@ function evNewSheet(){const d=S.evd||(S.evd={title:'',due:today(),time:'',place:
  <form data-form="evnew" style="display:grid;gap:12px">
   <label class="fl"><span>Cosa</span><input id="ev-title" data-ed="title" value="${esc(d.title)}" placeholder="es. cena da Robi venerdì alle 20" autocomplete="off" autofocus style="font:700 20px var(--fd)"></label>
   <div class="row2">${[[0,'Oggi'],[1,'Domani'],[2,'Dopodomani']].map(([n,l])=>{const v=iso(new Date(Date.now()+n*864e5));return `<button type="button" class="pill ${d.due===v?'on':''}" data-act="ed-day" data-d="${v}" aria-pressed="${d.due===v}">${l}</button>`}).join('')}</div>
-  <div class="fgrid"><label class="fl"><span>Giorno</span><input id="ev-due" type="date" data-ed="due" value="${esc(d.due)}"></label><label class="fl"><span>Ora (facoltativa)</span><input id="ev-time" type="time" data-ed="time" value="${esc(d.time)}"></label></div>
+  <div class="fgrid3"><label class="fl"><span>Giorno</span><input id="ev-due" type="date" data-ed="due" value="${esc(d.due)}"></label><label class="fl"><span>Dalle</span><input id="ev-time" type="time" data-ed="time" value="${esc(d.time)}"></label><label class="fl"><span>Alle</span><input id="ev-end" type="time" data-ed="end" value="${esc(d.end||'')}"></label></div>
   <label class="fl"><span>Dove (facoltativo)</span><input id="ev-place" data-ed="place" value="${esc(d.place)}" autocomplete="off" placeholder="es. da Robi, a Cagliari"></label>
   <label class="fl"><span>Note (facoltative)</span><textarea id="ev-note" data-ed="note" placeholder="Cosa portare, chi c’è, un link…">${esc(d.note)}</textarea></label>
   ${o?`<button type="button" class="invt ${d.inv?'on':''}" data-act="ed-inv" aria-pressed="${!!d.inv}"><span class="ck ${d.inv?'on':''}" aria-hidden="true"></span><span><b>Invita ${esc(nameOf(o))}</b><br><span class="muted small">Riceve una notifica e può rispondere «ci sto» o «non posso».</span></span></button>`:''}
@@ -633,8 +701,6 @@ function shopCard(){const tu=turn(),ot=other();const others=ROOMS.filter(r=>r.id
 const VIEWS={};
 VIEWS.home=()=>{
  const sal=S.greet;const t=today();
- const due=[...all('rem'),...all('todo')].filter(i=>!i.done&&i.due&&i.due<=t).sort(evSort);
- const soon=all('rem').filter(i=>!i.done&&i.due&&i.due>t).sort(evSort).slice(0,4);
  const trips=all('trip').filter(x=>x.from&&x.from>=t&&x.status!=='fatto').sort((a,b)=>a.from<b.from?-1:1);const nx=trips[0];
  const wait=all('note').filter(n=>!n.found&&n.by!==S.me);const avail=wait.filter(n=>!n.openAt||n.openAt<=t).length;const caps=wait.filter(n=>n.openAt&&n.openAt>t).sort((a,b)=>a.openAt<b.openAt?-1:1);
  const md=t.slice(5);const ago=[...all('mem').filter(m=>m.date&&m.date.slice(5)===md&&m.date<t),...all('trip').filter(x=>x.status==='fatto'&&x.from&&x.from.slice(5)===md&&x.from<t)];
@@ -643,39 +709,32 @@ VIEWS.home=()=>{
  <div class="cols"><div class="stack">
   <div class="hero">${S.meta.photo?`<img src="${photoUrl(S.meta.photo)}" alt="La vostra foto">`:heroArt()}<div class="cap">${(S.meta.caption||!S.meta.photo)?`<span>${esc(S.meta.caption||'Scegliete una vostra foto')}</span>`:'<i></i>'}<button class="btn ghost" data-act="photo-home" style="background:var(--card)">${S.meta.photo?'Cambia foto':'Aggiungi foto'}</button></div></div>
   ${invs.length?invitesCard(invs):''}
-  <div class="card"><h3>Oggi <span class="n">${due.length?due.length+' in programma':''}</span></h3>${quickEv('home')}${ul(due.map(i=>evRow(i,false)),'Niente in programma oggi.')}${soon.length?'<p class="day">Nei prossimi giorni</p>'+ul(soon.map(i=>evRow(i,true)),''):''}<div class="row2" style="margin-top:8px"><button class="btn ghost" data-act="go" data-r="agenda">Apri l’agenda</button></div></div>
+  ${dayCard()}
   ${shopCard()}
  </div><div class="stack">
-  ${notifHTML('home')}
   ${S.installEvt?`<div class="card" style="display:grid;gap:8px"><h3>Pippi sul telefono</h3><p class="muted small">Installala: icona sulla schermata Home, a tutto schermo, funziona anche senza rete.</p><div class="row2"><button class="btn quartz" data-act="install">Installa Pippi</button></div></div>`:''}
-  <div class="card"><h3>Mi manchi</h3><p class="muted small" style="margin-bottom:10px">Un tocco e ${esc(other()?nameOf(other()):'l’altra persona')} lo trova appena apre Pippi.</p><div class="miss">${MISS.map((m,i)=>`<button class="btn" data-act="miss" data-i="${i}">${HEART}${esc(m)}</button>`).join('')}</div></div>
-  <div class="card"><h3>Bigliettini</h3>${avail?`<p class="big">${avail}</p><p>${avail===1?'bigliettino nascosto per te. Cercalo in giro per l’app.':'bigliettini nascosti per te. Cercali in giro per l’app.'}</p>`:'<p class="muted">Per ora nessun bigliettino nascosto per te.</p>'}${caps.length?`<p class="small" style="margin-top:6px">Una capsula del tempo si apre il ${esc(fmtD(caps[0].openAt))}.</p>`:''}<div class="row2" style="margin-top:10px"><button class="btn sun" data-act="write-note">Nascondi un bigliettino</button></div></div>
+  <div class="card"><h3>Bigliettini</h3>${avail?`<p class="big">${avail}</p><p>${avail===1?'bigliettino nascosto per te. Cercalo in giro per l’app.':'bigliettini nascosti per te. Cercali in giro per l’app.'}</p>`:'<p class="muted">Per ora nessun bigliettino nascosto per te.</p>'}${caps.length?`<p class="small" style="margin-top:6px">Una capsula del tempo si apre il ${esc(fmtD(caps[0].openAt))}.</p>`:''}<div class="row2" style="margin-top:10px"><button class="btn sun" data-act="write-note">Scrivi un bigliettino</button></div><p class="muted small" style="margin-top:10px">Scegli tu dove nasconderlo: in una stanza, in un viaggio, dentro una pagina. Da qualunque pagina basta toccare la busta in alto.</p></div>
+  ${notifHTML('home')}
   ${nx?`<div class="card"><h3>Prossimo viaggio</h3><p class="big">${daysTo(nx.from)===0?'Si parte!':esc(rel(daysTo(nx.from)))}</p><p><b>${esc(nx.title)}</b>${nx.place?' · '+esc(nx.place):''}</p><div class="row2" style="margin-top:10px"><button class="btn ghost" data-act="trip" data-id="${nx.id}">Apri il viaggio</button></div></div>`:''}
   ${ago.length?`<div class="card"><h3>Un anno fa oggi</h3>${ago.map(m=>{const ph=m.kind==='mem'?memPreview(m).ph:m.cover;return `<p><button class="xb" style="padding:0;color:inherit;font-weight:800" data-act="${m.kind==='mem'?'mem':'trip'}" data-id="${m.id}">${esc(titleOf(m))}</button> <span class="muted">${esc(fmtD(m.date||m.from))}</span></p>${ph?`<img class="thumb" src="${photoUrl(ph)}" alt="">`:''}`}).join('')}</div>`:''}
  </div></div>`};
 
 VIEWS.casa=()=>{
  if(S.room)return roomView();
- const fq=S.find.trim().toLowerCase();const hits=fq?[...all('where'),...all('pantry'),...all('bag')].filter(i=>(i.title+' '+(i.spot||'')).toLowerCase().includes(fq)):[];
- return `<div class="head"><h1>La casa</h1><p class="lead">Tocca una stanza: dentro c’è la sua spesa, le cose da fare e dove stanno le cose. I numeri marroni sono le cose da comprare, quelli blu le cose da fare.</p></div>
+ return `<div class="head"><h1>La casa</h1><p class="lead">Tocca una stanza: dentro ci sono la sua spesa e le cose da fare. I numeri marroni sono le cose da comprare, quelli blu le cose da fare.</p></div>
  <div class="cols"><div class="card" style="padding:10px">${planSVG()}</div><div class="stack">
-  <div class="card"><h3>Dov’è…?</h3><input id="find" data-ch="find" placeholder="es. trapano, caricabatterie, passaporti" value="${esc(S.find)}" aria-label="Cerca dove sta una cosa" autocomplete="off">
-  ${fq?ul(hits.map(i=>row(i,esc([i.kind==='pantry'?(PSPOT.find(p=>p[0]===i.spot)||['',''])[1]:i.spot,roomName(i.room||(i.kind==='bag'?'giro':i.kind==='pantry'?'cucina':''))].filter(Boolean).join(' · ')))),'Non trovo niente con questo nome. Aggiungilo in «Dove sta» nella sua stanza.'):''}</div>
   <div class="card"><h3>Stanze</h3><div class="chips">${ROOMS.map(r=>{const b=r.id==='giro'?all('bag').filter(i=>!i.done).length:shopIn(r.id).length,t=todoIn(r.id).length;return `<button class="chip" data-act="room" data-id="${r.id}">${esc(roomName(r.id))}${b?`<b>${b}</b>`:''}${t?`<b class="t">${t}</b>`:''}</button>`}).join('')}</div><p class="muted small" style="margin-top:10px">La piantina è di esempio: potete rinominare ogni stanza aprendola.</p></div>
   ${allShopCard()}
  </div></div>`};
 function allShopCard(){const gs=ROOMS.filter(r=>r.id!=='giro').map(r=>[r.id,all('shop').filter(i=>i.on&&roomOfShop(i)===r.id).sort((a,b)=>(a.done-b.done)||a.title.localeCompare(b.title,'it'))]).filter(x=>x[1].length);const done=all('shop').filter(i=>i.on&&i.done).length;
  return `<div class="card"><h3>Tutta la spesa <span class="n">${gs.reduce((a,g)=>a+g[1].filter(i=>!i.done).length,0)||''}</span></h3>${gs.length?gs.map(([rid,its])=>`<p class="day"><button class="xb" style="padding:0;color:inherit;font-weight:800" data-act="room" data-id="${rid}">${esc(roomName(rid))}</button></p>`+ul(its.map(i=>row(i,esc(i.qty||''),ck(i))),'')).join(''):'<p class="muted">Niente da comprare in nessuna stanza.</p>'}${done?`<div class="row2" style="margin-top:12px"><button class="btn sun" data-act="shop-done">Spesa fatta: ${done} ${done===1?'cosa presa':'cose prese'}</button></div>`:''}</div>`}
-function roomTabs(id){if(id==='giro')return [['bag','Da portare'],['where','Dove sta'],['todo','Da fare']];const t=[['shop','Spesa'],['todo','Da fare'],['where','Dove sta']];if(id==='cucina')t.splice(1,0,['pantry','Dispensa']);return t}
+function roomTabs(id){if(id==='giro')return [['bag','Da portare'],['todo','Da fare']];const t=[['shop','Spesa'],['todo','Da fare']];if(id==='cucina')t.splice(1,0,['pantry','Dispensa']);return t}
 function roomView(){const r=ROOMS.find(x=>x.id===S.room);if(!r){S.room=null;return VIEWS.casa()}
  const tabs=roomTabs(r.id);const tab=tabs.some(t=>t[0]===S.roomTab)?S.roomTab:tabs[0][0];const id=r.id;let list='',form='';
  if(tab==='shop'){list=shopBlock(id,'room');if(id==='cucina'){const tu=turn(),ot=other();form=`<p class="small" style="margin:0 0 10px">Tocca a <b>${tu===S.me?'te':esc(nameOf(tu))}</b>${ot?` · <button class="xb" data-act="turn" style="padding:0;text-decoration:underline">${tu===S.me?'passa a '+esc(nameOf(ot)):'vado io'}</button>`:''}</p>`}}
  else if(tab==='todo'){const its=all('todo').filter(i=>i.room===id).sort((a,b)=>(a.done-b.done)||byAt(a,b));
   form=`<form class="add" data-form="room-add" data-k="todo"><input id="ra-todo" placeholder="es. cambiare la lampadina" autocomplete="off" aria-label="Cosa fare"><input id="ra-due" type="date" aria-label="Entro quando" style="flex:0 1 170px"><button class="btn pri">Aggiungi</button></form>`;
   list=ul(its.map(i=>row(i,i.due?esc((i.done?'':'entro ')+fmtD(i.due)):'',ck(i))),'Niente da fare qui.')}
- else if(tab==='where'){const its=all('where').filter(i=>i.room===id).sort((a,b)=>a.title.localeCompare(b.title,'it'));
-  form=`<form class="add" data-form="room-add" data-k="where"><input id="ra-where" placeholder="Cosa (es. trapano)" autocomplete="off" aria-label="Cosa"><input id="ra-spot" placeholder="Dove (es. secondo cassetto)" autocomplete="off" aria-label="Dove sta"><button class="btn pri">Aggiungi</button></form>`;
-  list=ul(its.map(i=>row(i,esc(i.spot||''))),'Segnate qui dove mettete le cose, così non si cercano più.')}
  else if(tab==='pantry'){const its=all('pantry').sort((a,b)=>a.title.localeCompare(b.title,'it'));
   form=`<form class="add" data-form="room-add" data-k="pantry"><input id="ra-pantry" placeholder="es. pasta, uova, latte" autocomplete="off" aria-label="Cosa c’è in casa"><select id="ra-pspot" aria-label="Dove" style="flex:0 1 150px">${opts(PSPOT,'dispensa')}</select><button class="btn pri">Aggiungi</button></form>`;
   list=PSPOT.map(([k,n])=>{const g=its.filter(i=>(i.spot||'dispensa')===k);return g.length?`<p class="day">${n}</p>`+ul(g.map(i=>row(i,'',null,`<button class="pill ${i.state||'ok'}" data-act="pstate" data-id="${i.id}">${(PANTRY.find(p=>p[0]===(i.state||'ok'))||PANTRY[0])[1]}</button>`)),''):''}).join('')||'<p class="empty">Segnate cosa c’è in casa. Quando qualcosa sta finendo, tocca l’etichetta: finisce da solo nella spesa.</p>'}
@@ -928,7 +987,7 @@ function itemSheet(it){let f='';
  else if(it.kind==='where')f=`<div class="fgrid">${fl(it,'spot','Dove sta')}${fs(it,'room','Stanza',roomOpts())}</div>`;
  else if(it.kind==='pantry')f=`<div class="fgrid">${fs(it,'state','Com’è',PANTRY)}${fs(it,'spot','Dove',PSPOT)}</div>`;
  else if(it.kind==='bag')f=fc(it,'done','Preso');
- else if(it.kind==='rem')f=`<div class="fgrid">${fl(it,'due','Giorno','date')}${fl(it,'time','Ora','time')}</div>${fl(it,'place','Dove')}<label class="fl"><span>Note</span><textarea id="f-note" data-id="${it.id}" data-f="note" placeholder="Cosa portare, chi c’è, un link…">${esc(it.note||'')}</textarea></label>${invBlock(it)}${fc(it,'done','Fatto')}`;
+ else if(it.kind==='rem')f=`<div class="fgrid3">${fl(it,'due','Giorno','date')}${fl(it,'time','Dalle','time')}${fl(it,'end','Alle','time')}</div>${fl(it,'place','Dove')}<label class="fl"><span>Note</span><textarea id="f-note" data-id="${it.id}" data-f="note" placeholder="Cosa portare, chi c’è, un link…">${esc(it.note||'')}</textarea></label>${invBlock(it)}${fc(it,'done','Fatto')}`;
  else if(it.kind==='mem')f=`<div class="fgrid">${fl(it,'date','Data','date')}${fl(it,'place','Dove')}</div><label class="fl"><span>Racconto</span><textarea id="f-text" data-id="${it.id}" data-f="text">${esc(it.text||'')}</textarea></label>${it.photo?`<img class="thumb" src="${photoUrl(it.photo)}" alt="">`:''}<div><button class="btn ghost" data-act="iphoto" data-id="${it.id}">${it.photo?'Cambia foto':'Aggiungi una foto'}</button></div>`;
  return `<div class="sh"><h2 id="sheet-title">${KN[it.kind]||''}</h2><button class="btn ghost" data-act="close">Chiudi</button></div>
  <label class="fl"><span>Titolo</span><input id="f-title" data-id="${it.id}" data-f="title" value="${esc(it.title)}" style="font:600 20px var(--fd)"></label>${f}
@@ -987,6 +1046,9 @@ const ACT={
  bphoto:el=>pickPhoto({kind:'block',id:el.dataset.id,b:el.dataset.b}),
  seen:()=>setSeen(),
  miss:el=>{if(guard())return;add('note',{text:MISS[+el.dataset.i],hide:'now',quick:true,found:0,title:'Bigliettino'},false);toast('✓ Mandato. Lo trova appena apre Pippi.')},
+ 'write-here':()=>{if(guard())return;const ks=curKeys();const k=S.sheets.length&&S.sheets[S.sheets.length-1].type==='item'?'item:'+S.sheets[S.sheets.length-1].id:ks[ks.length-1]||'now';openSheet({type:'note',k})},
+ hday:el=>{const n=+el.dataset.n;if(!n)S.hday=null;else{const b=new Date((S.hday||today())+'T12:00');b.setDate(b.getDate()+n);S.hday=iso(b)===today()?null:iso(b)}S.dgTop=null;render()},
+ slot:el=>{if(guard())return;const t=el.dataset.t;S.evd={title:'',due:S.hday||today(),time:t,end:tfmt(tmin(t)+60),place:'',note:'',inv:false,tDue:1,tTime:1,tEnd:1};openSheet({type:'evnew'})},
  'write-note':el=>{if(guard())return;openSheet({type:'note',k:el.dataset.k||(S.route==='casa'&&S.room?'room:'+S.room:'now')})},
  draw:()=>{const f=all('note').filter(n=>n.found);if(!f.length)return;const top=S.sheets[S.sheets.length-1];let n=f[Math.floor(Math.random()*f.length)];
   if(top&&top.type==='found'&&f.length>1)while(n.id===top.id)n=f[Math.floor(Math.random()*f.length)];if(top&&top.type==='found')S.sheets.pop();openSheet({type:'found',id:n.id,reread:true})},
@@ -1040,7 +1102,7 @@ const ACT={
  'inv-off':el=>{const it=S.items.get(el.dataset.id);if(!it||guard())return;upd(it.id,{inv:'',rsvp:''});toast('Invito annullato.')},
  'ev-new':()=>{if(guard())return;S.evd={title:'',due:S.calSel||today(),time:'',place:'',note:'',inv:false};openSheet({type:'evnew'})},
  'ev-more':el=>{if(guard())return;const w=el.dataset.w;const v=String(S.evq[w]||'').trim();const p=parseQuick(v,today());
-  S.evd={title:v,due:p.due||(w==='agenda'&&S.calSel)||today(),time:p.time,place:'',note:'',inv:!!S.evqInv};
+  S.evd={title:v,due:p.due||evDef(w),time:p.time,end:p.end||'',place:'',note:'',inv:!!S.evqInv};
   const i=$('#evq-'+w);if(i){i.value='';delete i.dataset.dirty}S.evq[w]='';S.evqInv=false;openSheet({type:'evnew'});render()},
  'evq-inv':()=>{S.evqInv=!S.evqInv;document.querySelectorAll('.qprev').forEach(p=>{p.innerHTML=qprevHTML(p.id.slice(5))})},
  'ed-day':el=>{if(!S.evd)return;S.evd.due=el.dataset.d;S.evd.tDue=1;const x=$('#ev-due');if(x){x.value=el.dataset.d;delete x.dataset.dirty}renderSheet()},
@@ -1081,16 +1143,16 @@ const FORM={
   if(ex)upd(ex.id,{on:true,done:false,qty:$('#add-qty').value.trim()||ex.qty||''});
   else add('shop',{title:v,qty:$('#add-qty').value.trim(),rep,rec,on:true,done:false,room:''});
   ['#add-shop','#add-qty','#add-rec'].forEach(s=>{const e=$(s);if(e.type==='checkbox')e.checked=false;else e.value='';delete e.dataset.dirty});i.focus()},
- 'ev-quick':f=>{const w=f.dataset.w;const i=f.querySelector('input');const v=i.value.trim();if(!v){i.focus();return}const p=parseQuick(v,today());const due=p.due||(w==='agenda'&&S.calSel)||today();
+ 'ev-quick':f=>{const w=f.dataset.w;const i=f.querySelector('input');const v=i.value.trim();if(!v){i.focus();return}const p=parseQuick(v,today());const due=p.due||evDef(w);
   const o=other();const inv=S.evqInv&&o?o:'';const title=p.title||v;
-  const id=add('rem',{title,due,time:p.time,place:'',note:'',inv,rsvp:'',done:false,room:''},false);if(!id)return;
+  const id=add('rem',{title,due,time:p.time,end:p.end||'',place:'',note:'',inv,rsvp:'',done:false,room:''},false);if(!id)return;
   i.value='';delete i.dataset.dirty;S.evq[w]='';S.evqInv=false;S.flash='r-'+id;render();setTimeout(flashNow,160);
   if(inv)afterInvite(inv);else toast('✓ «'+title+'» '+whenLabel(due,p.time)+'.','Modifica',()=>openSheet({type:'item',id}))},
  evnew:f=>{const d=S.evd||{};document.querySelectorAll('#sheet [data-ed]').forEach(e=>{d[e.dataset.ed]=e.value});const raw=String(d.title||'').trim();
   if(!raw){const x=$('#ev-title');if(x)x.focus();toast('Scrivi prima cosa.');return}
   const p=parseQuick(raw,today());const title=((p.hasDate&&p.due===d.due)||(p.hasTime&&p.time===d.time))?(p.title||raw):raw;
   const o=other();const inv=d.inv&&o?o:'';
-  const id=add('rem',{title,due:d.due||today(),time:d.time||'',place:String(d.place||'').trim(),note:String(d.note||'').trim(),inv,rsvp:'',done:false,room:''},false);if(!id)return;
+  const id=add('rem',{title,due:d.due||today(),time:d.time||'',end:d.time&&d.end&&tmin(d.end)>tmin(d.time)?d.end:'',place:String(d.place||'').trim(),note:String(d.note||'').trim(),inv,rsvp:'',done:false,room:''},false);if(!id)return;
   S.evd=null;S.sheets=S.sheets.filter(x=>x.type!=='evnew');renderSheet();S.flash='r-'+id;render();setTimeout(flashNow,160);
   if(inv)afterInvite(inv);else toast('✓ «'+title+'» '+whenLabel(d.due||today(),d.time||'')+'.')},
  tnew:f=>{const d=S.wdraft||{};$('#view').querySelectorAll('[data-wd]').forEach(e=>{d[e.dataset.wd]=e.value});const title=String(d.title||'').trim();
@@ -1223,7 +1285,7 @@ document.addEventListener('submit',e=>{const f=e.target.closest('form[data-form]
 document.addEventListener('change',e=>{const el=e.target;if(el.dataset.f)saveField(el);else if(el.dataset.ch&&el.dataset.ch!=='find'&&el.dataset.ch!=='q'){CH[el.dataset.ch](el);delete el.dataset.dirty}});
 document.addEventListener('input',e=>{const el=e.target;if(el.dataset.wd&&S.wdraft){S.wdraft[el.dataset.wd]=el.value;if(el.dataset.wd==='type'||el.dataset.wd==='status'||el.dataset.wd==='cat'||el.dataset.wd==='mode')render()}
  if(el.dataset.evq!=null){S.evq[el.dataset.evq]=el.value;const pv=document.getElementById('evqp-'+el.dataset.evq);if(pv)pv.innerHTML=qprevHTML(el.dataset.evq)}
- if(el.dataset.ed&&S.evd){const k=el.dataset.ed;S.evd[k]=el.value;if(k==='due'){S.evd.tDue=1;syncDays()}if(k==='time')S.evd.tTime=1;if(k==='title'){const p=parseQuick(el.value,today());if(p.due&&!S.evd.tDue){S.evd.due=p.due;const x=$('#ev-due');if(x){x.value=p.due;delete x.dataset.dirty}syncDays()}if(p.time&&!S.evd.tTime){S.evd.time=p.time;const x=$('#ev-time');if(x){x.value=p.time;delete x.dataset.dirty}}}}if(el.id&&el.matches('input,textarea,select'))el.dataset.dirty='1';if(el.dataset.ch==='find'||el.dataset.ch==='q')CH[el.dataset.ch](el)});
+ if(el.dataset.ed&&S.evd){const k=el.dataset.ed;S.evd[k]=el.value;if(k==='due'){S.evd.tDue=1;syncDays()}if(k==='time')S.evd.tTime=1;if(k==='end')S.evd.tEnd=1;if(k==='title'){const p=parseQuick(el.value,today());if(p.due&&!S.evd.tDue){S.evd.due=p.due;const x=$('#ev-due');if(x){x.value=p.due;delete x.dataset.dirty}syncDays()}if(p.time&&!S.evd.tTime){S.evd.time=p.time;const x=$('#ev-time');if(x){x.value=p.time;delete x.dataset.dirty}}if(p.end&&!S.evd.tEnd){S.evd.end=p.end;const x=$('#ev-end');if(x){x.value=p.end;delete x.dataset.dirty}}}}if(el.id&&el.matches('input,textarea,select'))el.dataset.dirty='1';if(el.dataset.ch==='find'||el.dataset.ch==='q')CH[el.dataset.ch](el)});
 document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('g[data-act]')){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}
  if(e.key==='Escape'&&S.sheets.length&&!S.onboard)closeSheet()});
 document.addEventListener('error',e=>{if(e.target&&e.target.tagName==='IMG')e.target.classList.add('broken')},true);
