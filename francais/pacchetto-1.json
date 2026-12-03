@@ -1,0 +1,4451 @@
+{
+ "id": "p1",
+ "titolo": "Primo pacchetto · Viaggiare e chiacchierare",
+ "livello": "A1+ / A2",
+ "lezioni": [
+  {
+   "id": "p1-l1",
+   "n": 1,
+   "titolo": "Se présenter",
+   "it": "Presentarsi",
+   "livello": "A1+",
+   "durata": 18,
+   "spiegazione": [
+    "Presentarsi e chiedere all'altra persona. Ripassiamo être (essere), avoir (avere) e s'appeler (chiamarsi).",
+    "In francese il soggetto c'è sempre: si dice «je suis italienne», mai solo «suis italienne».",
+    "L'età si dice con avoir: «j'ai trente ans» (ho trent'anni). E al femminile molte parole prendono una e: italien → italienne, étudiant → étudiante, enchanté → enchantée.",
+    "Davanti a vocale je diventa j': j'ai, j'habite, j'étudie."
+   ],
+   "parole": [
+    {
+     "fr": "Je m'appelle…",
+     "it": "mi chiamo…"
+    },
+    {
+     "fr": "Je suis italienne.",
+     "it": "sono italiana"
+    },
+    {
+     "fr": "Je viens d'Italie.",
+     "it": "vengo dall'Italia"
+    },
+    {
+     "fr": "J'habite à…",
+     "it": "abito a…"
+    },
+    {
+     "fr": "J'ai trente ans.",
+     "it": "ho trent'anni"
+    },
+    {
+     "fr": "J'étudie.",
+     "it": "studio"
+    },
+    {
+     "fr": "Je travaille.",
+     "it": "lavoro"
+    },
+    {
+     "fr": "Enchantée !",
+     "it": "piacere! (detto da una donna)"
+    },
+    {
+     "fr": "Et toi ?",
+     "it": "e tu?"
+    },
+    {
+     "fr": "Tu viens d'où ?",
+     "it": "di dove sei?"
+    },
+    {
+     "fr": "À tout à l'heure !",
+     "it": "a dopo!"
+    }
+   ],
+   "esercizi": [
+    {
+     "t": "emoji",
+     "consegna": "Tocca la figura giusta",
+     "items": [
+      {
+       "fr": "la France",
+       "opts": [
+        "🇫🇷",
+        "🇮🇹",
+        "🇪🇸",
+        "🇩🇪"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "l'Italie",
+       "opts": [
+        "🇮🇹",
+        "🇫🇷",
+        "🇧🇪",
+        "🇮🇪"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "étudier",
+       "opts": [
+        "📚",
+        "🍳",
+        "🚗",
+        "🎸"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "travailler",
+       "opts": [
+        "💼",
+        "🛏️",
+        "🏖️",
+        "🎮"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "t": "match",
+     "consegna": "Abbina le coppie",
+     "pairs": [
+      {
+       "fr": "je m'appelle",
+       "it": "mi chiamo"
+      },
+      {
+       "fr": "j'habite",
+       "it": "abito"
+      },
+      {
+       "fr": "j'ai trente ans",
+       "it": "ho trent'anni"
+      },
+      {
+       "fr": "enchantée",
+       "it": "piacere"
+      },
+      {
+       "fr": "et toi ?",
+       "it": "e tu?"
+      }
+     ]
+    },
+    {
+     "t": "qcm",
+     "consegna": "Scegli la risposta giusta",
+     "items": [
+      {
+       "q": "Come si dice «Piacere!» se a parlare è una donna?",
+       "opts": [
+        "Enchantée !",
+        "Plaisir !",
+        "Contente !"
+       ],
+       "a": 0,
+       "why": "Enchanté, con una e in più se a parlare è una donna. Si pronuncia uguale."
+      },
+      {
+       "q": "«Ho trent'anni»",
+       "opts": [
+        "Je suis trente ans.",
+        "J'ai trente ans.",
+        "J'ai trente années."
+       ],
+       "a": 1,
+       "why": "L'età si dice con avoir: j'ai trente ans."
+      }
+     ]
+    },
+    {
+     "t": "genre",
+     "consegna": "Un o une?",
+     "items": [
+      {
+       "w": "fête",
+       "g": "f",
+       "it": "festa"
+      },
+      {
+       "w": "verre",
+       "g": "m",
+       "it": "bicchiere"
+      },
+      {
+       "w": "librairie",
+       "g": "f",
+       "it": "libreria"
+      },
+      {
+       "w": "ami",
+       "g": "m",
+       "it": "amico"
+      }
+     ]
+    },
+    {
+     "t": "fill",
+     "consegna": "Completa con la parola che manca",
+     "items": [
+      {
+       "s": "Je ___ italienne.",
+       "it": "Sono italiana.",
+       "a": [
+        "suis"
+       ],
+       "why": "être: je suis, tu es, il/elle est."
+      },
+      {
+       "s": "Tu ___ quel âge ?",
+       "it": "Quanti anni hai?",
+       "a": [
+        "as"
+       ],
+       "why": "avoir: j'ai, tu as, il/elle a."
+      },
+      {
+       "s": "Elle ___ Camille.",
+       "it": "Si chiama Camille.",
+       "a": [
+        "s'appelle"
+       ],
+       "err": [
+        {
+         "has": [
+          "appelle"
+         ],
+         "msg": "Manca il riflessivo: elle s'appelle."
+        }
+       ],
+       "why": "s'appeler: je m'appelle, tu t'appelles, elle s'appelle."
+      },
+      {
+       "s": "Nous ___ à Rome.",
+       "it": "Abitiamo a Roma.",
+       "a": [
+        "habitons"
+       ],
+       "why": "habiter: j'habite, nous habitons."
+      }
+     ]
+    },
+    {
+     "t": "listen",
+     "consegna": "Ascolta e capisci",
+     "items": [
+      {
+       "fr": "Tu viens d'où ?",
+       "opts": [
+        "Di dove sei?",
+        "Dove vai?",
+        "Quando vieni?"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "J'habite à Rome.",
+       "opts": [
+        "Abito a Roma.",
+        "Vado a Roma.",
+        "Amo Roma."
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "t": "dial",
+     "titolo": "Une fête chez des amis",
+     "scena": "A una festa a casa di amici. Una ragazza si avvicina e attacca bottone.",
+     "lines": [
+      {
+       "who": "Camille",
+       "fr": "Salut ! Moi, c'est Camille. Et toi, comment tu t'appelles ?",
+       "it": "Ciao! Io sono Camille. E tu, come ti chiami?"
+      },
+      {
+       "me": "Dille come ti chiami.",
+       "hint": "Je m'appelle…",
+       "ok": [
+        "je m'appelle *",
+        "moi c'est *",
+        "moi je m'appelle *",
+        "je suis *"
+       ],
+       "err": [
+        {
+         "has": [
+          "je me appelle"
+         ],
+         "msg": "me + appelle si contrae: je m'appelle."
+        },
+        {
+         "has": [
+          "je appelle",
+          "j'appelle"
+         ],
+         "msg": "Manca il riflessivo: je m'appelle."
+        },
+        {
+         "has": [
+          "mi chiamo"
+         ],
+         "msg": "In francese: je m'appelle."
+        }
+       ]
+      },
+      {
+       "who": "Camille",
+       "fr": "Enchantée ! Tu viens d'où ?",
+       "it": "Piacere! Di dove sei?"
+      },
+      {
+       "me": "Dille che sei italiana.",
+       "hint": "Je suis…",
+       "ok": [
+        "je suis italienne",
+        "je viens d'italie",
+        "je suis italienne et toi",
+        "je viens d'italie et toi",
+        "d'italie",
+        "je suis d'origine italienne"
+       ],
+       "err": [
+        {
+         "has": [
+          "je suis italien"
+         ],
+         "msg": "Al femminile: italienne, con due n."
+        },
+        {
+         "has": [
+          "je suis italiana"
+         ],
+         "msg": "In francese: italienne."
+        },
+        {
+         "has": [
+          "je suis d'italie",
+          "je suis de italie"
+         ],
+         "msg": "Per il paese si usa venir de: «je viens d'Italie». Oppure «je suis italienne»."
+        },
+        {
+         "has": [
+          "je viens de italie"
+         ],
+         "msg": "Davanti a vocale de diventa d': je viens d'Italie."
+        }
+       ]
+      },
+      {
+       "who": "Camille",
+       "fr": "Ah, super ! Et tu habites où ?",
+       "it": "Ah, che bello! E dove abiti?"
+      },
+      {
+       "me": "Dille in che città abiti.",
+       "hint": "J'habite à…",
+       "ok": [
+        "j'habite à *",
+        "à *",
+        "j'habite en italie à *",
+        "j'habite à * en italie"
+       ],
+       "err": [
+        {
+         "has": [
+          "je habite"
+         ],
+         "msg": "Davanti a h muta je diventa j': j'habite."
+        },
+        {
+         "has": [
+          "j'abite"
+         ],
+         "msg": "Si scrive con la h: j'habite."
+        }
+       ]
+      },
+      {
+       "who": "Camille",
+       "fr": "Et qu'est-ce que tu fais dans la vie ?",
+       "it": "E che cosa fai nella vita?"
+      },
+      {
+       "me": "Dille che studi.",
+       "hint": "J'étudie…",
+       "ok": [
+        "j'étudie",
+        "je suis étudiante",
+        "je fais des études",
+        "j'étudie et toi",
+        "je suis étudiante et toi",
+        "j'étudie à l'université",
+        "je suis étudiante à l'université"
+       ],
+       "err": [
+        {
+         "has": [
+          "je studie",
+          "j'studie",
+          "je studio"
+         ],
+         "msg": "Studiare è étudier: j'étudie."
+        },
+        {
+         "has": [
+          "je suis étudiant"
+         ],
+         "msg": "Al femminile: étudiante."
+        },
+        {
+         "has": [
+          "je étudie"
+         ],
+         "msg": "je + étudie diventa j'étudie."
+        }
+       ]
+      },
+      {
+       "who": "Camille",
+       "fr": "Cool ! Moi, je travaille dans une librairie. Bon, je vais me chercher un verre. À tout à l'heure !",
+       "it": "Forte! Io lavoro in una libreria. Bene, vado a prendermi da bere. A dopo!"
+      },
+      {
+       "me": "Salutala: a dopo!",
+       "hint": "À tout…",
+       "ok": [
+        "à tout à l'heure",
+        "à plus tard",
+        "à plus",
+        "à tout de suite",
+        "à bientôt",
+        "salut",
+        "oui à tout à l'heure",
+        "ok à tout à l'heure",
+        "d'accord à tout à l'heure"
+       ]
+      },
+      {
+       "end": true,
+       "narr": "Camille va verso la cucina."
+      }
+     ]
+    },
+    {
+     "t": "vf",
+     "consegna": "Leggi e rispondi",
+     "testo": "Je m'appelle Camille. J'ai vingt-huit ans et je suis française. J'habite à Lyon et je travaille dans une librairie.",
+     "it": "Mi chiamo Camille. Ho ventotto anni e sono francese. Abito a Lione e lavoro in una libreria.",
+     "items": [
+      {
+       "s": "Camille ha 28 anni.",
+       "v": true
+      },
+      {
+       "s": "Camille è italiana.",
+       "v": false,
+       "why": "«Je suis française»: è francese."
+      },
+      {
+       "s": "Camille lavora in una libreria.",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "tr",
+     "consegna": "Traduci in francese",
+     "items": [
+      {
+       "it": "Mi chiamo Noemi e sono italiana.",
+       "a": [
+        "je m'appelle noemi et je suis italienne",
+        "moi c'est noemi et je suis italienne",
+        "je m'appelle noémie et je suis italienne"
+       ],
+       "err": [
+        {
+         "has": [
+          "je suis italien"
+         ],
+         "msg": "Al femminile: italienne."
+        }
+       ]
+      },
+      {
+       "it": "E tu, come ti chiami?",
+       "a": [
+        "et toi, comment tu t'appelles ?",
+        "et toi, tu t'appelles comment ?",
+        "et toi, comment t'appelles-tu ?",
+        "et vous, comment vous appelez-vous ?",
+        "et toi comment tu t'appelles"
+       ]
+      },
+      {
+       "it": "Abito a Milano e lavoro.",
+       "a": [
+        "j'habite à milan et je travaille",
+        "j'habite à milano et je travaille"
+       ],
+       "why": "Molte città hanno un nome francese: Milan, Rome, Turin, Florence, Naples, Venise, Gênes."
+      }
+     ]
+    },
+    {
+     "t": "spell",
+     "consegna": "Metti le lettere in fila",
+     "items": [
+      {
+       "fr": "bonjour",
+       "it": "buongiorno"
+      },
+      {
+       "fr": "salut",
+       "it": "ciao"
+      }
+     ]
+    },
+    {
+     "t": "order",
+     "consegna": "Rimetti in ordine",
+     "items": [
+      {
+       "fr": "Je viens d'Italie mais j'habite en France.",
+       "it": "Vengo dall'Italia ma abito in Francia."
+      }
+     ]
+    },
+    {
+     "t": "dict",
+     "consegna": "Ascolta e scrivi",
+     "items": [
+      {
+       "fr": "J'ai trente ans."
+      },
+      {
+       "fr": "Tu habites où ?"
+      }
+     ]
+    },
+    {
+     "t": "say",
+     "consegna": "Ascolta e ripeti",
+     "items": [
+      {
+       "fr": "Enchantée, je m'appelle Noemi.",
+       "it": "Piacere, mi chiamo Noemi.",
+       "tip": "«-ée» finale si legge come una é chiara: an-shan-té. «Je m'appelle»: je-ma-pèl, la e di je quasi sparisce."
+      },
+      {
+       "fr": "Je suis italienne.",
+       "it": "Sono italiana.",
+       "tip": "«-ienne» si legge «ièn»: i-ta-lièn."
+      }
+     ]
+    }
+   ],
+   "emoji": "👋"
+  },
+  {
+   "id": "p1-l2",
+   "n": 2,
+   "titolo": "Au café",
+   "it": "Al bar",
+   "livello": "A1+",
+   "durata": 18,
+   "spiegazione": [
+    "Al bar si ordina con «je voudrais…» (vorrei) o «je vais prendre…» (prendo). «Je veux» è corretto ma suona brusco, come un «voglio».",
+    "Occhio al genere: un café, un thé, un croissant, un jus d'orange; une eau minérale, une bière.",
+    "«Un café» in Francia è un espresso. Col latte si chiede «un café crème» o semplicemente «un crème».",
+    "Per il conto: «l'addition, s'il vous plaît». E si paga «par carte» o «en espèces» (in contanti)."
+   ],
+   "parole": [
+    {
+     "fr": "un café",
+     "it": "un caffè (espresso)"
+    },
+    {
+     "fr": "un café crème",
+     "it": "caffè col latte"
+    },
+    {
+     "fr": "un thé",
+     "it": "un tè"
+    },
+    {
+     "fr": "une eau minérale",
+     "it": "un'acqua minerale"
+    },
+    {
+     "fr": "un jus d'orange",
+     "it": "un succo d'arancia"
+    },
+    {
+     "fr": "Je voudrais…",
+     "it": "vorrei…"
+    },
+    {
+     "fr": "Je vais prendre…",
+     "it": "prendo…"
+    },
+    {
+     "fr": "sur place ou à emporter ?",
+     "it": "qui o da portar via?"
+    },
+    {
+     "fr": "l'addition",
+     "it": "il conto"
+    },
+    {
+     "fr": "par carte",
+     "it": "con la carta"
+    },
+    {
+     "fr": "Ça fait combien ?",
+     "it": "quant'è?"
+    }
+   ],
+   "esercizi": [
+    {
+     "t": "emoji",
+     "consegna": "Tocca la figura giusta",
+     "items": [
+      {
+       "fr": "un café",
+       "opts": [
+        "☕",
+        "🍵",
+        "🍺",
+        "🥤"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "un croissant",
+       "opts": [
+        "🥐",
+        "🥖",
+        "🍩",
+        "🥨"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "un thé",
+       "opts": [
+        "🍵",
+        "☕",
+        "🧃",
+        "🍷"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "une bière",
+       "opts": [
+        "🍺",
+        "🍷",
+        "🥛",
+        "☕"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "t": "match",
+     "consegna": "Abbina le coppie",
+     "pairs": [
+      {
+       "fr": "l'addition",
+       "it": "il conto"
+      },
+      {
+       "fr": "à emporter",
+       "it": "da portar via"
+      },
+      {
+       "fr": "sur place",
+       "it": "qui (al tavolo)"
+      },
+      {
+       "fr": "par carte",
+       "it": "con la carta"
+      },
+      {
+       "fr": "un jus d'orange",
+       "it": "un succo d'arancia"
+      }
+     ]
+    },
+    {
+     "t": "qcm",
+     "consegna": "Scegli la risposta giusta",
+     "items": [
+      {
+       "q": "In un bar francese «un café» è…",
+       "opts": [
+        "un espresso",
+        "un cappuccino",
+        "un caffè americano"
+       ],
+       "a": 0,
+       "why": "Un café è un espresso. Col latte: un café crème, o un crème."
+      },
+      {
+       "q": "«À emporter» vuol dire…",
+       "opts": [
+        "da portar via",
+        "da importare",
+        "con calma"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "t": "genre",
+     "consegna": "Un o une?",
+     "items": [
+      {
+       "w": "café",
+       "g": "m"
+      },
+      {
+       "w": "eau",
+       "g": "f",
+       "it": "acqua"
+      },
+      {
+       "w": "bière",
+       "g": "f",
+       "it": "birra"
+      },
+      {
+       "w": "thé",
+       "g": "m"
+      }
+     ]
+    },
+    {
+     "t": "fill",
+     "consegna": "Completa con la parola che manca",
+     "items": [
+      {
+       "s": "Je ___ un café, s'il vous plaît.",
+       "it": "Vorrei un caffè, per favore.",
+       "a": [
+        "voudrais"
+       ],
+       "err": [
+        {
+         "has": [
+          "veux"
+         ],
+         "lvl": "quasi",
+         "msg": "Corretto, ma al bar «je veux» suona brusco: meglio «je voudrais»."
+        }
+       ]
+      },
+      {
+       "s": "___ addition, s'il vous plaît.",
+       "it": "Il conto, per favore.",
+       "a": [
+        "l'"
+       ],
+       "err": [
+        {
+         "has": [
+          "la"
+         ],
+         "msg": "Davanti a vocale la diventa l': l'addition."
+        }
+       ]
+      },
+      {
+       "s": "Une ___ minérale.",
+       "it": "Un'acqua minerale.",
+       "a": [
+        "eau"
+       ]
+      },
+      {
+       "s": "Je ___ payer par carte ?",
+       "it": "Posso pagare con la carta?",
+       "a": [
+        "peux"
+       ],
+       "why": "pouvoir: je peux, tu peux, il peut."
+      }
+     ]
+    },
+    {
+     "t": "listen",
+     "consegna": "Ascolta e capisci",
+     "items": [
+      {
+       "fr": "Je vous apporte ça tout de suite.",
+       "opts": [
+        "Glielo porto subito.",
+        "Lo porto via subito.",
+        "Lo pago subito."
+       ],
+       "a": 0
+      },
+      {
+       "fr": "Vous payez comment ?",
+       "opts": [
+        "Come paga?",
+        "Quanto paga?",
+        "Quando paga?"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "t": "dial",
+     "titolo": "Un café en terrasse",
+     "scena": "Sei seduta al tavolino di un bar a Parigi. Arriva il cameriere.",
+     "lines": [
+      {
+       "who": "Le serveur",
+       "fr": "Bonjour madame ! Qu'est-ce que je vous sers ?",
+       "it": "Buongiorno signora! Cosa le porto?"
+      },
+      {
+       "me": "Ordina un caffè.",
+       "hint": "Je voudrais…",
+       "ok": [
+        "je voudrais un café",
+        "un café",
+        "je vais prendre un café",
+        "je prends un café",
+        "je prendrais un café",
+        "pour moi un café"
+       ],
+       "err": [
+        {
+         "has": [
+          "je veux"
+         ],
+         "lvl": "quasi",
+         "msg": "Corretto, ma al bar «je veux» suona brusco: meglio «je voudrais»."
+        },
+        {
+         "has": [
+          "une café"
+         ],
+         "msg": "Café è maschile: un café."
+        }
+       ]
+      },
+      {
+       "who": "Le serveur",
+       "fr": "Un café, très bien. Avec ceci ?",
+       "it": "Un caffè, benissimo. Desidera altro?"
+      },
+      {
+       "me": "Aggiungi un croissant.",
+       "hint": "Et un…",
+       "ok": [
+        "un croissant",
+        "et un croissant",
+        "je voudrais aussi un croissant",
+        "un croissant aussi",
+        "avec un croissant",
+        "et aussi un croissant",
+        "je vais prendre aussi un croissant",
+        "je vais aussi prendre un croissant"
+       ],
+       "err": [
+        {
+         "has": [
+          "une croissant"
+         ],
+         "msg": "Croissant è maschile: un croissant."
+        }
+       ]
+      },
+      {
+       "who": "Le serveur",
+       "fr": "C'est sur place ou à emporter ?",
+       "it": "Qui o da portar via?"
+      },
+      {
+       "me": "Lo prendi qui al tavolo.",
+       "ch": [
+        {
+         "fr": "Sur place, s'il vous plaît."
+        },
+        {
+         "fr": "À emporter, merci.",
+         "msg": "Così lo porti via! «Sur place» vuol dire qui."
+        },
+        {
+         "fr": "Sur la table.",
+         "msg": "«Sur la table» è «sul tavolo», come posizione. Per dire «qui» si usa «sur place»."
+        }
+       ]
+      },
+      {
+       "who": "Le serveur",
+       "fr": "Parfait, je vous apporte ça tout de suite.",
+       "it": "Perfetto, glielo porto subito."
+      },
+      {
+       "narr": "Qualche minuto dopo…"
+      },
+      {
+       "who": "Le serveur",
+       "fr": "Voilà votre café et votre croissant. Bon appétit !",
+       "it": "Ecco il suo caffè e il suo croissant. Buon appetito!"
+      },
+      {
+       "me": "Ringrazia.",
+       "hint": "Merci…",
+       "ok": [
+        "merci",
+        "merci beaucoup",
+        "merci bien",
+        "c'est gentil merci"
+       ]
+      },
+      {
+       "narr": "Più tardi…"
+      },
+      {
+       "me": "Chiedi il conto.",
+       "hint": "L'addition…",
+       "ok": [
+        "l'addition",
+        "je peux avoir l'addition",
+        "je voudrais l'addition",
+        "je voudrais payer",
+        "l'addition quand vous avez le temps",
+        "est-ce que je peux avoir l'addition"
+       ],
+       "err": [
+        {
+         "has": [
+          "le conto",
+          "il conto",
+          "le compte"
+         ],
+         "msg": "Il conto al bar è «l'addition» (femminile)."
+        },
+        {
+         "has": [
+          "la addition"
+         ],
+         "msg": "Davanti a vocale: l'addition."
+        }
+       ]
+      },
+      {
+       "who": "Le serveur",
+       "fr": "Bien sûr. Ça fait six euros cinquante.",
+       "it": "Certo. Fanno sei euro e cinquanta."
+      },
+      {
+       "me": "Chiedi se puoi pagare con la carta.",
+       "hint": "Je peux payer…",
+       "ok": [
+        "je peux payer par carte",
+        "est-ce que je peux payer par carte",
+        "par carte c'est possible",
+        "c'est possible par carte",
+        "on peut payer par carte",
+        "est-ce qu'on peut payer par carte",
+        "je peux payer par carte bancaire",
+        "vous prenez la carte"
+       ],
+       "err": [
+        {
+         "has": [
+          "avec la carte",
+          "avec carte",
+          "avec une carte",
+          "con la carte"
+         ],
+         "lvl": "quasi",
+         "msg": "Si capisce, ma si dice «par carte»."
+        }
+       ]
+      },
+      {
+       "who": "Le serveur",
+       "fr": "Oui, bien sûr. Voilà. Bonne journée !",
+       "it": "Sì, certo. Ecco. Buona giornata!"
+      },
+      {
+       "me": "Saluta.",
+       "hint": "Bonne…",
+       "ok": [
+        "bonne journée",
+        "au revoir",
+        "vous aussi",
+        "bonne journée à vous",
+        "au revoir bonne journée",
+        "merci vous aussi",
+        "à vous aussi"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "vf",
+     "consegna": "Leggi e rispondi",
+     "testo": "Au café, Marc prend un café crème et un croissant. Il paie par carte. Ça fait huit euros.",
+     "it": "Al bar Marc prende un caffè con il latte e un croissant. Paga con la carta. Fanno otto euro.",
+     "items": [
+      {
+       "s": "Marc prende un espresso.",
+       "v": false,
+       "why": "«Un café crème» è un caffè col latte."
+      },
+      {
+       "s": "Marc paga con la carta.",
+       "v": true
+      },
+      {
+       "s": "Spende otto euro.",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "tr",
+     "consegna": "Traduci in francese",
+     "items": [
+      {
+       "it": "Vorrei un tè, per favore.",
+       "a": [
+        "je voudrais un thé, s'il vous plaît",
+        "un thé, s'il vous plaît"
+       ],
+       "err": [
+        {
+         "has": [
+          "un té",
+          "un te"
+         ],
+         "lvl": "quasi",
+         "msg": "Tè si scrive thé."
+        }
+       ]
+      },
+      {
+       "it": "Quant'è?",
+       "a": [
+        "ça fait combien ?",
+        "c'est combien ?",
+        "combien ça coûte ?",
+        "ça coûte combien ?",
+        "je vous dois combien ?",
+        "combien je vous dois ?"
+       ]
+      },
+      {
+       "it": "Il conto, per favore.",
+       "a": [
+        "l'addition, s'il vous plaît",
+        "l'addition s'il vous plaît"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "spell",
+     "consegna": "Metti le lettere in fila",
+     "items": [
+      {
+       "fr": "merci",
+       "it": "grazie"
+      },
+      {
+       "fr": "café",
+       "it": "caffè"
+      }
+     ]
+    },
+    {
+     "t": "order",
+     "consegna": "Rimetti in ordine",
+     "items": [
+      {
+       "fr": "Je vais prendre un jus d'orange, s'il vous plaît.",
+       "it": "Prendo un succo d'arancia, per favore."
+      }
+     ]
+    },
+    {
+     "t": "dict",
+     "consegna": "Ascolta e scrivi",
+     "items": [
+      {
+       "fr": "Sur place ou à emporter ?"
+      },
+      {
+       "fr": "Ça fait six euros cinquante."
+      }
+     ]
+    },
+    {
+     "t": "say",
+     "consegna": "Ascolta e ripeti",
+     "items": [
+      {
+       "fr": "Je voudrais un café crème, s'il vous plaît.",
+       "tip": "«voudrais»: vu-drè. «s'il vous plaît»: sil-vu-plè, tutto attaccato."
+      },
+      {
+       "fr": "L'addition, s'il vous plaît.",
+       "tip": "«addition»: a-di-siòn, con la n nasale finale: non si pronuncia, la vocale passa dal naso."
+      }
+     ]
+    }
+   ],
+   "emoji": "☕"
+  },
+  {
+   "id": "p1-l3",
+   "n": 3,
+   "titolo": "À la boulangerie",
+   "it": "In panetteria",
+   "livello": "A1+",
+   "durata": 18,
+   "spiegazione": [
+    "In panetteria si chiede con «je voudrais…» o semplicemente «une baguette, s'il vous plaît».",
+    "Quando hai finito: «c'est tout» (è tutto). Se non hai capito il prezzo: «pardon, vous pouvez répéter ?».",
+    "à + le si fondono in au: je vais au marché. Con il femminile restano separati: je vais à la boulangerie.",
+    "Al plurale si aggiunge una s che non si sente: deux pains au chocolat."
+   ],
+   "parole": [
+    {
+     "fr": "une baguette",
+     "it": "una baguette"
+    },
+    {
+     "fr": "un pain au chocolat",
+     "it": "un pain au chocolat"
+    },
+    {
+     "fr": "une tarte aux pommes",
+     "it": "una torta di mele"
+    },
+    {
+     "fr": "bien cuite",
+     "it": "ben cotta"
+    },
+    {
+     "fr": "pas trop cuite",
+     "it": "non troppo cotta"
+    },
+    {
+     "fr": "Et avec ça ?",
+     "it": "e poi? / altro?"
+    },
+    {
+     "fr": "C'est tout.",
+     "it": "è tutto"
+    },
+    {
+     "fr": "Vous pouvez répéter ?",
+     "it": "può ripetere?"
+    },
+    {
+     "fr": "la boulangerie",
+     "it": "la panetteria"
+    },
+    {
+     "fr": "au marché",
+     "it": "al mercato"
+    }
+   ],
+   "esercizi": [
+    {
+     "t": "emoji",
+     "consegna": "Tocca la figura giusta",
+     "items": [
+      {
+       "fr": "une baguette",
+       "opts": [
+        "🥖",
+        "🥐",
+        "🍞",
+        "🥨"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "un gâteau",
+       "opts": [
+        "🍰",
+        "🍪",
+        "🥧",
+        "🍩"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "une tarte",
+       "opts": [
+        "🥧",
+        "🍕",
+        "🍰",
+        "🍪"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "un biscuit",
+       "opts": [
+        "🍪",
+        "🍩",
+        "🥯",
+        "🧇"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "t": "match",
+     "consegna": "Abbina le coppie",
+     "pairs": [
+      {
+       "fr": "bien cuite",
+       "it": "ben cotta"
+      },
+      {
+       "fr": "c'est tout",
+       "it": "è tutto"
+      },
+      {
+       "fr": "la monnaie",
+       "it": "il resto"
+      },
+      {
+       "fr": "deux",
+       "it": "due"
+      },
+      {
+       "fr": "et avec ça ?",
+       "it": "e poi?"
+      }
+     ]
+    },
+    {
+     "t": "qcm",
+     "consegna": "Scegli la risposta giusta",
+     "items": [
+      {
+       "q": "«Et avec ça ?» vuol dire…",
+       "opts": [
+        "E poi? Altro?",
+        "Con cosa?",
+        "E questo?"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Quale è giusta?",
+       "opts": [
+        "Je vais à le marché.",
+        "Je vais au marché.",
+        "Je vais en marché."
+       ],
+       "a": 1,
+       "why": "à + le diventa au."
+      }
+     ]
+    },
+    {
+     "t": "genre",
+     "consegna": "Un o une?",
+     "items": [
+      {
+       "w": "baguette",
+       "g": "f"
+      },
+      {
+       "w": "pain",
+       "g": "m",
+       "it": "pane"
+      },
+      {
+       "w": "tarte",
+       "g": "f",
+       "it": "torta"
+      },
+      {
+       "w": "gâteau",
+       "g": "m",
+       "it": "dolce"
+      }
+     ]
+    },
+    {
+     "t": "fill",
+     "consegna": "Completa con la parola che manca",
+     "items": [
+      {
+       "s": "Je voudrais ___ baguette.",
+       "it": "Vorrei una baguette.",
+       "a": [
+        "une"
+       ],
+       "err": [
+        {
+         "has": [
+          "un"
+         ],
+         "msg": "Baguette è femminile: une baguette."
+        }
+       ]
+      },
+      {
+       "s": "Deux ___ au chocolat.",
+       "it": "Due pain au chocolat.",
+       "a": [
+        "pains"
+       ],
+       "err": [
+        {
+         "has": [
+          "pain"
+         ],
+         "msg": "Al plurale: pains, con la s (che non si sente)."
+        }
+       ]
+      },
+      {
+       "s": "Je vais ___ boulangerie.",
+       "it": "Vado in panetteria.",
+       "a": [
+        "à la"
+       ]
+      },
+      {
+       "s": "Je vais ___ marché.",
+       "it": "Vado al mercato.",
+       "a": [
+        "au"
+       ],
+       "err": [
+        {
+         "has": [
+          "à le"
+         ],
+         "msg": "à + le si fondono: au."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "listen",
+     "consegna": "Ascolta e capisci",
+     "items": [
+      {
+       "fr": "Ce sera tout ?",
+       "opts": [
+        "Sarà tutto?",
+        "Sarà tardi?",
+        "Costa tutto?"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "Je n'ai plus de baguettes.",
+       "opts": [
+        "Non ho più baguette.",
+        "Non ho mai baguette.",
+        "Ho poche baguette."
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "t": "dial",
+     "titolo": "La baguette du matin",
+     "scena": "Mattina presto, entri in panetteria. C'è profumo di pane.",
+     "lines": [
+      {
+       "who": "La boulangère",
+       "fr": "Bonjour madame, qu'est-ce que je vous sers ?",
+       "it": "Buongiorno signora, cosa le servo?"
+      },
+      {
+       "me": "Chiedi una baguette.",
+       "hint": "Une baguette…",
+       "ok": [
+        "une baguette",
+        "je voudrais une baguette",
+        "je vais prendre une baguette",
+        "je prends une baguette",
+        "une baguette pour moi"
+       ],
+       "err": [
+        {
+         "has": [
+          "un baguette"
+         ],
+         "msg": "Baguette è femminile: une baguette."
+        },
+        {
+         "has": [
+          "je veux"
+         ],
+         "lvl": "quasi",
+         "msg": "Corretto, ma suona brusco: meglio «je voudrais»."
+        }
+       ]
+      },
+      {
+       "who": "La boulangère",
+       "fr": "Bien cuite ou pas trop cuite ?",
+       "it": "Ben cotta o non troppo cotta?"
+      },
+      {
+       "me": "Come la vuoi? Scegli tu.",
+       "ch": [
+        {
+         "fr": "Bien cuite, s'il vous plaît.",
+         "go": "cuite"
+        },
+        {
+         "fr": "Pas trop cuite, s'il vous plaît.",
+         "go": "pascuite"
+        }
+       ]
+      },
+      {
+       "id": "cuite",
+       "who": "La boulangère",
+       "fr": "Celle-ci est bien dorée. Et avec ça ?",
+       "it": "Questa è bella dorata. E poi?",
+       "go": "suite"
+      },
+      {
+       "id": "pascuite",
+       "who": "La boulangère",
+       "fr": "Voilà, une pas trop cuite. Et avec ça ?",
+       "it": "Ecco, una non troppo cotta. E poi?"
+      },
+      {
+       "id": "suite",
+       "me": "Chiedi due pain au chocolat.",
+       "hint": "Deux pains…",
+       "ok": [
+        "deux pains au chocolat",
+        "je voudrais deux pains au chocolat",
+        "et deux pains au chocolat",
+        "je voudrais aussi deux pains au chocolat",
+        "je vais prendre deux pains au chocolat",
+        "deux pains au chocolat aussi"
+       ],
+       "err": [
+        {
+         "has": [
+          "deux pain au chocolat"
+         ],
+         "lvl": "quasi",
+         "msg": "Al plurale: deux pains au chocolat (la s non si sente)."
+        },
+        {
+         "has": [
+          "deux chocolatines"
+         ],
+         "lvl": "quasi",
+         "msg": "Nel sud-ovest si dice davvero «chocolatine»! Altrove: pain au chocolat."
+        }
+       ]
+      },
+      {
+       "who": "La boulangère",
+       "fr": "Et avec ceci ?",
+       "it": "Altro?"
+      },
+      {
+       "me": "Dì che è tutto.",
+       "hint": "C'est…",
+       "ok": [
+        "c'est tout",
+        "ce sera tout",
+        "ça sera tout",
+        "rien d'autre",
+        "non c'est tout",
+        "c'est tout pour aujourd'hui"
+       ]
+      },
+      {
+       "who": "La boulangère",
+       "fr": "Alors, ça fait trois euros quarante.",
+       "it": "Allora, fanno tre euro e quaranta."
+      },
+      {
+       "me": "Non hai capito: chiedi di ripetere.",
+       "hint": "Vous pouvez…",
+       "ok": [
+        "vous pouvez répéter",
+        "pouvez-vous répéter",
+        "vous pouvez répéter le prix",
+        "combien",
+        "c'est combien",
+        "excusez-moi vous pouvez répéter",
+        "pardon",
+        "comment",
+        "vous pouvez répéter plus lentement"
+       ],
+       "err": [
+        {
+         "has": [
+          "tu peux répéter"
+         ],
+         "lvl": "quasi",
+         "msg": "Con una sconosciuta si dà del lei: «vous pouvez répéter ?»."
+        }
+       ]
+      },
+      {
+       "who": "La boulangère",
+       "fr": "Trois euros quarante.",
+       "it": "Tre euro e quaranta."
+      },
+      {
+       "me": "Paga e saluta.",
+       "hint": "Voilà…",
+       "ok": [
+        "voilà",
+        "voilà au revoir",
+        "voilà bonne journée",
+        "au revoir",
+        "bonne journée",
+        "voilà merci au revoir",
+        "tenez au revoir"
+       ]
+      },
+      {
+       "who": "La boulangère",
+       "fr": "Merci, bonne journée !",
+       "it": "Grazie, buona giornata!",
+       "end": true
+      }
+     ]
+    },
+    {
+     "t": "vf",
+     "consegna": "Leggi e rispondi",
+     "testo": "Le matin, Sophie va à la boulangerie. Elle achète une baguette pas trop cuite et deux croissants. Ça fait trois euros.",
+     "it": "La mattina Sophie va in panetteria. Compra una baguette non troppo cotta e due croissant. Fanno tre euro.",
+     "items": [
+      {
+       "s": "Sophie va al mercato.",
+       "v": false,
+       "why": "Va «à la boulangerie», in panetteria."
+      },
+      {
+       "s": "Compra due croissant.",
+       "v": true
+      },
+      {
+       "s": "Vuole la baguette ben cotta.",
+       "v": false,
+       "why": "«Pas trop cuite»: non troppo cotta."
+      }
+     ]
+    },
+    {
+     "t": "tr",
+     "consegna": "Traduci in francese",
+     "items": [
+      {
+       "it": "Una torta di mele, per favore.",
+       "a": [
+        "une tarte aux pommes, s'il vous plaît",
+        "je voudrais une tarte aux pommes"
+       ],
+       "err": [
+        {
+         "has": [
+          "une tarte de pommes"
+         ],
+         "lvl": "quasi",
+         "msg": "Per i gusti si usa à: une tarte aux pommes."
+        }
+       ]
+      },
+      {
+       "it": "È tutto, grazie.",
+       "a": [
+        "c'est tout, merci",
+        "ce sera tout, merci"
+       ]
+      },
+      {
+       "it": "Vado in panetteria.",
+       "a": [
+        "je vais à la boulangerie"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "spell",
+     "consegna": "Metti le lettere in fila",
+     "items": [
+      {
+       "fr": "pain",
+       "it": "pane"
+      },
+      {
+       "fr": "tarte",
+       "it": "torta"
+      }
+     ]
+    },
+    {
+     "t": "order",
+     "consegna": "Rimetti in ordine",
+     "items": [
+      {
+       "fr": "Je voudrais une baguette pas trop cuite.",
+       "it": "Vorrei una baguette non troppo cotta."
+      }
+     ]
+    },
+    {
+     "t": "dict",
+     "consegna": "Ascolta e scrivi",
+     "items": [
+      {
+       "fr": "Et avec ceci ?"
+      },
+      {
+       "fr": "Ça fait trois euros quarante."
+      }
+     ]
+    },
+    {
+     "t": "say",
+     "consegna": "Ascolta e ripeti",
+     "items": [
+      {
+       "fr": "Deux pains au chocolat, s'il vous plaît.",
+       "tip": "«pain»: la n non si legge, la vocale passa dal naso, quasi «pèn»."
+      },
+      {
+       "fr": "Une baguette bien cuite.",
+       "tip": "«cuite»: la u francese. Metti le labbra come per dire u e prova a dire i: «cüit»."
+      }
+     ]
+    }
+   ],
+   "emoji": "🥖"
+  },
+  {
+   "id": "p1-l4",
+   "n": 4,
+   "titolo": "Demander son chemin",
+   "it": "Chiedere la strada",
+   "livello": "A1+",
+   "durata": 18,
+   "spiegazione": [
+    "Per fermare qualcuno: «Excusez-moi» o «Pardon». Poi: «Où est… ?» o «Je cherche…» (cerco).",
+    "Le indicazioni: à droite (a destra), à gauche (a sinistra), tout droit (dritto), la première, la deuxième rue (la prima, la seconda strada).",
+    "Chi ti risponde userà vous: vous allez, vous prenez, vous tournez. Sono le stesse forme dell'imperativo: allez, prenez, tournez!",
+    "de + le si fondono in du: en face du musée, à côté du musée. Con il femminile: en face de la gare."
+   ],
+   "parole": [
+    {
+     "fr": "Excusez-moi…",
+     "it": "mi scusi…"
+    },
+    {
+     "fr": "Où est… ?",
+     "it": "dov'è…?"
+    },
+    {
+     "fr": "Je cherche la gare.",
+     "it": "cerco la stazione"
+    },
+    {
+     "fr": "à droite",
+     "it": "a destra"
+    },
+    {
+     "fr": "à gauche",
+     "it": "a sinistra"
+    },
+    {
+     "fr": "tout droit",
+     "it": "dritto"
+    },
+    {
+     "fr": "la deuxième rue",
+     "it": "la seconda strada"
+    },
+    {
+     "fr": "C'est loin ?",
+     "it": "è lontano?"
+    },
+    {
+     "fr": "à pied",
+     "it": "a piedi"
+    },
+    {
+     "fr": "en face de",
+     "it": "di fronte a"
+    },
+    {
+     "fr": "à côté de",
+     "it": "accanto a"
+    }
+   ],
+   "esercizi": [
+    {
+     "t": "emoji",
+     "consegna": "Tocca la figura giusta",
+     "items": [
+      {
+       "fr": "à gauche",
+       "opts": [
+        "⬅️",
+        "➡️",
+        "⬆️",
+        "⬇️"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "à droite",
+       "opts": [
+        "➡️",
+        "⬅️",
+        "⬆️",
+        "🔄"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "tout droit",
+       "opts": [
+        "⬆️",
+        "⬅️",
+        "➡️",
+        "⬇️"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "la gare",
+       "opts": [
+        "🚉",
+        "🏛️",
+        "🏥",
+        "⛪"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "t": "match",
+     "consegna": "Abbina le coppie",
+     "pairs": [
+      {
+       "fr": "à gauche",
+       "it": "a sinistra"
+      },
+      {
+       "fr": "à droite",
+       "it": "a destra"
+      },
+      {
+       "fr": "tout droit",
+       "it": "dritto"
+      },
+      {
+       "fr": "en face de",
+       "it": "di fronte a"
+      },
+      {
+       "fr": "à côté de",
+       "it": "accanto a"
+      }
+     ]
+    },
+    {
+     "t": "qcm",
+     "consegna": "Scegli la risposta giusta",
+     "items": [
+      {
+       "q": "«En face du musée» vuol dire…",
+       "opts": [
+        "di fronte al museo",
+        "accanto al museo",
+        "dietro al museo"
+       ],
+       "a": 0
+      },
+      {
+       "q": "Come chiedi se è lontano?",
+       "opts": [
+        "C'est loin ?",
+        "C'est long ?",
+        "Il est lointain ?"
+       ],
+       "a": 0,
+       "why": "long vuol dire lungo; loin vuol dire lontano."
+      }
+     ]
+    },
+    {
+     "t": "genre",
+     "consegna": "Un o une?",
+     "items": [
+      {
+       "w": "rue",
+       "g": "f",
+       "it": "strada"
+      },
+      {
+       "w": "musée",
+       "g": "m",
+       "it": "museo"
+      },
+      {
+       "w": "gare",
+       "g": "f",
+       "it": "stazione"
+      },
+      {
+       "w": "pont",
+       "g": "m",
+       "it": "ponte"
+      }
+     ]
+    },
+    {
+     "t": "fill",
+     "consegna": "Completa con la parola che manca",
+     "items": [
+      {
+       "s": "Vous allez tout ___.",
+       "it": "Andate sempre dritto.",
+       "a": [
+        "droit"
+       ]
+      },
+      {
+       "s": "Tournez à ___.",
+       "it": "Girate a sinistra.",
+       "a": [
+        "gauche"
+       ],
+       "err": [
+        {
+         "has": [
+          "droite"
+         ],
+         "msg": "droite è destra. Sinistra è gauche."
+        }
+       ]
+      },
+      {
+       "s": "La gare est en face ___ musée.",
+       "it": "La stazione è di fronte al museo.",
+       "a": [
+        "du"
+       ],
+       "err": [
+        {
+         "has": [
+          "de le"
+         ],
+         "msg": "de + le si fondono: du."
+        }
+       ]
+      },
+      {
+       "s": "Excusez-___, où est le musée ?",
+       "it": "Mi scusi, dov'è il museo?",
+       "a": [
+        "moi"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "listen",
+     "consegna": "Ascolta e capisci",
+     "items": [
+      {
+       "fr": "Prenez la première rue à droite.",
+       "opts": [
+        "Prenda la prima strada a destra.",
+        "Prenda la prima strada a sinistra.",
+        "Prenda la seconda strada a destra."
+       ],
+       "a": 0
+      },
+      {
+       "fr": "C'est à cinq minutes.",
+       "opts": [
+        "È a cinque minuti.",
+        "Sono le cinque.",
+        "Ci vogliono quindici minuti."
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "t": "dial",
+     "titolo": "Perdue à Lyon",
+     "scena": "Sei a Lione con la valigia e devi prendere il treno. Fermi un signore per strada.",
+     "lines": [
+      {
+       "me": "Fermalo e chiedi dov'è la stazione.",
+       "hint": "Excusez-moi, où…",
+       "ok": [
+        "où est la gare",
+        "je cherche la gare",
+        "où se trouve la gare",
+        "la gare s'il vous plaît",
+        "où est la gare s'il vous plaît",
+        "vous savez où est la gare"
+       ],
+       "err": [
+        {
+         "has": [
+          "le gare"
+         ],
+         "msg": "Gare è femminile: la gare."
+        }
+       ]
+      },
+      {
+       "who": "Un monsieur",
+       "fr": "La gare ? Alors… vous allez tout droit, puis vous prenez la deuxième rue à gauche.",
+       "it": "La stazione? Allora… va dritto, poi prende la seconda strada a sinistra."
+      },
+      {
+       "me": "Cosa ti ha detto? Scegli.",
+       "ch": [
+        {
+         "t": "Dritto, poi la seconda a sinistra."
+        },
+        {
+         "t": "Dritto, poi la seconda a destra.",
+         "msg": "«à gauche» vuol dire a sinistra."
+        },
+        {
+         "t": "La prima a sinistra, poi dritto.",
+         "msg": "Prima «tout droit», poi «la deuxième rue»: la seconda strada."
+        }
+       ]
+      },
+      {
+       "me": "Chiedi se è lontano.",
+       "hint": "C'est…",
+       "ok": [
+        "c'est loin",
+        "est-ce que c'est loin",
+        "c'est loin d'ici",
+        "c'est loin à pied",
+        "est-ce que c'est loin d'ici",
+        "c'est très loin",
+        "c'est loin à pied d'ici"
+       ],
+       "err": [
+        {
+         "has": [
+          "c'est long"
+         ],
+         "msg": "long vuol dire lungo. Lontano è loin: c'est loin ?"
+        }
+       ]
+      },
+      {
+       "who": "Un monsieur",
+       "fr": "Non, c'est à dix minutes à pied. La gare est en face du musée.",
+       "it": "No, è a dieci minuti a piedi. La stazione è di fronte al museo."
+      },
+      {
+       "me": "Dov'è la stazione?",
+       "ch": [
+        {
+         "t": "Di fronte al museo."
+        },
+        {
+         "t": "Accanto al museo.",
+         "msg": "«à côté de» è accanto; «en face de» è di fronte."
+        },
+        {
+         "t": "Dietro al museo.",
+         "msg": "Dietro sarebbe «derrière»."
+        }
+       ]
+      },
+      {
+       "me": "Ringrazia gentilmente.",
+       "hint": "Merci…",
+       "ok": [
+        "merci beaucoup",
+        "merci",
+        "merci bien",
+        "c'est très gentil",
+        "c'est gentil",
+        "merci beaucoup bonne journée",
+        "merci c'est très gentil",
+        "merci pour votre aide"
+       ]
+      },
+      {
+       "who": "Un monsieur",
+       "fr": "Je vous en prie. Bon voyage !",
+       "it": "Prego. Buon viaggio!",
+       "end": true
+      }
+     ]
+    },
+    {
+     "t": "vf",
+     "consegna": "Leggi e rispondi",
+     "testo": "Pour aller au musée, vous allez tout droit. Le musée est à côté de la poste, en face d'un petit café.",
+     "it": "Per andare al museo, andate dritto. Il museo è accanto alla posta, di fronte a un piccolo bar.",
+     "items": [
+      {
+       "s": "Il museo è accanto alla posta.",
+       "v": true
+      },
+      {
+       "s": "Bisogna girare a destra.",
+       "v": false,
+       "why": "«Tout droit»: sempre dritto."
+      },
+      {
+       "s": "Di fronte al museo c'è un bar.",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "tr",
+     "consegna": "Traduci in francese",
+     "items": [
+      {
+       "it": "Mi scusi, dov'è il museo?",
+       "a": [
+        "excusez-moi, où est le musée ?",
+        "pardon, où est le musée ?",
+        "excusez-moi, où se trouve le musée ?"
+       ]
+      },
+      {
+       "it": "Giri a destra.",
+       "a": [
+        "tournez à droite",
+        "vous tournez à droite",
+        "tourne à droite"
+       ]
+      },
+      {
+       "it": "È a dieci minuti a piedi.",
+       "a": [
+        "c'est à dix minutes à pied"
+       ],
+       "err": [
+        {
+         "has": [
+          "dix minutes de pied",
+          "dix minutes en pied"
+         ],
+         "msg": "A piedi si dice «à pied»."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "spell",
+     "consegna": "Metti le lettere in fila",
+     "items": [
+      {
+       "fr": "gauche",
+       "it": "sinistra"
+      },
+      {
+       "fr": "rue",
+       "it": "strada"
+      }
+     ]
+    },
+    {
+     "t": "order",
+     "consegna": "Rimetti in ordine",
+     "items": [
+      {
+       "fr": "Vous prenez la deuxième rue à droite.",
+       "it": "Prende la seconda strada a destra."
+      }
+     ]
+    },
+    {
+     "t": "dict",
+     "consegna": "Ascolta e scrivi",
+     "items": [
+      {
+       "fr": "C'est tout droit."
+      },
+      {
+       "fr": "La gare est à côté du musée."
+      }
+     ]
+    },
+    {
+     "t": "say",
+     "consegna": "Ascolta e ripeti",
+     "items": [
+      {
+       "fr": "Excusez-moi, où est la gare ?",
+       "tip": "«où est»: u-è, attaccati. «gare»: la e finale non si legge, «gar»."
+      },
+      {
+       "fr": "Tournez à gauche.",
+       "tip": "«gauche»: «gôsh», con la o chiusa e lunga."
+      }
+     ]
+    }
+   ],
+   "emoji": "🗺️"
+  },
+  {
+   "id": "p1-l5",
+   "n": 5,
+   "titolo": "À l'hôtel",
+   "it": "In albergo",
+   "livello": "A2",
+   "durata": 20,
+   "spiegazione": [
+    "Arrivando: «J'ai réservé une chambre» (ho prenotato una camera) oppure «J'ai une réservation au nom de…» (a nome di…).",
+    "J'ai réservé è il passé composé, il nostro passato prossimo: avoir + participio, come in italiano «ho prenotato».",
+    "Attenzione al falso amico: la camera è «une chambre». «Une caméra» è una videocamera!",
+    "Piani: le rez-de-chaussée è il piano terra, le premier étage il primo piano. E «compris» vuol dire incluso: le petit-déjeuner est compris."
+   ],
+   "parole": [
+    {
+     "fr": "une chambre",
+     "it": "una camera"
+    },
+    {
+     "fr": "J'ai réservé…",
+     "it": "ho prenotato…"
+    },
+    {
+     "fr": "au nom de…",
+     "it": "a nome di…"
+    },
+    {
+     "fr": "une nuit",
+     "it": "una notte"
+    },
+    {
+     "fr": "un lit double",
+     "it": "un letto matrimoniale"
+    },
+    {
+     "fr": "la clé",
+     "it": "la chiave"
+    },
+    {
+     "fr": "le petit-déjeuner",
+     "it": "la colazione"
+    },
+    {
+     "fr": "compris",
+     "it": "incluso"
+    },
+    {
+     "fr": "À quelle heure… ?",
+     "it": "a che ora…?"
+    },
+    {
+     "fr": "le rez-de-chaussée",
+     "it": "il piano terra"
+    },
+    {
+     "fr": "l'ascenseur",
+     "it": "l'ascensore"
+    }
+   ],
+   "esercizi": [
+    {
+     "t": "emoji",
+     "consegna": "Tocca la figura giusta",
+     "items": [
+      {
+       "fr": "la clé",
+       "opts": [
+        "🔑",
+        "🛏️",
+        "🚪",
+        "🧳"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "le lit",
+       "opts": [
+        "🛏️",
+        "🛋️",
+        "🪑",
+        "🚿"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "la valise",
+       "opts": [
+        "🧳",
+        "🎒",
+        "👜",
+        "💼"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "la douche",
+       "opts": [
+        "🚿",
+        "🛁",
+        "🚽",
+        "🪥"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "t": "match",
+     "consegna": "Abbina le coppie",
+     "pairs": [
+      {
+       "fr": "une chambre",
+       "it": "una camera"
+      },
+      {
+       "fr": "une nuit",
+       "it": "una notte"
+      },
+      {
+       "fr": "la clé",
+       "it": "la chiave"
+      },
+      {
+       "fr": "compris",
+       "it": "incluso"
+      },
+      {
+       "fr": "l'ascenseur",
+       "it": "l'ascensore"
+      }
+     ]
+    },
+    {
+     "t": "qcm",
+     "consegna": "Scegli la risposta giusta",
+     "items": [
+      {
+       "q": "«Une chambre» è…",
+       "opts": [
+        "una camera",
+        "una videocamera",
+        "un camerino"
+       ],
+       "a": 0,
+       "why": "La videocamera è une caméra: falso amico!"
+      },
+      {
+       "q": "«Le rez-de-chaussée» è…",
+       "opts": [
+        "il piano terra",
+        "il primo piano",
+        "la cantina"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "t": "genre",
+     "consegna": "Un o une?",
+     "items": [
+      {
+       "w": "chambre",
+       "g": "f",
+       "it": "camera"
+      },
+      {
+       "w": "lit",
+       "g": "m",
+       "it": "letto"
+      },
+      {
+       "w": "clé",
+       "g": "f",
+       "it": "chiave"
+      },
+      {
+       "w": "hôtel",
+       "g": "m",
+       "it": "albergo"
+      }
+     ]
+    },
+    {
+     "t": "fill",
+     "consegna": "Completa con la parola che manca",
+     "items": [
+      {
+       "s": "J'___ réservé une chambre.",
+       "it": "Ho prenotato una camera.",
+       "a": [
+        "ai"
+       ],
+       "err": [
+        {
+         "has": [
+          "suis"
+         ],
+         "msg": "Réserver vuole avoir: j'ai réservé."
+        }
+       ]
+      },
+      {
+       "s": "Une chambre pour deux ___.",
+       "it": "Una camera per due notti.",
+       "a": [
+        "nuits"
+       ],
+       "err": [
+        {
+         "has": [
+          "nuit"
+         ],
+         "msg": "Al plurale: nuits, con la s."
+        }
+       ]
+      },
+      {
+       "s": "Le petit-déjeuner est ___.",
+       "it": "La colazione è inclusa.",
+       "a": [
+        "compris",
+        "inclus"
+       ]
+      },
+      {
+       "s": "La chambre est au deuxième ___.",
+       "it": "La camera è al secondo piano.",
+       "a": [
+        "étage"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "listen",
+     "consegna": "Ascolta e capisci",
+     "items": [
+      {
+       "fr": "Le petit-déjeuner n'est pas compris.",
+       "opts": [
+        "La colazione non è inclusa.",
+        "La colazione è inclusa.",
+        "Non c'è colazione la domenica."
+       ],
+       "a": 0
+      },
+      {
+       "fr": "Votre chambre est au premier étage.",
+       "opts": [
+        "La camera è al primo piano.",
+        "La camera è al piano terra.",
+        "La camera è la prima a destra."
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "t": "dial",
+     "titolo": "Arrivée à l'hôtel",
+     "scena": "Sera, arrivate all'albergo dopo il viaggio. Alla reception c'è una signora sorridente.",
+     "lines": [
+      {
+       "who": "La réceptionniste",
+       "fr": "Bonsoir madame, bienvenue ! Je peux vous aider ?",
+       "it": "Buonasera signora, benvenuta! Posso aiutarla?"
+      },
+      {
+       "me": "Dille che hai prenotato una camera.",
+       "hint": "J'ai réservé…",
+       "ok": [
+        "j'ai réservé une chambre",
+        "j'ai une réservation",
+        "nous avons réservé une chambre",
+        "on a réservé une chambre",
+        "j'ai fait une réservation",
+        "nous avons une réservation",
+        "on a une réservation",
+        "oui j'ai réservé une chambre"
+       ],
+       "err": [
+        {
+         "has": [
+          "je suis réservé",
+          "je suis réservée"
+         ],
+         "msg": "Réserver vuole avoir: j'ai réservé."
+        },
+        {
+         "has": [
+          "une camera",
+          "une caméra"
+         ],
+         "msg": "La camera d'albergo è une chambre. (Une caméra è una videocamera!)"
+        },
+        {
+         "has": [
+          "prenoté",
+          "prénoté"
+         ],
+         "msg": "Prenotare è réserver: j'ai réservé."
+        }
+       ]
+      },
+      {
+       "who": "La réceptionniste",
+       "fr": "Très bien. À quel nom, s'il vous plaît ?",
+       "it": "Benissimo. A che nome, per favore?"
+      },
+      {
+       "me": "Dille il tuo nome.",
+       "hint": "Au nom de…",
+       "ok": [
+        "au nom de *",
+        "c'est au nom de *",
+        "à mon nom *",
+        "*"
+       ]
+      },
+      {
+       "who": "La réceptionniste",
+       "fr": "Parfait, je vous ai trouvée : une chambre double pour deux nuits, c'est bien ça ?",
+       "it": "Perfetto, l'ho trovata: una camera doppia per due notti, giusto?"
+      },
+      {
+       "me": "Conferma, oppure correggi: avevate prenotato tre notti.",
+       "ch": [
+        {
+         "fr": "Oui, c'est ça, merci.",
+         "go": "pdj"
+        },
+        {
+         "fr": "Non, trois nuits, s'il vous plaît.",
+         "go": "trois"
+        }
+       ]
+      },
+      {
+       "id": "trois",
+       "who": "La réceptionniste",
+       "fr": "Ah oui, pardon, trois nuits ! Vous avez raison.",
+       "it": "Ah sì, scusi, tre notti! Ha ragione."
+      },
+      {
+       "id": "pdj",
+       "who": "La réceptionniste",
+       "fr": "Le petit-déjeuner est compris. Voici votre clé : chambre 214, au deuxième étage.",
+       "it": "La colazione è inclusa. Ecco la sua chiave: camera 214, al secondo piano."
+      },
+      {
+       "me": "Chiedi a che ora è la colazione.",
+       "hint": "À quelle heure…",
+       "ok": [
+        "à quelle heure est le petit-déjeuner",
+        "le petit-déjeuner est à quelle heure",
+        "c'est à quelle heure le petit-déjeuner",
+        "à quelle heure c'est le petit-déjeuner",
+        "à quelle heure on prend le petit-déjeuner",
+        "le petit-déjeuner c'est à quelle heure",
+        "à quelle heure est servi le petit-déjeuner"
+       ],
+       "err": [
+        {
+         "has": [
+          "la colazione",
+          "le colazione"
+         ],
+         "msg": "La colazione è le petit-déjeuner."
+        },
+        {
+         "has": [
+          "la petit-déjeuner",
+          "la petit déjeuner"
+         ],
+         "msg": "Petit-déjeuner è maschile: le petit-déjeuner."
+        },
+        {
+         "has": [
+          "quelle ora",
+          "quel heure"
+         ],
+         "msg": "Ora si dice heure, femminile: à quelle heure."
+        }
+       ]
+      },
+      {
+       "who": "La réceptionniste",
+       "fr": "De sept heures à dix heures, dans la salle au rez-de-chaussée.",
+       "it": "Dalle sette alle dieci, nella sala al piano terra."
+      },
+      {
+       "me": "Quando e dove c'è la colazione?",
+       "ch": [
+        {
+         "t": "Dalle 7 alle 10, al piano terra."
+        },
+        {
+         "t": "Dalle 7 alle 10, al secondo piano.",
+         "msg": "«Rez-de-chaussée» è il piano terra. Al secondo piano c'è la vostra camera."
+        },
+        {
+         "t": "Dalle 6 alle 9, al piano terra.",
+         "msg": "«Sept heures» sono le 7, «dix heures» le 10."
+        }
+       ]
+      },
+      {
+       "me": "Chiedi dov'è l'ascensore.",
+       "hint": "Où est…",
+       "ok": [
+        "où est l'ascenseur",
+        "l'ascenseur est où",
+        "il y a un ascenseur",
+        "où se trouve l'ascenseur",
+        "est-ce qu'il y a un ascenseur",
+        "vous avez un ascenseur"
+       ],
+       "err": [
+        {
+         "has": [
+          "le ascenseur",
+          "la ascenseur"
+         ],
+         "msg": "Davanti a vocale: l'ascenseur."
+        }
+       ]
+      },
+      {
+       "who": "La réceptionniste",
+       "fr": "Juste là, à droite. Bon séjour !",
+       "it": "Proprio lì, a destra. Buon soggiorno!"
+      },
+      {
+       "me": "Ringrazia e augurale buona serata.",
+       "hint": "Merci, bonne…",
+       "ok": [
+        "bonne soirée",
+        "merci bonne soirée",
+        "merci beaucoup bonne soirée",
+        "merci à vous bonne soirée",
+        "bonne soirée à vous",
+        "merci bonne soirée à vous"
+       ],
+       "err": [
+        {
+         "has": [
+          "bonne nuit"
+         ],
+         "lvl": "quasi",
+         "msg": "Bonne nuit si dice andando a dormire. Qui è più naturale «bonne soirée»."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "vf",
+     "consegna": "Leggi e rispondi",
+     "testo": "J'ai réservé une chambre pour deux nuits. Le petit-déjeuner est servi de sept heures à dix heures, au rez-de-chaussée.",
+     "it": "Ho prenotato una camera per due notti. La colazione è servita dalle sette alle dieci, al piano terra.",
+     "items": [
+      {
+       "s": "La prenotazione è per due notti.",
+       "v": true
+      },
+      {
+       "s": "La colazione è servita fino alle 11.",
+       "v": false,
+       "why": "«De sept heures à dix heures»: dalle 7 alle 10."
+      },
+      {
+       "s": "La colazione è al piano terra.",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "tr",
+     "consegna": "Traduci in francese",
+     "items": [
+      {
+       "it": "Ho prenotato una camera per tre notti.",
+       "a": [
+        "j'ai réservé une chambre pour trois nuits"
+       ]
+      },
+      {
+       "it": "La colazione è inclusa?",
+       "a": [
+        "le petit-déjeuner est compris ?",
+        "est-ce que le petit-déjeuner est compris ?",
+        "le petit-déjeuner est inclus ?",
+        "est-ce que le petit-déjeuner est inclus ?"
+       ]
+      },
+      {
+       "it": "A nome di Noemi.",
+       "a": [
+        "au nom de noemi",
+        "c'est au nom de noemi",
+        "au nom de noémie"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "spell",
+     "consegna": "Metti le lettere in fila",
+     "items": [
+      {
+       "fr": "nuit",
+       "it": "notte"
+      },
+      {
+       "fr": "chambre",
+       "it": "camera"
+      }
+     ]
+    },
+    {
+     "t": "order",
+     "consegna": "Rimetti in ordine",
+     "items": [
+      {
+       "fr": "Nous avons réservé une chambre double.",
+       "it": "Abbiamo prenotato una camera doppia."
+      }
+     ]
+    },
+    {
+     "t": "dict",
+     "consegna": "Ascolta e scrivi",
+     "items": [
+      {
+       "fr": "Voici votre clé."
+      },
+      {
+       "fr": "Le petit-déjeuner est compris."
+      }
+     ]
+    },
+    {
+     "t": "say",
+     "consegna": "Ascolta e ripeti",
+     "items": [
+      {
+       "fr": "J'ai réservé une chambre pour deux nuits.",
+       "tip": "«chambre»: «shanbr», la an è nasale. «nuits»: «nüi», la s non si legge."
+      },
+      {
+       "fr": "À quelle heure est le petit-déjeuner ?",
+       "tip": "La h di heure non si sente e si lega: «ka-kè-lör»."
+      }
+     ]
+    }
+   ],
+   "emoji": "🏨"
+  },
+  {
+   "id": "p1-l6",
+   "n": 6,
+   "titolo": "Au marché",
+   "it": "Al mercato",
+   "livello": "A2",
+   "durata": 20,
+   "spiegazione": [
+    "Dopo una quantità si usa solo de, senza articolo: un kilo de tomates, un peu de fromage, beaucoup de fraises.",
+    "Per il prezzo: «c'est combien, le kilo ?» o «elles sont à combien ?». Alla fine: «je vous dois combien ?» (quanto le devo?).",
+    "Gli aggettivi si accordano: les fraises sont bonnes, les tomates sont mûres.",
+    "Al mercato «une livre» è mezzo chilo. «Un livre», al maschile, è un libro."
+   ],
+   "parole": [
+    {
+     "fr": "un kilo de…",
+     "it": "un chilo di…"
+    },
+    {
+     "fr": "une livre",
+     "it": "mezzo chilo"
+    },
+    {
+     "fr": "un peu de…",
+     "it": "un po' di…"
+    },
+    {
+     "fr": "des tomates",
+     "it": "dei pomodori"
+    },
+    {
+     "fr": "des fraises",
+     "it": "delle fragole"
+    },
+    {
+     "fr": "des pommes",
+     "it": "delle mele"
+    },
+    {
+     "fr": "du fromage",
+     "it": "del formaggio"
+    },
+    {
+     "fr": "mûr, mûre",
+     "it": "maturo, matura"
+    },
+    {
+     "fr": "goûter",
+     "it": "assaggiare"
+    },
+    {
+     "fr": "C'est combien, le kilo ?",
+     "it": "quanto costa al chilo?"
+    },
+    {
+     "fr": "Je vous dois combien ?",
+     "it": "quanto le devo?"
+    }
+   ],
+   "esercizi": [
+    {
+     "t": "emoji",
+     "consegna": "Tocca la figura giusta",
+     "items": [
+      {
+       "fr": "une fraise",
+       "opts": [
+        "🍓",
+        "🍒",
+        "🍅",
+        "🍎"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "une tomate",
+       "opts": [
+        "🍅",
+        "🍎",
+        "🌶️",
+        "🍓"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "une pomme",
+       "opts": [
+        "🍎",
+        "🍐",
+        "🍑",
+        "🍅"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "du fromage",
+       "opts": [
+        "🧀",
+        "🧈",
+        "🥚",
+        "🍞"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "t": "match",
+     "consegna": "Abbina le coppie",
+     "pairs": [
+      {
+       "fr": "un kilo",
+       "it": "un chilo"
+      },
+      {
+       "fr": "une livre",
+       "it": "mezzo chilo"
+      },
+      {
+       "fr": "mûr",
+       "it": "maturo"
+      },
+      {
+       "fr": "goûter",
+       "it": "assaggiare"
+      },
+      {
+       "fr": "un peu de",
+       "it": "un po' di"
+      }
+     ]
+    },
+    {
+     "t": "qcm",
+     "consegna": "Scegli la risposta giusta",
+     "items": [
+      {
+       "q": "Al mercato «une livre» è…",
+       "opts": [
+        "mezzo chilo",
+        "un libro",
+        "una sterlina"
+       ],
+       "a": 0,
+       "why": "Une livre (femminile) è mezzo chilo, o anche la sterlina. Un livre (maschile) è un libro."
+      },
+      {
+       "q": "Quale è giusta?",
+       "opts": [
+        "beaucoup des pommes",
+        "beaucoup de pommes",
+        "beaucoup pommes"
+       ],
+       "a": 1,
+       "why": "Dopo una quantità solo de: beaucoup de pommes."
+      }
+     ]
+    },
+    {
+     "t": "genre",
+     "consegna": "Un o une?",
+     "items": [
+      {
+       "w": "fraise",
+       "g": "f",
+       "it": "fragola"
+      },
+      {
+       "w": "fromage",
+       "g": "m",
+       "it": "formaggio"
+      },
+      {
+       "w": "pomme",
+       "g": "f",
+       "it": "mela"
+      },
+      {
+       "w": "marché",
+       "g": "m",
+       "it": "mercato"
+      }
+     ]
+    },
+    {
+     "t": "fill",
+     "consegna": "Completa con la parola che manca",
+     "items": [
+      {
+       "s": "Un kilo ___ tomates.",
+       "it": "Un chilo di pomodori.",
+       "a": [
+        "de"
+       ],
+       "err": [
+        {
+         "has": [
+          "des"
+         ],
+         "msg": "Dopo una quantità solo de: un kilo de tomates."
+        }
+       ]
+      },
+      {
+       "s": "Les fraises sont très ___.",
+       "it": "Le fragole sono molto buone.",
+       "a": [
+        "bonnes"
+       ],
+       "err": [
+        {
+         "has": [
+          "bons",
+          "bonne"
+         ],
+         "msg": "Femminile plurale: bonnes."
+        }
+       ]
+      },
+      {
+       "s": "Je vous ___ combien ?",
+       "it": "Quanto le devo?",
+       "a": [
+        "dois"
+       ]
+      },
+      {
+       "s": "Un peu ___ fromage.",
+       "it": "Un po' di formaggio.",
+       "a": [
+        "de"
+       ],
+       "err": [
+        {
+         "has": [
+          "du"
+         ],
+         "msg": "Dopo un peu solo de: un peu de fromage."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "listen",
+     "consegna": "Ascolta e capisci",
+     "items": [
+      {
+       "fr": "Elles sont à quatre euros le kilo.",
+       "opts": [
+        "Quattro euro al chilo.",
+        "Quaranta euro al chilo.",
+        "Quattro chili per un euro."
+       ],
+       "a": 0
+      },
+      {
+       "fr": "Vous voulez goûter ?",
+       "opts": [
+        "Vuole assaggiare?",
+        "Vuole pagare?",
+        "Vuole un sacchetto?"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "t": "dial",
+     "titolo": "Le marché du samedi",
+     "scena": "Sabato mattina al mercato. Un ortolano chiacchierone ti chiama al suo banco.",
+     "lines": [
+      {
+       "who": "Le maraîcher",
+       "fr": "Bonjour ! Elles sont belles, mes tomates, hein ? Qu'est-ce qu'il vous faut ?",
+       "it": "Buongiorno! Belli i miei pomodori, eh? Cosa le serve?"
+      },
+      {
+       "me": "Chiedi quanto costano al chilo.",
+       "hint": "C'est combien…",
+       "ok": [
+        "c'est combien le kilo",
+        "elles sont à combien",
+        "combien coûte le kilo",
+        "c'est combien le kilo de tomates",
+        "combien coûtent les tomates",
+        "les tomates sont à combien",
+        "combien le kilo",
+        "c'est combien les tomates",
+        "elles coûtent combien",
+        "ça coûte combien le kilo"
+       ],
+       "err": [
+        {
+         "has": [
+          "quanto costa"
+         ],
+         "msg": "In francese: c'est combien ?"
+        }
+       ]
+      },
+      {
+       "who": "Le maraîcher",
+       "fr": "Trois euros le kilo. Elles sont bien mûres, parfaites pour une salade !",
+       "it": "Tre euro al chilo. Sono belle mature, perfette per un'insalata!"
+      },
+      {
+       "me": "Chiedi un chilo di pomodori.",
+       "hint": "Un kilo de…",
+       "ok": [
+        "un kilo de tomates",
+        "je voudrais un kilo de tomates",
+        "je vais prendre un kilo de tomates",
+        "je prends un kilo",
+        "un kilo",
+        "je voudrais un kilo",
+        "j'en voudrais un kilo",
+        "j'en prends un kilo",
+        "je vais en prendre un kilo",
+        "donnez-moi un kilo de tomates"
+       ],
+       "err": [
+        {
+         "has": [
+          "un kilo des tomates",
+          "un kilo de les tomates"
+         ],
+         "msg": "Dopo una quantità solo de: un kilo de tomates."
+        },
+        {
+         "has": [
+          "un chilo"
+         ],
+         "msg": "In francese: un kilo."
+        }
+       ]
+      },
+      {
+       "who": "Le maraîcher",
+       "fr": "Voilà ! Avec ceci ? J'ai aussi des fraises, vous voulez goûter ?",
+       "it": "Ecco! Altro? Ho anche delle fragole, vuole assaggiare?"
+      },
+      {
+       "me": "Vuoi assaggiare? Scegli tu.",
+       "ch": [
+        {
+         "fr": "Oui, volontiers !",
+         "go": "oui"
+        },
+        {
+         "fr": "Non merci, ça ira.",
+         "go": "non"
+        }
+       ]
+      },
+      {
+       "id": "oui",
+       "who": "Le maraîcher",
+       "fr": "Tenez… Alors ?",
+       "it": "Tenga… Allora?"
+      },
+      {
+       "me": "Dì che sono buonissime.",
+       "hint": "Elles sont…",
+       "ok": [
+        "elles sont délicieuses",
+        "elles sont très bonnes",
+        "c'est délicieux",
+        "c'est très bon",
+        "elles sont super bonnes",
+        "elles sont excellentes",
+        "délicieuses",
+        "miam elles sont délicieuses",
+        "elles sont trop bonnes",
+        "très bonnes"
+       ],
+       "err": [
+        {
+         "has": [
+          "ils sont"
+         ],
+         "msg": "Fraises è femminile: elles sont."
+        },
+        {
+         "has": [
+          "elles sont très bons",
+          "elles sont bons",
+          "elles sont délicieux"
+         ],
+         "msg": "Accordo al femminile plurale: bonnes, délicieuses."
+        }
+       ]
+      },
+      {
+       "who": "Le maraîcher",
+       "fr": "Je vous en mets une barquette ?",
+       "it": "Gliene metto una vaschetta?"
+      },
+      {
+       "me": "Rispondi di sì.",
+       "hint": "Oui, …",
+       "ok": [
+        "oui",
+        "oui volontiers",
+        "volontiers",
+        "oui avec plaisir",
+        "d'accord",
+        "oui une barquette",
+        "allez oui"
+       ]
+      },
+      {
+       "who": "Le maraîcher",
+       "fr": "Et voilà, une barquette de fraises !",
+       "it": "Ed ecco, una vaschetta di fragole!",
+       "go": "payer"
+      },
+      {
+       "id": "non",
+       "who": "Le maraîcher",
+       "fr": "Pas de souci. Autre chose ?",
+       "it": "Nessun problema. Altro?"
+      },
+      {
+       "me": "Dì che è tutto.",
+       "hint": "C'est…",
+       "ok": [
+        "c'est tout",
+        "ce sera tout",
+        "non c'est tout",
+        "c'est tout pour aujourd'hui",
+        "rien d'autre",
+        "non ça ira",
+        "ça ira"
+       ]
+      },
+      {
+       "id": "payer",
+       "me": "Chiedi quanto gli devi.",
+       "hint": "Je vous dois…",
+       "ok": [
+        "je vous dois combien",
+        "combien je vous dois",
+        "ça fait combien",
+        "c'est combien",
+        "ça fait combien en tout",
+        "combien en tout",
+        "c'est combien en tout",
+        "ça vous fait combien"
+       ],
+       "err": [
+        {
+         "has": [
+          "je te dois"
+         ],
+         "lvl": "quasi",
+         "msg": "Con il venditore si dà del lei: je vous dois combien ?"
+        }
+       ]
+      },
+      {
+       "who": "Le maraîcher",
+       "fr": "Je regarde… voilà, c'est écrit sur le ticket. Merci, et bon week-end !",
+       "it": "Guardo… ecco, è scritto sullo scontrino. Grazie, e buon fine settimana!"
+      },
+      {
+       "me": "Saluta e ricambia l'augurio.",
+       "hint": "Merci, vous…",
+       "ok": [
+        "vous aussi",
+        "merci vous aussi",
+        "bon week-end",
+        "merci bon week-end",
+        "à vous aussi",
+        "bon week-end à vous",
+        "merci à vous aussi",
+        "au revoir bon week-end"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "vf",
+     "consegna": "Leggi e rispondi",
+     "testo": "Au marché, Paul achète un kilo de tomates, une livre de fraises et un peu de fromage. Les fraises sont très bonnes.",
+     "it": "Al mercato Paul compra un chilo di pomodori, mezzo chilo di fragole e un po' di formaggio. Le fragole sono buonissime.",
+     "items": [
+      {
+       "s": "Paul compra mezzo chilo di fragole.",
+       "v": true
+      },
+      {
+       "s": "Paul compra un chilo di formaggio.",
+       "v": false,
+       "why": "«Un peu de fromage»: un po' di formaggio. Il chilo è di pomodori."
+      },
+      {
+       "s": "Le fragole sono buone.",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "tr",
+     "consegna": "Traduci in francese",
+     "items": [
+      {
+       "it": "Un chilo di mele, per favore.",
+       "a": [
+        "un kilo de pommes, s'il vous plaît",
+        "je voudrais un kilo de pommes"
+       ],
+       "err": [
+        {
+         "has": [
+          "kilo des pommes"
+         ],
+         "msg": "Dopo una quantità solo de: un kilo de pommes."
+        }
+       ]
+      },
+      {
+       "it": "Quanto le devo?",
+       "a": [
+        "je vous dois combien ?",
+        "combien je vous dois ?"
+       ]
+      },
+      {
+       "it": "Posso assaggiare?",
+       "a": [
+        "je peux goûter ?",
+        "est-ce que je peux goûter ?",
+        "on peut goûter ?"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "spell",
+     "consegna": "Metti le lettere in fila",
+     "items": [
+      {
+       "fr": "pomme",
+       "it": "mela"
+      },
+      {
+       "fr": "fraise",
+       "it": "fragola"
+      }
+     ]
+    },
+    {
+     "t": "order",
+     "consegna": "Rimetti in ordine",
+     "items": [
+      {
+       "fr": "Je voudrais un peu de fromage, s'il vous plaît.",
+       "it": "Vorrei un po' di formaggio, per favore."
+      }
+     ]
+    },
+    {
+     "t": "dict",
+     "consegna": "Ascolta e scrivi",
+     "items": [
+      {
+       "fr": "Elles sont bien mûres."
+      },
+      {
+       "fr": "Trois euros le kilo."
+      }
+     ]
+    },
+    {
+     "t": "say",
+     "consegna": "Ascolta e ripeti",
+     "items": [
+      {
+       "fr": "Un kilo de fraises, s'il vous plaît.",
+       "tip": "«fraises»: «frèz». La s finale non si legge, quella in mezzo suona come una z."
+      },
+      {
+       "fr": "Je vous dois combien ?",
+       "tip": "«combien»: «kon-biàn», due vocali nasali di fila."
+      }
+     ]
+    }
+   ],
+   "emoji": "🍓"
+  },
+  {
+   "id": "p1-l7",
+   "n": 7,
+   "titolo": "Raconter son week-end",
+   "it": "Raccontare il fine settimana",
+   "livello": "A2",
+   "durata": 21,
+   "spiegazione": [
+    "Il passé composé è il nostro passato prossimo: avoir o être + participio. Quasi tutti i verbi vogliono avoir: j'ai mangé, j'ai vu, on a fait.",
+    "Con être vanno soprattutto i verbi di movimento: aller, venir, partir, arriver, rester, rentrer. Il participio si accorda: je suis allée (se sei una donna), on est restés.",
+    "Attenzione: «sono stata» è «j'ai été», con avoir.",
+    "Nel parlato «nous» si dice quasi sempre «on»: on a mangé, on est partis. Per dire com'è andata: «c'était super !»."
+   ],
+   "parole": [
+    {
+     "fr": "le week-end dernier",
+     "it": "lo scorso fine settimana"
+    },
+    {
+     "fr": "samedi",
+     "it": "sabato"
+    },
+    {
+     "fr": "dimanche",
+     "it": "domenica"
+    },
+    {
+     "fr": "Je suis allée…",
+     "it": "sono andata…"
+    },
+    {
+     "fr": "J'ai mangé…",
+     "it": "ho mangiato…"
+    },
+    {
+     "fr": "J'ai vu…",
+     "it": "ho visto…"
+    },
+    {
+     "fr": "On est restés à la maison.",
+     "it": "siamo rimasti a casa"
+    },
+    {
+     "fr": "une balade",
+     "it": "una passeggiata"
+    },
+    {
+     "fr": "Il a plu.",
+     "it": "ha piovuto"
+    },
+    {
+     "fr": "Il faisait beau.",
+     "it": "c'era bel tempo"
+    },
+    {
+     "fr": "C'était super !",
+     "it": "è stato bellissimo!"
+    }
+   ],
+   "esercizi": [
+    {
+     "t": "emoji",
+     "consegna": "Tocca la figura giusta",
+     "items": [
+      {
+       "fr": "la plage",
+       "opts": [
+        "🏖️",
+        "🏔️",
+        "🏙️",
+        "🌲"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "il pleut",
+       "opts": [
+        "🌧️",
+        "☀️",
+        "❄️",
+        "🌈"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "un film",
+       "opts": [
+        "🎬",
+        "📚",
+        "🎵",
+        "🎨"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "il fait beau",
+       "opts": [
+        "☀️",
+        "🌧️",
+        "❄️",
+        "🌫️"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "t": "match",
+     "consegna": "Abbina le coppie",
+     "pairs": [
+      {
+       "fr": "samedi",
+       "it": "sabato"
+      },
+      {
+       "fr": "dimanche",
+       "it": "domenica"
+      },
+      {
+       "fr": "hier",
+       "it": "ieri"
+      },
+      {
+       "fr": "il a plu",
+       "it": "ha piovuto"
+      },
+      {
+       "fr": "c'était super",
+       "it": "è stato bellissimo"
+      }
+     ]
+    },
+    {
+     "t": "qcm",
+     "consegna": "Scegli la risposta giusta",
+     "items": [
+      {
+       "q": "Quale è giusta?",
+       "opts": [
+        "J'ai allé à Paris.",
+        "Je suis allée à Paris.",
+        "Je suis aller à Paris."
+       ],
+       "a": 1,
+       "why": "Aller vuole être, e il participio si accorda: je suis allée."
+      },
+      {
+       "q": "«Il a plu» vuol dire…",
+       "opts": [
+        "ha piovuto",
+        "gli è piaciuto",
+        "ha pianto"
+       ],
+       "a": 0,
+       "why": "Plu viene da pleuvoir, piovere."
+      }
+     ]
+    },
+    {
+     "t": "genre",
+     "consegna": "Un o une?",
+     "items": [
+      {
+       "w": "plage",
+       "g": "f",
+       "it": "spiaggia"
+      },
+      {
+       "w": "film",
+       "g": "m"
+      },
+      {
+       "w": "mer",
+       "g": "f",
+       "it": "mare"
+      },
+      {
+       "w": "week-end",
+       "g": "m"
+      }
+     ]
+    },
+    {
+     "t": "fill",
+     "consegna": "Completa con la parola che manca",
+     "items": [
+      {
+       "s": "Samedi, je ___ allée au cinéma.",
+       "it": "Sabato sono andata al cinema.",
+       "a": [
+        "suis"
+       ],
+       "err": [
+        {
+         "has": [
+          "ai"
+         ],
+         "msg": "Aller vuole être: je suis allée."
+        }
+       ]
+      },
+      {
+       "s": "Hier, j'___ mangé une pizza.",
+       "it": "Ieri ho mangiato una pizza.",
+       "a": [
+        "ai"
+       ]
+      },
+      {
+       "s": "Dimanche, nous ___ restés à la maison.",
+       "it": "Domenica siamo rimasti a casa.",
+       "a": [
+        "sommes"
+       ],
+       "err": [
+        {
+         "has": [
+          "avons"
+         ],
+         "msg": "Rester vuole être: nous sommes restés."
+        }
+       ]
+      },
+      {
+       "s": "Elle est ___ à huit heures.",
+       "it": "È partita alle otto.",
+       "a": [
+        "partie"
+       ],
+       "err": [
+        {
+         "has": [
+          "parti"
+         ],
+         "msg": "Con être il participio si accorda: elle est partie."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "listen",
+     "consegna": "Ascolta e capisci",
+     "items": [
+      {
+       "fr": "On est rentrés tard.",
+       "opts": [
+        "Siamo tornati tardi.",
+        "Siamo entrati tardi.",
+        "Siamo partiti presto."
+       ],
+       "a": 0
+      },
+      {
+       "fr": "J'ai vu un super film.",
+       "opts": [
+        "Ho visto un film fantastico.",
+        "Voglio vedere un film.",
+        "Ho girato un film."
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "t": "dial",
+     "titolo": "Lundi matin",
+     "scena": "Lunedì. Camille ti scrive una nota vocale per sapere com'è andato il weekend.",
+     "lines": [
+      {
+       "who": "Camille",
+       "fr": "Salut ! Alors, c'était bien ton week-end ?",
+       "it": "Ciao! Allora, com'è andato il tuo weekend?"
+      },
+      {
+       "me": "Dille che è stato bellissimo.",
+       "hint": "C'était…",
+       "ok": [
+        "c'était super",
+        "c'était génial",
+        "c'était très bien",
+        "très bien",
+        "super",
+        "génial",
+        "c'était top",
+        "c'était trop bien",
+        "c'était super et toi",
+        "c'était génial et toi"
+       ],
+       "err": [
+        {
+         "has": [
+          "il était super",
+          "c'est été",
+          "il a été super"
+         ],
+         "msg": "Per dire com'è andata: «c'était super» (l'imperfetto di c'est)."
+        }
+       ]
+      },
+      {
+       "who": "Camille",
+       "fr": "Ah oui ? Qu'est-ce que tu as fait ?",
+       "it": "Ah sì? Che cosa hai fatto?"
+      },
+      {
+       "me": "Dille che sabato sei andata al mare.",
+       "hint": "Samedi, je suis…",
+       "ok": [
+        "samedi je suis allée à la mer",
+        "samedi je suis allée à la plage",
+        "je suis allée à la mer samedi",
+        "je suis allée à la plage samedi",
+        "samedi on est allés à la mer",
+        "samedi on est allés à la plage",
+        "samedi nous sommes allés à la mer",
+        "samedi on est allé à la mer",
+        "samedi on est allé à la plage"
+       ],
+       "err": [
+        {
+         "has": [
+          "j'ai allé",
+          "j'ai allée",
+          "je ai allé",
+          "on a allé"
+         ],
+         "msg": "Aller vuole être: je suis allée."
+        },
+        {
+         "has": [
+          "je suis allé"
+         ],
+         "lvl": "quasi",
+         "msg": "Sei una donna: je suis allée. Si pronuncia uguale, ma si scrive con la e."
+        },
+        {
+         "has": [
+          "au mer"
+         ],
+         "msg": "Mer è femminile: à la mer."
+        },
+        {
+         "has": [
+          "je suis aller"
+         ],
+         "msg": "Ci vuole il participio: je suis allée."
+        }
+       ]
+      },
+      {
+       "who": "Camille",
+       "fr": "Trop bien ! Il faisait beau ?",
+       "it": "Che bello! C'era bel tempo?"
+      },
+      {
+       "me": "Che tempo faceva? Scegli tu.",
+       "ch": [
+        {
+         "fr": "Oui, il faisait très beau !",
+         "go": "beau"
+        },
+        {
+         "fr": "Non, il a plu tout l'après-midi…",
+         "go": "pluie"
+        }
+       ]
+      },
+      {
+       "id": "beau",
+       "who": "Camille",
+       "fr": "Tu as de la chance ! Ici, il a plu tout le week-end.",
+       "it": "Che fortuna! Qui ha piovuto tutto il weekend.",
+       "go": "dim"
+      },
+      {
+       "id": "pluie",
+       "who": "Camille",
+       "fr": "Oh non, dommage ! Ici aussi, il a plu tout le week-end.",
+       "it": "Oh no, peccato! Anche qui ha piovuto tutto il weekend."
+      },
+      {
+       "id": "dim",
+       "who": "Camille",
+       "fr": "Et dimanche ?",
+       "it": "E domenica?"
+      },
+      {
+       "me": "Dille che domenica siete rimasti a casa e avete guardato un film.",
+       "hint": "Dimanche, on est restés…",
+       "ok": [
+        "dimanche on est restés à la maison et on a regardé un film",
+        "dimanche on est resté à la maison et on a regardé un film",
+        "dimanche nous sommes restés à la maison et nous avons regardé un film",
+        "dimanche on est restés à la maison on a regardé un film",
+        "dimanche on est restés chez nous et on a regardé un film",
+        "dimanche on est restés à la maison et on a vu un film",
+        "on est restés à la maison et on a regardé un film",
+        "on est restés à la maison et on a vu un film",
+        "dimanche on est restées à la maison et on a regardé un film"
+       ],
+       "err": [
+        {
+         "has": [
+          "on a resté",
+          "nous avons resté",
+          "j'ai resté",
+          "on a restés"
+         ],
+         "msg": "Rester vuole être: on est restés."
+        },
+        {
+         "has": [
+          "on a guardé",
+          "on a gardé un film"
+         ],
+         "msg": "Guardare (un film) è regarder: on a regardé un film."
+        },
+        {
+         "has": [
+          "dans la maison"
+         ],
+         "lvl": "quasi",
+         "msg": "«A casa» si dice «à la maison» o «chez nous»."
+        }
+       ]
+      },
+      {
+       "who": "Camille",
+       "fr": "Quel film ?",
+       "it": "Che film?"
+      },
+      {
+       "me": "Dille il titolo, anche inventato.",
+       "hint": "C'est…",
+       "ok": [
+        "*"
+       ]
+      },
+      {
+       "who": "Camille",
+       "fr": "Je ne connais pas ! Tu me le conseilles ?",
+       "it": "Non lo conosco! Me lo consigli?"
+      },
+      {
+       "me": "Rispondi tu.",
+       "ch": [
+        {
+         "fr": "Oui, il est génial !"
+        },
+        {
+         "fr": "Bof, pas vraiment."
+        }
+       ]
+      },
+      {
+       "who": "Camille",
+       "fr": "D'accord, je note ! Bon, je file. Bisous !",
+       "it": "Va bene, me lo segno! Bene, scappo. Un bacio!"
+      },
+      {
+       "me": "Salutala.",
+       "hint": "Bisous…",
+       "ok": [
+        "bisous",
+        "salut",
+        "à plus",
+        "à bientôt",
+        "ciao",
+        "bisous à bientôt",
+        "à plus tard",
+        "bisous à plus"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "vf",
+     "consegna": "Leggi e rispondi",
+     "testo": "Samedi, Léa est allée au marché avec sa sœur. Dimanche, il a plu, alors elle est restée à la maison et elle a lu un livre.",
+     "it": "Sabato Léa è andata al mercato con sua sorella. Domenica ha piovuto, quindi è rimasta a casa e ha letto un libro.",
+     "items": [
+      {
+       "s": "Sabato Léa è andata al mercato.",
+       "v": true
+      },
+      {
+       "s": "Domenica c'era il sole.",
+       "v": false,
+       "why": "«Il a plu»: ha piovuto."
+      },
+      {
+       "s": "Domenica ha letto un libro.",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "tr",
+     "consegna": "Traduci in francese",
+     "items": [
+      {
+       "it": "Sabato sono andata al mercato.",
+       "a": [
+        "samedi, je suis allée au marché",
+        "je suis allée au marché samedi"
+       ],
+       "err": [
+        {
+         "has": [
+          "je suis allé"
+         ],
+         "lvl": "quasi",
+         "msg": "Al femminile: allée."
+        },
+        {
+         "has": [
+          "à le marché"
+         ],
+         "msg": "à + le diventa au: au marché."
+        }
+       ]
+      },
+      {
+       "it": "Abbiamo mangiato al ristorante.",
+       "a": [
+        "on a mangé au restaurant",
+        "nous avons mangé au restaurant"
+       ]
+      },
+      {
+       "it": "È stato bellissimo!",
+       "a": [
+        "c'était super !",
+        "c'était génial !",
+        "c'était magnifique !",
+        "c'était très beau !",
+        "c'était trop bien !"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "spell",
+     "consegna": "Metti le lettere in fila",
+     "items": [
+      {
+       "fr": "plage",
+       "it": "spiaggia"
+      },
+      {
+       "fr": "hier",
+       "it": "ieri"
+      }
+     ]
+    },
+    {
+     "t": "order",
+     "consegna": "Rimetti in ordine",
+     "items": [
+      {
+       "fr": "Le week-end dernier, on est allés à la mer.",
+       "it": "Lo scorso weekend siamo andati al mare.",
+       "alt": [
+        "On est allés à la mer le week-end dernier."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "dict",
+     "consegna": "Ascolta e scrivi",
+     "items": [
+      {
+       "fr": "Qu'est-ce que tu as fait ?"
+      },
+      {
+       "fr": "Il a plu tout le week-end."
+      }
+     ]
+    },
+    {
+     "t": "say",
+     "consegna": "Ascolta e ripeti",
+     "items": [
+      {
+       "fr": "Je suis allée à la plage.",
+       "tip": "«allée»: «alé». «plage»: «plaj», con la g dolce come in garage."
+      },
+      {
+       "fr": "C'était super !",
+       "tip": "«c'était»: «sétè». «super» con la u francese: «süpèr»."
+      }
+     ]
+    }
+   ],
+   "emoji": "🏖️"
+  },
+  {
+   "id": "p1-l8",
+   "n": 8,
+   "titolo": "Faire des projets",
+   "it": "Fare progetti",
+   "livello": "A2",
+   "durata": 21,
+   "spiegazione": [
+    "Per i progetti si usa il futuro prossimo: aller + infinito. Je vais partir, on va visiter, tu vas voir. Nel parlato è il futuro più comune.",
+    "Con i paesi femminili si usa en: en France, en Italie, en Bretagne. Con quelli maschili au: au Portugal, au Maroc.",
+    "I mezzi: en train, en avion, en voiture; ma à pied e à vélo.",
+    "«Non vedo l'ora!» è «J'ai hâte !». Il calco dall'italiano non funziona."
+   ],
+   "parole": [
+    {
+     "fr": "Je vais partir.",
+     "it": "partirò"
+    },
+    {
+     "fr": "On va visiter…",
+     "it": "visiteremo…"
+    },
+    {
+     "fr": "l'été prochain",
+     "it": "la prossima estate"
+    },
+    {
+     "fr": "en août",
+     "it": "ad agosto"
+    },
+    {
+     "fr": "en train",
+     "it": "in treno"
+    },
+    {
+     "fr": "en avion",
+     "it": "in aereo"
+    },
+    {
+     "fr": "à vélo",
+     "it": "in bici"
+    },
+    {
+     "fr": "deux semaines",
+     "it": "due settimane"
+    },
+    {
+     "fr": "J'ai hâte !",
+     "it": "non vedo l'ora!"
+    },
+    {
+     "fr": "la valise",
+     "it": "la valigia"
+    },
+    {
+     "fr": "Bonnes vacances !",
+     "it": "buone vacanze!"
+    }
+   ],
+   "esercizi": [
+    {
+     "t": "emoji",
+     "consegna": "Tocca la figura giusta",
+     "items": [
+      {
+       "fr": "en avion",
+       "opts": [
+        "✈️",
+        "🚆",
+        "🚗",
+        "🚲"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "en train",
+       "opts": [
+        "🚆",
+        "✈️",
+        "🚌",
+        "🚢"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "à vélo",
+       "opts": [
+        "🚲",
+        "🛴",
+        "🚗",
+        "🏍️"
+       ],
+       "a": 0
+      },
+      {
+       "fr": "la mer",
+       "opts": [
+        "🌊",
+        "🏔️",
+        "🏜️",
+        "🌳"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "t": "match",
+     "consegna": "Abbina le coppie",
+     "pairs": [
+      {
+       "fr": "l'été prochain",
+       "it": "la prossima estate"
+      },
+      {
+       "fr": "en août",
+       "it": "ad agosto"
+      },
+      {
+       "fr": "deux semaines",
+       "it": "due settimane"
+      },
+      {
+       "fr": "j'ai hâte",
+       "it": "non vedo l'ora"
+      },
+      {
+       "fr": "la valise",
+       "it": "la valigia"
+      }
+     ]
+    },
+    {
+     "t": "qcm",
+     "consegna": "Scegli la risposta giusta",
+     "items": [
+      {
+       "q": "«J'ai hâte !» vuol dire…",
+       "opts": [
+        "Non vedo l'ora!",
+        "Ho fretta!",
+        "Ho fame!"
+       ],
+       "a": 0,
+       "why": "«Ho fretta» si dice «je suis pressée»."
+      },
+      {
+       "q": "Quale è giusta?",
+       "opts": [
+        "Je vais aller en Italie.",
+        "Je vais aller à l'Italie.",
+        "Je vais aller au Italie."
+       ],
+       "a": 0,
+       "why": "Con i paesi femminili: en Italie, en France."
+      }
+     ]
+    },
+    {
+     "t": "genre",
+     "consegna": "Un o une?",
+     "items": [
+      {
+       "w": "voyage",
+       "g": "m",
+       "it": "viaggio"
+      },
+      {
+       "w": "valise",
+       "g": "f",
+       "it": "valigia"
+      },
+      {
+       "w": "semaine",
+       "g": "f",
+       "it": "settimana"
+      },
+      {
+       "w": "train",
+       "g": "m",
+       "it": "treno"
+      }
+     ]
+    },
+    {
+     "t": "fill",
+     "consegna": "Completa con la parola che manca",
+     "items": [
+      {
+       "s": "Demain, je ___ partir.",
+       "it": "Domani partirò.",
+       "a": [
+        "vais"
+       ]
+      },
+      {
+       "s": "On ___ visiter Paris.",
+       "it": "Visiteremo Parigi.",
+       "a": [
+        "va"
+       ]
+      },
+      {
+       "s": "Ils vont voyager ___ voiture.",
+       "it": "Viaggeranno in macchina.",
+       "a": [
+        "en"
+       ],
+       "err": [
+        {
+         "has": [
+          "avec la",
+          "dans la"
+         ],
+         "msg": "Per il mezzo di trasporto: en voiture."
+        }
+       ]
+      },
+      {
+       "s": "Je vais au travail ___ vélo.",
+       "it": "Vado al lavoro in bici.",
+       "a": [
+        "à"
+       ],
+       "err": [
+        {
+         "has": [
+          "en"
+         ],
+         "lvl": "quasi",
+         "msg": "Si sente dire anche «en vélo», ma la forma corretta è «à vélo»."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "t": "listen",
+     "consegna": "Ascolta e capisci",
+     "items": [
+      {
+       "fr": "On va partir en septembre.",
+       "opts": [
+        "Partiremo a settembre.",
+        "Siamo partiti a settembre.",
+        "Partiamo a dicembre."
+       ],
+       "a": 0
+      },
+      {
+       "fr": "Tu vas adorer !",
+       "opts": [
+        "Ti piacerà tantissimo!",
+        "Ti stai annoiando!",
+        "L'hai adorato!"
+       ],
+       "a": 0
+      }
+     ]
+    },
+    {
+     "t": "dial",
+     "titolo": "Les vacances d'été",
+     "scena": "Camille vi ha invitati a cena e chiede dei vostri progetti per l'estate.",
+     "lines": [
+      {
+       "who": "Camille",
+       "fr": "Dis, vous partez en vacances cet été ?",
+       "it": "Senti, partite in vacanza quest'estate?"
+      },
+      {
+       "me": "Dille che ad agosto andrete in Francia.",
+       "hint": "On va aller…",
+       "ok": [
+        "on va aller en france en août",
+        "oui on va aller en france en août",
+        "on va partir en france en août",
+        "en août on va en france",
+        "on va en france en août",
+        "nous allons en france en août",
+        "nous allons aller en france en août",
+        "en août on va aller en france",
+        "oui en août on va en france"
+       ],
+       "err": [
+        {
+         "has": [
+          "à la france",
+          "à france",
+          "au france"
+         ],
+         "msg": "Con i paesi femminili si usa en: en France."
+        },
+        {
+         "has": [
+          "en agosto",
+          "en aout",
+          "à août",
+          "au août"
+         ],
+         "msg": "Agosto è août, e si dice «en août» (si legge «ut»)."
+        }
+       ]
+      },
+      {
+       "who": "Camille",
+       "fr": "Génial ! Vous allez où exactement ?",
+       "it": "Fantastico! Dove andate esattamente?"
+      },
+      {
+       "me": "Dove andate? Scegli tu.",
+       "ch": [
+        {
+         "fr": "On va visiter la Bretagne.",
+         "go": "bzh"
+        },
+        {
+         "fr": "On va visiter la Provence.",
+         "go": "pro"
+        }
+       ]
+      },
+      {
+       "id": "bzh",
+       "who": "Camille",
+       "fr": "Oh, la Bretagne, c'est magnifique ! Il faut manger des crêpes.",
+       "it": "Oh, la Bretagna è magnifica! Dovete mangiare le crêpe.",
+       "go": "comment"
+      },
+      {
+       "id": "pro",
+       "who": "Camille",
+       "fr": "Oh, la Provence, c'est magnifique ! Il faut voir les champs de lavande.",
+       "it": "Oh, la Provenza è magnifica! Dovete vedere i campi di lavanda."
+      },
+      {
+       "id": "comment",
+       "who": "Camille",
+       "fr": "Et vous y allez comment ? En avion ?",
+       "it": "E come ci andate? In aereo?"
+      },
+      {
+       "me": "Dille che andrete in treno.",
+       "hint": "Non, en…",
+       "ok": [
+        "en train",
+        "non en train",
+        "on va y aller en train",
+        "on y va en train",
+        "on va prendre le train",
+        "non on va prendre le train",
+        "non on y va en train",
+        "nous allons prendre le train",
+        "non on va y aller en train",
+        "on part en train"
+       ],
+       "err": [
+        {
+         "has": [
+          "avec le train",
+          "avec train"
+         ],
+         "msg": "Per il mezzo si usa en: en train."
+        },
+        {
+         "has": [
+          "dans le train"
+         ],
+         "lvl": "quasi",
+         "msg": "«Dans le train» è «dentro il treno». Per il mezzo: en train."
+        }
+       ]
+      },
+      {
+       "who": "Camille",
+       "fr": "Bonne idée, c'est plus tranquille. Vous partez combien de temps ?",
+       "it": "Buona idea, è più tranquillo. Per quanto tempo partite?"
+      },
+      {
+       "me": "Dille: due settimane.",
+       "hint": "Deux…",
+       "ok": [
+        "deux semaines",
+        "pendant deux semaines",
+        "on part deux semaines",
+        "on va partir deux semaines",
+        "pour deux semaines",
+        "on part pour deux semaines",
+        "on part pendant deux semaines",
+        "deux semaines je crois"
+       ],
+       "err": [
+        {
+         "has": [
+          "deux settimane"
+         ],
+         "msg": "Settimana è semaine: deux semaines."
+        }
+       ]
+      },
+      {
+       "who": "Camille",
+       "fr": "La chance ! Tu dois avoir hâte.",
+       "it": "Che fortuna! Non vedrai l'ora."
+      },
+      {
+       "me": "Dille che non vedi l'ora!",
+       "hint": "J'ai…",
+       "ok": [
+        "j'ai hâte",
+        "oui j'ai hâte",
+        "j'ai trop hâte",
+        "j'ai vraiment hâte",
+        "oh oui j'ai hâte",
+        "oui j'ai trop hâte",
+        "oui j'ai vraiment hâte"
+       ],
+       "err": [
+        {
+         "has": [
+          "je ne vois pas l'heure",
+          "je vois pas l'heure"
+         ],
+         "msg": "È un calco dall'italiano! «Non vedo l'ora» si dice «j'ai hâte»."
+        },
+        {
+         "has": [
+          "je suis hâte"
+         ],
+         "msg": "Si usa avoir: j'ai hâte."
+        }
+       ]
+      },
+      {
+       "who": "Camille",
+       "fr": "Envoie-moi des photos, hein ! Bonnes vacances !",
+       "it": "Mandami delle foto, eh! Buone vacanze!"
+      },
+      {
+       "me": "Promettiglielo e ringrazia.",
+       "hint": "Promis…",
+       "ok": [
+        "promis merci",
+        "promis",
+        "merci promis",
+        "oui promis merci",
+        "promis merci beaucoup",
+        "d'accord merci",
+        "promis à bientôt",
+        "oui promis"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "vf",
+     "consegna": "Leggi e rispondi",
+     "testo": "L'été prochain, Thomas et Julie vont partir en Provence. Ils vont prendre le train et rester deux semaines. Ils ont hâte de voir les champs de lavande.",
+     "it": "La prossima estate Thomas e Julie partiranno per la Provenza. Prenderanno il treno e resteranno due settimane. Non vedono l'ora di vedere i campi di lavanda.",
+     "items": [
+      {
+       "s": "Thomas e Julie andranno in aereo.",
+       "v": false,
+       "why": "«Ils vont prendre le train»: in treno."
+      },
+      {
+       "s": "Resteranno due settimane.",
+       "v": true
+      },
+      {
+       "s": "Vogliono vedere i campi di lavanda.",
+       "v": true
+      }
+     ]
+    },
+    {
+     "t": "tr",
+     "consegna": "Traduci in francese",
+     "items": [
+      {
+       "it": "La prossima estate andremo in Bretagna.",
+       "a": [
+        "l'été prochain, on va aller en bretagne",
+        "l'été prochain, nous allons aller en bretagne",
+        "l'été prochain, on va en bretagne",
+        "l'été prochain, nous allons en bretagne"
+       ],
+       "err": [
+        {
+         "has": [
+          "à la bretagne"
+         ],
+         "msg": "Con le regioni femminili si usa en: en Bretagne."
+        }
+       ]
+      },
+      {
+       "it": "Partiamo in treno.",
+       "a": [
+        "on part en train",
+        "nous partons en train"
+       ]
+      },
+      {
+       "it": "Non vedo l'ora!",
+       "a": [
+        "j'ai hâte !",
+        "j'ai trop hâte !"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "spell",
+     "consegna": "Metti le lettere in fila",
+     "items": [
+      {
+       "fr": "train",
+       "it": "treno"
+      },
+      {
+       "fr": "valise",
+       "it": "valigia"
+      }
+     ]
+    },
+    {
+     "t": "order",
+     "consegna": "Rimetti in ordine",
+     "items": [
+      {
+       "fr": "L'été prochain, on va visiter la Provence en train.",
+       "it": "La prossima estate visiteremo la Provenza in treno.",
+       "alt": [
+        "On va visiter la Provence en train l'été prochain."
+       ]
+      }
+     ]
+    },
+    {
+     "t": "dict",
+     "consegna": "Ascolta e scrivi",
+     "items": [
+      {
+       "fr": "Vous partez combien de temps ?"
+      },
+      {
+       "fr": "On va prendre le train."
+      }
+     ]
+    },
+    {
+     "t": "say",
+     "consegna": "Ascolta e ripeti",
+     "items": [
+      {
+       "fr": "J'ai hâte de partir !",
+       "tip": "La h di hâte non si sente: «jé at». E la â è una a lunga e aperta."
+      },
+      {
+       "fr": "On va visiter la Bretagne.",
+       "tip": "«on va»: nasale «on», poi «va». «Bretagne»: «bre-tagn», con gn come in bagno."
+      }
+     ]
+    }
+   ],
+   "emoji": "🚆"
+  }
+ ]
+}

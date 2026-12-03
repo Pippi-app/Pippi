@@ -1,0 +1,6 @@
+{
+  "versione": 1,
+  "pacchetti": [
+    { "id": "p1", "titolo": "Primo pacchetto · Viaggiare e chiacchierare", "file": "pacchetto-1.json" }
+  ]
+}

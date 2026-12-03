@@ -1496,8 +1496,10 @@ Object.assign(ACT,{
  'notif-skip':()=>{S.notifSkip=true;try{localStorage.setItem('pippi-notif-skip','1')}catch(e){}render()}
 });
 
+window.PippiCore={S,VIEWS,ACT,FORM,SECS,esc,$,q,toast,schedule,render};
 boot();
 }
 </script>
+<script src="francais.js"></script>
 </body>
 </html>
