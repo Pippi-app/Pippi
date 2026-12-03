@@ -1,7 +1,7 @@
 // Service worker di Pippi: rende l'app installabile e utilizzabile anche senza rete.
 // Quando cambi un file dell'app, cambia anche VERSION: così i telefoni ricevono
 // l'avviso "È pronta una nuova versione di Pippi".
-const VERSION = 'pippi-2026-12-03-1';
+const VERSION = 'pippi-2026-12-03-2';
 const SHELL = ['./', './index.html', './config.js', './db.js', './vendor/supabase.js', './manifest.webmanifest',
   './icons/icon-192.png', './icons/icon-512.png', './icons/maskable-512.png', './icons/apple-touch-icon.png',
   './francais.js', './francais/indice.json', './francais/pacchetto-1.json'];

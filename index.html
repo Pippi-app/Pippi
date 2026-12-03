@@ -1018,7 +1018,7 @@ function settingsSheet(){const m=S.members[S.me]||{};const mc=m.color||COLS[0];
  <div style="display:grid;gap:8px"><h3>Notifiche</h3>${S.push?notifHTML('settings'):'<p class="muted small">Disponibili dopo l’accesso.</p>'}</div>
  <div style="display:grid;gap:8px"><h3>Il tuo account</h3>${S.demo?'<p class="muted small">Modalità prova: nessun account.</p>':`<p class="small">Sei entrato come <b>${esc(S.email||'')}</b>.</p><div class="row2"><button class="btn ghost" data-act="logout">Esci</button></div>`}</div>`}
 function confirmSheet(s){return `<div class="sh"><h2 id="sheet-title">${esc(s.title)}</h2></div><p>${esc(s.text)}</p><div class="row2"><button class="btn sun" data-act="confirm-yes">${esc(s.yes)}</button><button class="btn ghost" data-act="close">Annulla</button></div>`}
-function renderSheet(){const w=$('#sheetwrap'),s=S.sheets[S.sheets.length-1];
+function renderSheet(){queueMicrotask(syncBack);const w=$('#sheetwrap'),s=S.sheets[S.sheets.length-1];
  if(!s){w.classList.remove('on');$('#sheet').innerHTML='';document.body.style.overflow='';return}
  let h='';if(s.type==='item'){const it=S.items.get(s.id);if(!it){S.sheets.pop();return renderSheet()}h=itemSheet(it)}
  else if(s.type==='note')h=noteSheet(s);else if(s.type==='found')h=foundSheet(s);else if(s.type==='settings')h=settingsSheet();else if(s.type==='confirm')h=confirmSheet(s);else if(s.type==='tr')h=trSheet(s);else if(s.type==='search')h=searchSheet();else if(s.type==='import')h=importSheet(s);else if(s.type==='evnew')h=evNewSheet();else if(s.type==='oadd')h=oaddSheet();
@@ -1214,6 +1214,30 @@ function markMade(src,nid,k){const m={id:nid,k};
  else if(src.kind==='bitem')editBlock(src.id,src.b,b=>{const it=b.items[src.i];if(it)it.made=[...(it.made||[]),m]});
  else if(src.kind==='block')editBlock(src.id,src.b,b=>{b.made=[...(b.made||[]),m]})}
 function setHash(r){if(location.hash!=='#'+r)history.replaceState(null,'','#'+r)}
+/* ---------- tasto indietro ---------- */
+const BACK=[];
+let backArmed=false,backSkip=0,hashQuiet=0;
+const subOpen=()=>!!(S.room||S.trip||S.dream||S.page||S.wine||S.idea||S.calSel||(S.route==='home'&&S.hday));
+const atRoot=()=>S.route==='home'&&!S.sheets.length&&!subOpen()&&!BACK.some(h=>{try{return h.active()}catch(e){return false}});
+function syncBack(){if(!S.me)return;const root=atRoot();
+ if(!root&&!backArmed){history.replaceState({pippiBase:1},'',location.href);history.pushState({pippi:1},'',location.href);backArmed=true}
+ else if(root&&backArmed){backArmed=false;backSkip++;hashQuiet=Date.now();history.back()}}
+function backStep(){
+ if(S.sheets.length){closeSheet();return}
+ const h=BACK.find(h=>{try{return h.active()}catch(e){return false}});if(h){h.back();return}
+ if(S.page)S.page=null;
+ else if(S.trip||S.dream||S.idea){S.trip=null;S.dream=null;S.idea=null;S.wdraft=null}
+ else if(S.wine)S.wine=null;
+ else if(S.room){S.room=null;S.roomTab=null}
+ else if(S.calSel)S.calSel=null;
+ else if(S.route==='home'&&S.hday){S.hday=null;S.dgTop=null}
+ else if(S.route!=='home'){go('home');return}
+ render();window.scrollTo(0,0)}
+window.addEventListener('popstate',e=>{
+ if(!e.state){history.replaceState({pippi:1},'',location.href);backArmed=true;return}
+ hashQuiet=Date.now();
+ if(backSkip){backSkip--;history.replaceState(history.state,'','#'+S.route);return}
+ backArmed=false;backStep();history.replaceState(history.state,'','#'+S.route);syncBack()});
 function closeAll(){S.sheets=S.sheets.filter(s=>s.type==='found');renderSheet()}
 function goto(ref){if(!ref)return;
  if(ref.startsWith('sec:')){go(ref.slice(4));return}
@@ -1289,7 +1313,7 @@ document.addEventListener('input',e=>{const el=e.target;if(el.dataset.wd&&S.wdra
 document.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches&&e.target.matches('g[data-act]')){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}
  if(e.key==='Escape'&&S.sheets.length&&!S.onboard)closeSheet()});
 document.addEventListener('error',e=>{if(e.target&&e.target.tagName==='IMG')e.target.classList.add('broken')},true);
-window.addEventListener('hashchange',()=>{const r=routeOf(location.hash.slice(1));if(VIEWS[r]&&r!==S.route)go(r)});
+window.addEventListener('hashchange',()=>{if(Date.now()-hashQuiet<600)return;const r=routeOf(location.hash.slice(1));if(VIEWS[r]&&r!==S.route)go(r)});
 
 /* ---------- archivio in memoria (anteprima senza dati condivisi) ---------- */
 function memDb(){const docs=new Map(),subs=new Set();const colOf=p=>p.split('/').slice(0,-1).join('/');const later=f=>setTimeout(f,0);
@@ -1496,7 +1520,7 @@ Object.assign(ACT,{
  'notif-skip':()=>{S.notifSkip=true;try{localStorage.setItem('pippi-notif-skip','1')}catch(e){}render()}
 });
 
-window.PippiCore={S,VIEWS,ACT,FORM,SECS,esc,$,q,toast,schedule,render};
+window.PippiCore={S,VIEWS,ACT,FORM,SECS,esc,$,q,toast,schedule,render,BACK};
 boot();
 }
 </script>

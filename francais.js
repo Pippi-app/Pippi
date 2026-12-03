@@ -624,6 +624,9 @@ if(!SECS.some(x=>x[0]==='francais'))SECS.push(['francais','Français','--sky']);
 if(location.hash==='#francais'&&S.route!=='francais'){S.route='francais';schedule()}
 else if(S.route==='francais')schedule();
 
+// tasto indietro del telefono: prima esce dall'esercizio, poi torna alla lista delle lezioni
+if(C.BACK)C.BACK.push({active:()=>S.route==='francais'&&!!(F.run||F.rev||F.les),back:()=>{if(F.run)ACT['fr-exit']();else ACT['fr-home']()}});
+
 // per i test: window.PippiFR.check(...)
 window.PippiFR={check,norm,core,stepsOf,lessons,state:F};
 })();
